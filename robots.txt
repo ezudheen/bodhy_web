@@ -1,0 +1,4 @@
+# bodhy (design 19 §11): the site may be indexed; the API is another host and not a page
+User-agent: *
+Allow: /
+Sitemap: https://www.bodhy.io/sitemap.xml
