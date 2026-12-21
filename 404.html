@@ -1,53 +1,83 @@
-<!doctype html>
-<html lang="en" data-mode="dark">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- search engines and link previews (design 19 §11): what the site is, in its own head, since the page itself is
-         drawn by the script; one canonical address -->
-    <title>bodhy — 24/7 Exclusive Tutor for Mathematics, Statistics, Computer Science and Physics</title>
-    <meta name="description" content="bodhy is a 24/7 personal tutor for mathematics, statistics, computer science and physics. Lessons, worked examples, step-by-step proofs, pictures and practice questions, every one computed by a formally verified solver, for CBSE, ICSE, Kerala, IB, Cambridge, JEE, NEET and university courses." />
-    <meta name="keywords" content="online tutor, maths tutor, mathematics, statistics, computer science, physics, CBSE, ICSE, Kerala syllabus, JEE, NEET, step by step solutions, practice questions, proofs, bodhy" />
-    <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#1b2129" />
-    <link rel="canonical" href="https://www.bodhy.io/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="bodhy" />
-    <meta property="og:url" content="https://www.bodhy.io/" />
-    <meta property="og:title" content="bodhy — 24/7 Exclusive Tutor" />
-    <meta property="og:description" content="Learn mathematics, statistics, computer science and physics with a tutor that shows every step: lessons, examples, proofs and practice, computed by a verified solver." />
-    <meta property="og:locale" content="en_IN" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="bodhy — 24/7 Exclusive Tutor" />
-    <meta name="twitter:description" content="Mathematics, statistics, computer science and physics, step by step, any time." />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "bodhy",
-        "url": "https://www.bodhy.io/",
-        "applicationCategory": "EducationalApplication",
-        "operatingSystem": "Any (web browser)",
-        "description": "A 24/7 personal tutor for mathematics, statistics, computer science and physics: lessons, worked examples, step-by-step proofs, pictures and practice questions, computed by a formally verified solver.",
-        "inLanguage": "en",
-        "audience": { "@type": "EducationalAudience", "educationalRole": "student" },
-        "about": ["Mathematics", "Statistics", "Computer science", "Physics"]
-      }
-    </script>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ctext y=%2214%22 font-size=%2214%22%3E%E2%AD%90%3C/text%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="/assets/index-CsH2czJL.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CwUIZvP3.css">
-  </head>
-  <body>
-    <div id="app"></div>
-    <!-- for search engines and browsers without scripts: what the site offers, in plain words -->
-    <noscript>
-      <h1>bodhy — 24/7 Exclusive Tutor</h1>
-      <p>bodhy is a personal tutor for mathematics, statistics, computer science and physics. Set your goal (your class
-        and syllabus, an entrance exam, or a university course), then learn each topic with lessons, worked examples,
-        pictures, step-by-step proofs and practice questions. Every example and answer is computed by a formally
-        verified solver, and every answer comes with the steps that compute it.</p>
-      <p>bodhy needs JavaScript to run. Please enable it to start learning.</p>
-    </noscript>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>bodhy — 24/7 Exclusive Tutor for Mathematics, Statistics, Computer Science and Physics</title>
+<meta name="description" content="bodhy is a 24/7 personal tutor for mathematics, statistics, computer science and physics. Lessons, worked examples, step-by-step proofs, pictures and practice questions.">
+<meta name="theme-color" content="#300a24">
+<link rel="canonical" href="https://www.bodhy.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ctext y=%2214%22 font-size=%2214%22%3E%E2%AD%90%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="build.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-theme="ubuntu" data-debug="off">
+<!-- the www.bodhy.io page (v2 design 19 §4): the left side with the site and its promise, the chapters of the goal
+     and the four folded tabs in the corner; the middle with the Now and Next cards, the chat, the chips and the box;
+     the progress at the chat's right edge. No popups: every panel opens in the left side, above the tabs. -->
+<div class="page">
+  <div class="left">
+    <header class="brand">
+      <a href="https://www.bodhy.io" class="site" id="site">www.bodhy.io</a>
+      <span class="tagline" id="tagline">24/7 Exclusive Tutor</span>
+    </header>
+    <nav class="chapters" aria-label="Chapters">
+      <button type="button" class="line" id="chapters-line" aria-expanded="false" hidden></button>
+      <ol id="chapters"></ol>
+    </nav>
+    <div class="tabs" id="tabs">
+      <section class="panel" id="panel-help" role="region" aria-label="Help" hidden>
+        <button type="button" class="opt" data-say="help">How to use bodhy</button>
+        <button type="button" class="opt" data-say="what do you teach">What bodhy teaches</button>
+        <p>Everything here is generated: lessons, questions and pictures. There is no guarantee of exam results.</p>
+        <p>No name, e-mail, school or age is asked. What you type is kept to improve the grammars, without anything that
+           identifies you; e-mail addresses and long numbers are masked. "Forget me" in Settings deletes all your data.</p>
+      </section>
+      <section class="panel" id="panel-goals" role="region" aria-label="Goals" hidden>
+        <p id="goal-text">No goal</p>
+        <button type="button" class="opt" data-say="set my goal">Set my goal</button>
+        <button type="button" class="opt" id="goal-remove" data-say="remove my goal" hidden>Remove my goal</button>
+      </section>
+      <section class="panel" id="panel-settings" role="region" aria-label="Settings" hidden>
+        <div id="display-settings"></div>
+        <label class="row check"><input type="checkbox" id="debug-on"> <span>Debugging mode: show the transition systems, their contexts and the vectors of every turn</span></label>
+        <p class="row"><button type="button" class="danger" id="forget">Forget me</button></p>
+        <p class="muted small">Deletes this terminal's session and records here at once. It cannot be undone.</p>
+      </section>
+      <section class="panel" id="panel-achievements" role="region" aria-label="Achievements" hidden>
+        <p id="achieved">Nothing mastered yet.</p>
+        <ul id="achieved-list"></ul>
+      </section>
+      <div class="row" role="tablist" aria-orientation="vertical">
+        <button type="button" role="tab" class="tab" data-tab="help" aria-expanded="false">Help</button>
+        <button type="button" role="tab" class="tab" data-tab="goals" aria-expanded="false">Goals</button>
+        <button type="button" role="tab" class="tab" data-tab="settings" aria-expanded="false">Settings</button>
+        <button type="button" role="tab" class="tab" data-tab="achievements" aria-expanded="false">Achievements</button>
+      </div>
+    </div>
+  </div>
+  <main class="middle">
+    <section class="cards" id="cards" aria-label="Now and next">
+      <div class="card now empty" id="now"><span class="head">Now <span class="kindw" id="now-kind"></span></span><span class="what" id="now-text">nothing yet</span></div>
+      <span class="arrow" aria-hidden="true">⟶</span>
+      <div class="card next empty" id="next"><span class="head">Next <span class="kindw" id="next-kind"></span></span><span class="what" id="next-text">nothing yet</span></div>
+    </section>
+    <div class="progress" id="dots" role="img" hidden></div>
+    <div class="transcript" id="log" aria-live="polite"></div>
+    <div class="dock">
+      <div class="suggestions" id="chips"></div>
+      <form class="input" id="say">
+        <textarea id="text" rows="1" maxlength="20000" spellcheck="false" placeholder="Type here — e.g. what is intersection" title="Enter sends; Shift+Enter starts a new line" aria-label="Your message"></textarea>
+        <input id="pad" class="pad" autocomplete="off" hidden aria-label="Your answer">
+        <button type="submit" class="send" id="send" aria-label="Send" title="Send (Enter)"><svg class="send-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M19 5v7a2 2 0 0 1-2 2H6"/><path d="M10 9.5 5.5 14l4.5 4.5"/></svg></button>
+      </form>
+    </div>
+  </main>
+  <aside id="debug" class="debug" aria-label="Debugging" hidden>
+    <div class="debug-head">Debugging · each turn's transition systems, contexts and vectors <button id="debug-clear" type="button">clear</button></div>
+    <div id="trace" class="trace"></div>
+  </aside>
+</div>
+</body>
 </html>

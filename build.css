@@ -1,0 +1,108 @@
+/* A program's view in the chat (design 17 §10), one at a time, drawn as a message: the algorithm or the C++, the
+   simulation with its code, the proof, the counterexample, the flow chart; in debugging mode the explorer's views go
+   to the debugging panel. Every rule is inside .built; its colours are the theme's (style.css). */
+.built {
+  --ink: var(--text); --surface: var(--panel); --raised: var(--mark); --line-2: var(--muted); --sys: var(--link);
+  --gain: var(--right); --loss: var(--wrong); --insight: var(--p-amber); --goal: var(--p-violet); --bg-2: var(--panel);
+  --mono: "Ubuntu Mono", "DejaVu Sans Mono", "Liberation Mono", monospace;
+  white-space: normal;
+}
+.built .row { display: flex; gap: 8px; align-items: center; margin: 10px 0 6px; flex-wrap: wrap; }
+.built .name { flex: 1; min-width: 100px; padding: 4px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--text); }
+.built .summary { color: var(--muted); }
+.built .summary.error { color: var(--wrong); }
+.built .frame { background: transparent; }
+.built button, .built input, .built select, .built textarea { font: inherit; color: inherit; }
+.built h1, .built h2, .built h3 { font-size: 1em; }
+.built .status { display: inline-block; padding: 0 10px; border-radius: 999px; border: 2px solid currentColor; margin-right: 8px; }
+.built .status.certified { color: var(--gain); }
+.built .status.verified-on-sample, .built .status.unverified { color: var(--insight); }
+.built .status.refused, .built .status.refuted { color: var(--loss); }
+.built pre.code { margin: 10px 0; padding: 12px 0; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); font-family: var(--mono); overflow: auto; line-height: 1.6; }
+.built pre.code .ln { display: block; padding: 0 14px; white-space: pre; }
+.built pre.code .ln::before { content: attr(data-n); display: inline-block; width: 2.6em; color: var(--line-2); }
+.built pre.code .ln.on { background: var(--raised); box-shadow: inset 3px 0 0 var(--insight); }
+.built pre.code .ln.proof { color: var(--muted); }
+.built .report { white-space: pre-wrap; font-family: var(--mono); color: var(--muted); }
+.built .frame { margin: 8px 0; max-width: 100%; }
+.built .frame svg { max-width: 100%; height: auto; display: block; }
+.built .ctl { background: none; color: var(--text); border: 1px solid var(--line); border-radius: 8px; min-width: 2.2em; padding: 0 6px; cursor: pointer; }
+.built .ctl:hover { border-color: var(--accent); }
+.built .controls { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin: 6px 0; }
+.built .controls input[type='range'] { flex: 1; min-width: 160px; accent-color: var(--goal); }
+.built .state { font-family: var(--mono); color: var(--muted); margin: 4px 0; }
+.built table.reading { border-collapse: collapse; width: 100%; }
+.built table.reading td { padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.built table.reading td.how { color: var(--muted); white-space: nowrap; }
+.built .note { color: var(--insight); }
+.built ul.notes { margin: 6px 0; padding-left: 20px; }
+.built .track { display: flex; flex-direction: column; align-items: stretch; max-width: 420px; float: left; margin-right: 18px; }
+.built .track .card { border: 2px solid var(--line); border-radius: 12px; padding: 6px 10px; background: var(--surface); cursor: pointer; }
+.built .track .card:hover, .built .track .op:hover { border-color: var(--sys); }
+.built .track .op { padding: 4px 10px; margin: 2px 0 2px 18px; border-left: 2px dashed var(--line-2); cursor: pointer; border-radius: 0 8px 8px 0; }
+.built .detail { overflow: auto; }
+.built .detail pre.mono, .built .ctx pre.mono { font-family: var(--mono); white-space: pre-wrap; margin: 2px 0 6px; }
+.built svg.tsg { width: 100%; height: auto; color: var(--line-2); }
+.built svg.tsg.small { max-height: 150px; }
+.built svg.tsg .edge path { fill: none; stroke: var(--line-2); stroke-width: 1.6; }
+.built svg.tsg .edge.test path { stroke-dasharray: 4 3; }
+.built svg.tsg .edge.taken path { stroke: var(--sys); stroke-width: 2; }
+.built svg.tsg .edge.added path { stroke: var(--goal); stroke-width: 2.4; }
+.built svg.tsg .edge text { fill: var(--muted); font: 13px var(--mono); paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; }
+.built svg.tsg .edge.taken text { fill: var(--ink); }
+.built svg.tsg .edge:hover path { stroke: var(--insight); }
+.built svg.tsg .state circle { fill: var(--surface); stroke: var(--line-2); stroke-width: 1.6; cursor: pointer; }
+.built svg.tsg .state.visited circle { stroke: var(--sys); fill: var(--raised); }
+.built svg.tsg .state.final circle { stroke-width: 3.5; }
+.built svg.tsg .state.start circle { stroke: var(--gain); }
+.built svg.tsg .state text { fill: var(--ink); font: 12px var(--mono); pointer-events: none; }
+.built .graph { margin: 8px 0; }
+.built .ctx { margin-top: 8px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.built .vplot svg { width: 100%; height: auto; }
+.built .vplot .vlink { stroke: var(--line-2); stroke-dasharray: 3 3; }
+.built .vplot .vlink.read { stroke: var(--gain); stroke-dasharray: none; stroke-width: 1.6; }
+.built .vplot .vpt circle { fill: var(--muted); }
+.built .vplot .vpt.typed circle { fill: var(--insight); }
+.built .vplot .vpt.read circle { fill: var(--gain); }
+.built .vplot .vpt text { fill: var(--muted); font: 13px var(--font); paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+.built .vplot .vpt.typed text, .built .vplot .vpt.read text { fill: var(--ink); }
+.built pre.code { position: relative; }
+.built textarea.editor { width: 100%; resize: vertical; padding: 12px; border-radius: 12px; border: 2px solid var(--line-2); background: var(--surface); font-family: var(--mono); line-height: 1.6; tab-size: 2; }
+.built .sim { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.built .sim .side-code { position: sticky; top: 0; }
+.built .sim .side-code pre.code { max-height: 70vh; margin-top: 6px; }
+.built .sim .running { margin: 4px 0; }
+.built .sim { grid-template-columns: 1fr; }
+.built .refuted-box { margin: 8px 0 14px; padding: 8px 12px; border: 2px solid var(--loss); border-radius: 12px; }
+.built .refuted-box .why { color: var(--loss); font-weight: 700; }
+.built .steps { margin: 8px 0; padding: 0; list-style: none; max-height: 40vh; overflow: auto; font-family: var(--mono); }
+.built .steps li { padding: 2px 10px; border-radius: 6px; cursor: pointer; }
+.built .steps li.walked { box-shadow: inset 3px 0 0 var(--line-2); }
+.built .steps li.current { background: var(--raised); box-shadow: inset 3px 0 0 var(--insight); }
+.built .steps li .k { display: inline-block; width: 3em; }
+.built svg .walked path, .built svg path.walked { stroke: var(--insight) !important; stroke-width: 2.4 !important; }
+.built svg .current path, .built svg path.current { stroke: var(--loss) !important; stroke-width: 3.4 !important; }
+.built svg.tsg .state.walked circle { stroke: var(--insight); stroke-width: 2.6; }
+.built svg.tsg .state.current circle { stroke: var(--loss); stroke-width: 3.6; fill: var(--raised); }
+.built svg.tsg .edge.offpath { opacity: 0.4; }
+.built svg.tsg:not(.small) { width: auto; max-width: 100%; }
+.built svg.flowchart { display: block; max-width: 100%; height: auto; margin: 8px 0; }
+.built svg.flowchart .node rect, .built svg.flowchart .node polygon, .built svg.flowchart .node circle { fill: var(--surface); stroke: var(--line-2); stroke-width: 1.8; }
+.built svg.flowchart .node.terminal rect { stroke: var(--gain); }
+.built svg.flowchart .node.decision polygon { stroke: var(--goal); }
+.built svg.flowchart .node.junction circle { fill: var(--line-2); }
+.built svg.flowchart .node text { fill: var(--ink); font: 13px var(--mono); }
+.built svg.flowchart .arrow path { fill: none; stroke: var(--line-2); stroke-width: 1.6; }
+.built svg.flowchart .arrow text { fill: var(--ink); font: 12px var(--font); font-weight: 700; }
+.built svg.flowchart .node.walked rect, .built svg.flowchart .node.walked polygon, .built svg.flowchart .node.walked circle { stroke: var(--insight); stroke-width: 2.8; }
+.built svg.flowchart .node.current rect, .built svg.flowchart .node.current polygon, .built svg.flowchart .node.current circle { stroke: var(--loss); stroke-width: 3.6; fill: var(--raised); }
+/* the frame at its full size, its code under it: text in the picture reads at the chat's size (pictures.js) */
+.built .sim { grid-template-columns: minmax(0, 1fr); }
+.built .sim .side-code { position: static; }
+.built .sim .side-code pre.code { max-height: 260px; }
+/* phones (design 17 §13): the track above the views, not beside them; a slider as wide as the screen allows */
+@media (max-width: 640px) {
+  .built .track { float: none; max-width: none; margin-right: 0; }
+  .built .controls input[type='range'] { min-width: 0; }
+  .built .name { min-width: 0; }
+}
