@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linear algebra: first ideas: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A vector is written here as a list of two numbers. It can be drawn as an arrow in the plane. A matrix is a table of numbers in rows and columns. The numbers…">
+<link rel="canonical" href="https://www.bodhy.io/learn/linear-algebra/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Linear algebra: first ideas: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A vector is written here as a list of two numbers. It can be drawn as an arrow in the plane. A matrix is a table of numbers in rows and columns. The numbers…">
+<meta property="og:url" content="https://www.bodhy.io/learn/linear-algebra/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Linear algebra: first ideas</h1>
+<p><a class="go" href="/?ask=teach%20me%20Linear%20algebra%3A%20first%20ideas">Learn Linear algebra: first ideas with the tutor</a></p>
+<section>
+<h2>Linear independence</h2>
+<p>A vector is written here as a list of two numbers. It can be drawn as an arrow in the plane.</p>
+<p>A matrix is a table of numbers in rows and columns. The numbers are its entries. A 2 × 2 matrix has two rows and two columns.</p>
+<p>Two vectors are linearly independent when neither is a multiple of the other. As arrows, they then do not lie on one line.</p>
+<p>The zero vector is 0 times every vector, so it is never independent of another vector.</p>
+<p>The determinant of a 2 × 2 matrix is one number made from its entries. Multiply the two entries on the main diagonal, and take away the product of the other two.</p>
+<p>It is 0 exactly when one row is a multiple of the other.</p>
+<p>Linear independence means the property of the vectors with entries X, Y and Z, W that neither is a multiple of the other. We write it as independent(X, Y, Z, W).</p>
+<p>Here X, Y, Z and W are entries. The answer is true or false.</p>
+<p>For the two vectors with entries X, Y and Z, W, independent(X, Y, Z, W) ⇔ XW − YZ ≠ 0.</p>
+<p>≠ means “is not equal to”.</p>
+<h3>A worked example</h3>
+<p>Let X = 1, Y = 3, Z = −1 and W = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="two vectors, independent or not">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<defs><marker id="fa-a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="t6" fill="#1d4ed8" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<defs><marker id="fa-b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="t7" fill="#b91c1c" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="360.0" x2="183.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="239.0" y1="360.0" x2="239.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="295.0" y1="360.0" x2="295.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="351.0" y1="360.0" x2="351.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="407.0" y1="360.0" x2="407.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="463.0" y1="360.0" x2="463.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="519.0" y1="360.0" x2="519.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="360.0" x2="519.0" y2="360.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="304.0" x2="519.0" y2="304.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="248.0" x2="519.0" y2="248.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="192.0" x2="519.0" y2="192.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="136.0" x2="519.0" y2="136.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="80.0" x2="519.0" y2="80.0"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="183.0" y1="192.0" x2="519.0" y2="192.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="351.0" y1="360.0" x2="351.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="183.0" y="212.0" font-size="14" text-anchor="middle">-6</text><text class="muted" fill="#374151" x="239.0" y="212.0" font-size="14" text-anchor="middle">-4</text><text class="muted" fill="#374151" x="295.0" y="212.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="407.0" y="212.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="463.0" y="212.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="343.0" y="365.0" font-size="14" text-anchor="end">-6</text><text class="muted" fill="#374151" x="343.0" y="309.0" font-size="14" text-anchor="end">-4</text><text class="muted" fill="#374151" x="343.0" y="253.0" font-size="14" text-anchor="end">-2</text><text class="muted" fill="#374151" x="343.0" y="141.0" font-size="14" text-anchor="end">2</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#fa-a)" d="M351.0 192.0 L379.0 108.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="375.0" y="156.3" font-size="18.0" text-anchor="start">(1, 3)</text>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" marker-end="url(#fa-b)" d="M351.0 192.0 L323.0 108.0"/>
+<text class="t7 halo" fill="#b91c1c" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="337.0" y="174.0" font-size="18.0" text-anchor="middle">(-1, 3)</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="351.0" y="280.0" font-size="18.0" text-anchor="middle">XW − YZ = ?</text>
+</svg>
+</figure>
+<p>The picture shows the two rows of the matrix as arrows on the plane. One arrow is the first vector. Another arrow is the second vector. The label shows the determinant and the rank.</p>
+<p>independent(X, Y, Z, W) is true.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20linear%20independence">Practise linear independence</a></p>
+</section>
+<section>
+<h2>Rank of a 2 × 2 matrix</h2>
+<p>The rank of a matrix is the largest number of its rows that are linearly independent.</p>
+<p>A 2 × 2 matrix has rank 2 when its determinant is not 0. Otherwise it has rank 1, or rank 0 when every entry is 0.</p>
+<p>Rank of a 2 × 2 matrix means the largest number of linearly independent rows of the matrix with rows X, Y and Z, W. We write it as rank(X, Y, Z, W).</p>
+<p>Here X, Y, Z and W are entries, and the result is a number.</p>
+<p>For the 2 × 2 matrix with rows X, Y and Z, W, rank(X, Y, Z, W) = (if XW − YZ ≠ 0 then 1 else 0) + (if X ≠ 0 ∨ Y ≠ 0 ∨ Z ≠ 0 ∨ W ≠ 0 then 1 else 0).</p>
+<p>if P then X else Y gives X when P is true, and Y when it is false.</p>
+<p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
+<h3>A worked example</h3>
+<p>Let X = 1, Y = 3, Z = −1 and W = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="two vectors, independent or not">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<defs><marker id="fa-a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="t6" fill="#1d4ed8" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<defs><marker id="fa-b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="t7" fill="#b91c1c" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="360.0" x2="183.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="239.0" y1="360.0" x2="239.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="295.0" y1="360.0" x2="295.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="351.0" y1="360.0" x2="351.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="407.0" y1="360.0" x2="407.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="463.0" y1="360.0" x2="463.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="519.0" y1="360.0" x2="519.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="360.0" x2="519.0" y2="360.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="304.0" x2="519.0" y2="304.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="248.0" x2="519.0" y2="248.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="192.0" x2="519.0" y2="192.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="136.0" x2="519.0" y2="136.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="183.0" y1="80.0" x2="519.0" y2="80.0"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="183.0" y1="192.0" x2="519.0" y2="192.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="351.0" y1="360.0" x2="351.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="183.0" y="212.0" font-size="14" text-anchor="middle">-6</text><text class="muted" fill="#374151" x="239.0" y="212.0" font-size="14" text-anchor="middle">-4</text><text class="muted" fill="#374151" x="295.0" y="212.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="407.0" y="212.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="463.0" y="212.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="343.0" y="365.0" font-size="14" text-anchor="end">-6</text><text class="muted" fill="#374151" x="343.0" y="309.0" font-size="14" text-anchor="end">-4</text><text class="muted" fill="#374151" x="343.0" y="253.0" font-size="14" text-anchor="end">-2</text><text class="muted" fill="#374151" x="343.0" y="141.0" font-size="14" text-anchor="end">2</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#fa-a)" d="M351.0 192.0 L379.0 108.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="375.0" y="156.3" font-size="18.0" text-anchor="start">(1, 3)</text>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" marker-end="url(#fa-b)" d="M351.0 192.0 L323.0 108.0"/>
+<text class="t7 halo" fill="#b91c1c" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="337.0" y="174.0" font-size="18.0" text-anchor="middle">(-1, 3)</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="351.0" y="280.0" font-size="18.0" text-anchor="middle">XW − YZ = ?</text>
+</svg>
+</figure>
+<p>The picture shows the two rows of the matrix as arrows on the plane. One arrow is the first vector. Another arrow is the second vector. The label shows the determinant and the rank.</p>
+<p>rank(X, Y, Z, W) = 2.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20rank%20of%20a%202%20%C3%97%202%20matrix">Practise rank of a 2 × 2 matrix</a></p>
+</section>
+<section>
+<h2>Trace</h2>
+<p>The main diagonal of a square matrix runs from the top left to the bottom right. The trace is the sum of the entries on it.</p>
+<p>The entries away from the diagonal do not matter.</p>
+<p>Trace means the sum of the entries on the main diagonal of a square matrix. We write it as trace(X, Y).</p>
+<p>Here X and Y are entries, and the result is a number.</p>
+<p>For a 2 × 2 matrix with X and Y on its main diagonal, trace(X, Y) = X + Y.</p>
+<h3>A worked example</h3>
+<p>Let X = 1 and Y = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220.0" width="680" height="220.0" role="img" aria-label="the trace of a matrix">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="220.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="300.0" y="68.0" width="40.0" height="34.0"/><text class="t4" fill="#9a3412" x="320.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">1</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="340.0" y="68.0" width="40.0" height="34.0"/><text class="ink" fill="#111827" x="360.0" y="91.0" font-size="17" text-anchor="middle">·</text>
+<rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="300.0" y="102.0" width="40.0" height="34.0"/><text class="ink" fill="#111827" x="320.0" y="125.0" font-size="17" text-anchor="middle">0</text><rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="340.0" y="102.0" width="40.0" height="34.0"/><text class="t4" fill="#9a3412" x="360.0" y="125.0" font-size="17" text-anchor="middle" font-weight="700">3</text>
+<rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="320.0" y="154.0" width="40.0" height="34.0"/><text class="t4" fill="#9a3412" x="340.0" y="177.0" font-size="17" text-anchor="middle" font-weight="700">?</text>
+</svg>
+</figure>
+<p>The picture shows a triangular matrix with its main diagonal marked.</p>
+<p>trace(X, Y) = 4.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20trace">Practise trace</a></p>
+</section>
+<section>
+<h2>The trace of a triangular matrix is the sum of its diagonal entries, which are its eigenvalues</h2>
+<p>A matrix can turn a vector into a multiple of itself. When the vector is not zero, the multiplier is an eigenvalue of the matrix.</p>
+<p>A triangular matrix has only zeros on one side of its main diagonal. Its eigenvalues are its diagonal entries.</p>
+<p>Theorem: the trace of a triangular matrix is the sum of its diagonal entries, which are its eigenvalues.</p>
+<p>trace(X, Y) = X + Y</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20trace%20of%20a%20triangular%20matrix%20is%20the%20sum%20of%20its%20diagonal%20entries%2C%20which%20are%20its%20eigenvalues">Practise the trace of a triangular matrix is the sum of its diagonal entries, which are its eigenvalues</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/gate-cs-engineering-mathematics/">GATE Computer Science Engineering mathematics</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

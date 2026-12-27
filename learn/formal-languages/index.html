@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regular expressions, grammars, pushdown automata and Turing machines: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="An alphabet is a finite set of symbols. A word is a finite sequence of symbols from the alphabet. The empty word has no symbols, and it is written ε.">
+<link rel="canonical" href="https://www.bodhy.io/learn/formal-languages/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Regular expressions, grammars, pushdown automata and Turing machines: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="An alphabet is a finite set of symbols. A word is a finite sequence of symbols from the alphabet. The empty word has no symbols, and it is written ε.">
+<meta property="og:url" content="https://www.bodhy.io/learn/formal-languages/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Regular expressions, grammars, pushdown automata and Turing machines</h1>
+<p><a class="go" href="/?ask=teach%20me%20Regular%20expressions%2C%20grammars%2C%20pushdown%20automata%20and%20Turing%20machines">Learn Regular expressions, grammars, pushdown automata and Turing machines with the tutor</a></p>
+<section>
+<h2>Class of a language</h2>
+<p>An alphabet is a finite set of symbols. A word is a finite sequence of symbols from the alphabet.</p>
+<p>The empty word has no symbols, and it is written ε.</p>
+<p>A formal language is a set of words over an alphabet.</p>
+<p>The Chomsky hierarchy has four classes of languages: regular, context-free, context-sensitive and recursively enumerable.</p>
+<p>Each class contains the class before it, so the hierarchy places a language in its smallest class.</p>
+<p>A language is decidable when some algorithm always halts and says whether a word is in the language.</p>
+<p>Class of a language means the smallest class of the Chomsky hierarchy that language X belongs to. We write it as class(X).</p>
+<p>Here X is a language, and the result is a class.</p>
+<h3>A worked example</h3>
+<p>Let X = balanced brackets.</p>
+<p>class(X) = context-free, not regular.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20class%20of%20a%20language">Practise class of a language</a></p>
+</section>
+<section>
+<h2>Machine for a class</h2>
+<p>A finite automaton has only its states as memory. A pushdown automaton also has a stack.</p>
+<p>A Turing machine has a tape without end, which it can read and write.</p>
+<p>A linear bounded automaton is a Turing machine whose tape is limited by the length of the input.</p>
+<p>A pushdown automaton may have a choice of moves. Some context-free languages need this choice.</p>
+<p>Machine for a class means the weakest kind of machine that is enough to recognise any language of class C. We write it as machine(C).</p>
+<p>Here C is a class, and the result is a machine.</p>
+<h3>A worked example</h3>
+<p>Let C = regular.</p>
+<p>machine(C) = a finite automaton.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20machine%20for%20a%20class">Practise machine for a class</a></p>
+</section>
+<section>
+<h2>Grammar for a class</h2>
+<p>A grammar is a set of rules that produces words. Each rule replaces symbols by other symbols.</p>
+<p>A derivation begins with the start symbol and applies one rule at each step until a word is left.</p>
+<p>The language of a grammar is the set of all words that it can derive.</p>
+<p>Grammar for a class means the most restricted type of grammar that generates every language of class C. We write it as grammar(C).</p>
+<p>Here C is a class, and the result is a grammar type.</p>
+<h3>A worked example</h3>
+<p>Let C = regular.</p>
+<p>grammar(C) = type 3: regular grammars.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20grammar%20for%20a%20class">Practise grammar for a class</a></p>
+</section>
+<section>
+<h2>Number of words that end in a</h2>
+<p>A regular expression describes a language. The sign | means or, and the sign * means zero or more copies.</p>
+<p>The expression (a|b)*a describes all words over {a, b} that end in a.</p>
+<p>Number of words that end in a means the number of words of N letters, each letter a or b, that end in a. We write it as matching words(N).</p>
+<p>Here N is a word length, and the result is a number.</p>
+<p>For the regular expression (a|b)*a, matching words(N) = 2^(N − 1).</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20words%20that%20end%20in%20a">Practise number of words that end in a</a></p>
+</section>
+<section>
+<h2>Number of words up to a length</h2>
+<p>Number of words up to a length means the number of words over {a, b} of length 0 to N, the empty word included. We write it as words up to(N).</p>
+<p>For an alphabet of two letters, words up to(N) = 2^(N + 1) − 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20words%20up%20to%20a%20length">Practise number of words up to a length</a></p>
+</section>
+<section>
+<h2>Number of derivation steps of aⁿbⁿ</h2>
+<p>Number of derivation steps of aⁿbⁿ means the number of steps that derive aⁿbⁿ with S → aSb | ε, the last of which is S → ε. We write it as steps(N).</p>
+<p>Here N is an exponent, and the result is a number.</p>
+<p>For the grammar S → aSb | ε, steps(N) = N + 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20derivation%20steps%20of%20a%E2%81%BFb%E2%81%BF">Practise number of derivation steps of aⁿbⁿ</a></p>
+</section>
+<section>
+<h2>Length of aⁿbⁿ</h2>
+<p>Length of aⁿbⁿ means the number of letters of the word aⁿbⁿ. We write it as length(N).</p>
+<p>The formula is length(N) = 2N.</p>
+<p><a href="/?ask=quiz%20me%20on%20length%20of%20a%E2%81%BFb%E2%81%BF">Practise length of aⁿbⁿ</a></p>
+</section>
+<section>
+<h2>The language aⁿbⁿ needs a pushdown automaton</h2>
+<p>Theorem: the language aⁿbⁿ needs a pushdown automaton.</p>
+<p>X = aⁿbⁿ: n a's then n b's ⇒ machine(class(X)) = a pushdown automaton</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20language%20a%E2%81%BFb%E2%81%BF%20needs%20a%20pushdown%20automaton">Practise the language aⁿbⁿ needs a pushdown automaton</a></p>
+</section>
+<section>
+<h2>a pushdown automaton for aⁿbⁿ</h2>
+<p>Here is an algorithm for “a pushdown automaton for aⁿbⁿ”:</p>
+<p>Let W be a list of 0 to 6 whole numbers from 1 to 2.
+Picture Stack as a stack.
+Picture W as a word.
+Let Stack be the empty list.
+Let Ok be 1.
+Let SeenB be 0.
+For each I from 0 to the length of W minus 1:
+  If item I of W is 1:
+    If SeenB is 1:
+      Set Ok to 0.
+    Append 1 to Stack.
+  Otherwise:
+    Set SeenB to 1.
+    If the length of Stack is 0:
+      Set Ok to 0.
+    Otherwise:
+      Remove the last item of Stack.
+If the length of Stack is greater than 0:
+  Set Ok to 0.
+Give whether Ok is 1 as the answer.</p>
+<p>In the word W, 1 stands for a and 2 stands for b. The stack holds one item for each a that has no matching b yet.</p>
+<p>It takes W as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>Its answer is true when Ok is 1, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20pushdown%20automaton%20for%20a%E2%81%BFb%E2%81%BF">Practise a pushdown automaton for aⁿbⁿ</a></p>
+</section>
+<section>
+<h2>a Turing machine that adds 1 to a binary counter of fixed length</h2>
+<p>Here is an algorithm for “a Turing machine that adds 1 to a binary counter of fixed length”:</p>
+<p>Let T be a list of 1 to 5 whole numbers from 0 to 1.
+Let Head be the length of T minus 1.
+Let Carry be 1.
+While Head is at least 0 and Carry is 1:
+  If item Head of T is 1:
+    Set item Head of T to 0.
+  Otherwise:
+    Set item Head of T to 1.
+    Set Carry to 0.
+  Subtract 1 from Head.
+Give T as the answer.</p>
+<p>The tape T holds a number in binary. The head starts at the last bit and moves left while there is a carry. A counter of all 1s becomes all 0s.</p>
+<p>It takes T as its input, given in the first line.</p>
+<p>The steps before the last line compute T. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20Turing%20machine%20that%20adds%201%20to%20a%20binary%20counter%20of%20fixed%20length">Practise a Turing machine that adds 1 to a binary counter of fixed length</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/gate-cs-theory-of-computation/">GATE Computer Science Theory of computation</a></li>
+<li><a href="/course/ktu-btech-cse-theory-of-computation/">KTU B.Tech Computer Science and Engineering Formal languages and automata theory</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

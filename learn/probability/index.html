@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finite probability theory: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="An experiment has several possible outcomes, and chance decides which one happens. The sample space Ω is the set of all possible outcomes.">
+<link rel="canonical" href="https://www.bodhy.io/learn/probability/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Finite probability theory: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="An experiment has several possible outcomes, and chance decides which one happens. The sample space Ω is the set of all possible outcomes.">
+<meta property="og:url" content="https://www.bodhy.io/learn/probability/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Finite probability theory</h1>
+<p><a class="go" href="/?ask=teach%20me%20Finite%20probability%20theory">Learn Finite probability theory with the tutor</a></p>
+<section>
+<h2>Probability</h2>
+<p>An experiment has several possible outcomes, and chance decides which one happens.</p>
+<p>The sample space Ω is the set of all possible outcomes.</p>
+<p>An event is a set of outcomes, and it happens when the outcome is one of them.</p>
+<p>The probability of an event is a number from 0 to 1 that says how likely it is.</p>
+<p>Each outcome has a weight, which is its own probability.</p>
+<p>In a formula, r is an outcome, or a group of outcomes taken as one region.</p>
+<p>The probability of an event is the sum of the weights of its outcomes.</p>
+<p>When all outcomes are equally likely, each has the same weight.</p>
+<p>Then the probability of an event is the number of its outcomes divided by the number of all outcomes.</p>
+<p>This shortcut fails when the outcomes are not equally likely, as with a biased coin.</p>
+<p>Probability means the sum of the weights of the outcomes in E, where all outcomes together weigh 1. We write it as P(E).</p>
+<p>Here E is an event, and the result is a probability.</p>
+<p>The formula is P(E) = Σ_{r ∈ Ω} if r ∈ E then w(r) else 0.</p>
+<p>Σ means “add up”: Σ_{x ∈ S} f adds the value of f for every element x of S.</p>
+<p>if P then X else Y gives X when P is true, and Y when it is false.</p>
+<p>w(r) is the weight of the region r: its share of the probability.</p>
+<h3>A worked example</h3>
+<p>Let Ω = {1, 2, 3, 4, 5, 6} and E = {5, 6}.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 523.0" width="680" height="523.0" role="img" aria-label="">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="523.0"/>
+<defs>
+<clipPath id="vdf201fed7d_in0"><path d="M215.0 243.0a125.0 125.0 0 1 0 250.0 0a125.0 125.0 0 1 0 -250.0 0Z"/></clipPath>
+<clipPath id="vdf201fed7d_out0"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM215.0 243.0a125.0 125.0 0 1 0 250.0 0a125.0 125.0 0 1 0 -250.0 0Z"/></clipPath>
+</defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<rect class="f0" fill="none" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
+<rect class="uedge" fill="none" stroke="#4b5563" stroke-width="2" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
+<text class="muted" fill="#374151" x="30" y="80.0" font-size="20" font-style="italic">Ω</text>
+<circle class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" cx="340.0" cy="243.0" r="125.0"/>
+<text class="t6" fill="#1d4ed8" x="236.5" y="153.0" font-size="26" font-weight="700" text-anchor="end">E</text>
+<circle class="s1 rline" fill="none" stroke="#7c3aed" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" cx="340.0" cy="243.0" r="125.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="90.0" y="401.0" font-size="21" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="125.0" y="394.0" font-size="21" text-anchor="middle">2</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="62.0" y="380.0" font-size="21" text-anchor="middle">3</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="97.0" y="366.0" font-size="21" text-anchor="middle">4</text>
+<text class="t1 strongl halo" fill="#6d28d9" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="314.0" y="247.0" font-size="21" text-anchor="middle">5</text>
+<text class="t1 strongl halo" fill="#6d28d9" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="342.0" y="247.0" font-size="21" text-anchor="middle">6</text>
+<text class="muted" fill="#374151" x="20" y="444.0" font-size="16">P(E) = ? (each of the 6 outcomes has probability 1/6)</text>
+<rect class="s1" fill="none" stroke="#7c3aed" stroke-width="3.5" x="20" y="479.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="495.0" font-size="17">E</text>
+</svg>
+</figure>
+<p>The circle is the set E, inside the box of the universe. The box is the universe Ω, and each element is written inside the circles of the sets it belongs to. The key under the picture names each colour.</p>
+<p>P(E) = 1/3.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20probability">Practise probability</a></p>
+</section>
+<section>
+<h2>Conditional probability</h2>
+<p>Sometimes it is known that an event Y has happened.</p>
+<p>Then only the outcomes in Y are still possible, and Y takes the place of the whole sample space.</p>
+<p>The conditional probability is the share of the probability of Y that lies in X.</p>
+<p>It has no value when the probability of Y is 0.</p>
+<p>Conditional probability means the probability of X when Y is known to happen, defined when Y has a probability above 0. We write it as P(X | Y).</p>
+<p>Here X and Y are events, and the result is a probability.</p>
+<p>The formula is P(X | Y) = P(X ∩ Y) / P(Y).</p>
+<h3>A worked example</h3>
+<p>Let Ω = {1, 2, 3, 4, 5, 6}, X = {5, 6} and Y = {2, 5}.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 714.0" width="680" height="714.0" role="img" aria-label="">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="714.0"/>
+<defs>
+<clipPath id="vf92362ff7b_in0"><path d="M134.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
+<clipPath id="vf92362ff7b_out0"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM134.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
+<clipPath id="vf92362ff7b_in1"><path d="M290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
+<clipPath id="vf92362ff7b_out1"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
+</defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<rect class="f0" fill="none" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
+<rect class="uedge" fill="none" stroke="#4b5563" stroke-width="2" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
+<text class="muted" fill="#374151" x="30" y="80.0" font-size="20" font-style="italic">Ω</text>
+<circle class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" cx="262.0" cy="243.0" r="128.0"/>
+<circle class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" cx="418.0" cy="243.0" r="128.0"/>
+<text class="t6" fill="#1d4ed8" x="156.2" y="150.8" font-size="26" font-weight="700" text-anchor="end">X</text>
+<text class="t7" fill="#b91c1c" x="523.8" y="150.8" font-size="26" font-weight="700">Y</text>
+<g clip-path="url(#vf92362ff7b_in1)"><circle class="s2 rline" fill="none" stroke="#b45309" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" cx="262.0" cy="243.0" r="128.0"/></g>
+<g clip-path="url(#vf92362ff7b_out0)"><circle class="s2 rline" fill="none" stroke="#b45309" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" cx="418.0" cy="243.0" r="128.0"/></g>
+<g clip-path="url(#vf92362ff7b_in1)"><circle class="s1 rline" fill="none" stroke="#7c3aed" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" cx="262.0" cy="243.0" r="128.0"/></g>
+<g clip-path="url(#vf92362ff7b_in0)"><circle class="s1 rline" fill="none" stroke="#7c3aed" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" cx="418.0" cy="243.0" r="128.0"/></g>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="118.0" y="394.0" font-size="21" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="62.0" y="394.0" font-size="21" text-anchor="middle">3</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="90.0" y="394.0" font-size="21" text-anchor="middle">4</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="230.0" y="247.0" font-size="21" text-anchor="middle">6</text>
+<text class="t2 strongl halo" fill="#92400e" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="447.0" y="247.0" font-size="21" text-anchor="middle">2</text>
+<text class="t1 strongl halo" fill="#6d28d9" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="342.0" y="247.0" font-size="21" text-anchor="middle">5</text>
+<text class="ink" fill="#111827" x="188.0" y="451.0" font-size="18" text-anchor="end">P(X)</text><rect class="f6 swatch" fill="none" stroke="#1d4ed8" stroke-width="4" x="200.0" y="432.0" width="400.0" height="28" rx="3"/><text class="ink" fill="#111827" x="610.0" y="453.0" font-size="18">1/3</text>
+<text class="ink" fill="#111827" x="188.0" y="493.0" font-size="18" text-anchor="end">P(Y)</text><rect class="f7 swatch" fill="none" stroke="#b91c1c" stroke-width="4" x="200.0" y="474.0" width="400.0" height="28" rx="3"/><text class="ink" fill="#111827" x="610.0" y="495.0" font-size="18">1/3</text>
+<text class="ink" fill="#111827" x="188.0" y="535.0" font-size="18" text-anchor="end">P(X ∩ Y)</text><rect class="f1 swatch" fill="none" stroke="#7c3aed" stroke-width="4" x="200.0" y="516.0" width="200.0" height="28" rx="3"/><text class="ink" fill="#111827" x="410.0" y="537.0" font-size="18">1/6</text>
+<text class="ink" fill="#111827" x="188.0" y="577.0" font-size="18" text-anchor="end">P(X | Y)</text><rect class="f4 swatch" fill="none" stroke="#c2410c" stroke-width="4" x="200.0" y="558.0" width="1.5" height="28" rx="3"/><text class="ink" fill="#111827" x="210.0" y="579.0" font-size="18">0</text>
+<text class="muted" fill="#374151" x="20" y="612.0" font-size="16">P(X | Y) = P(X ∩ Y) / P(Y) = 1/6 / 1/3 = ?</text>
+<rect class="s1" fill="none" stroke="#7c3aed" stroke-width="3.5" x="20" y="647.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="663.0" font-size="17">X ∩ Y</text>
+<rect class="s2" fill="none" stroke="#b45309" stroke-width="3.5" x="20" y="675.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="691.0" font-size="17">the condition Y (the outcomes we count among)</text>
+</svg>
+</figure>
+<p>The circles are the sets X and Y. The box is the universe Ω, and each element is written inside the circles of the sets it belongs to. Each bar's length is the value under it, and the bars are drawn to the same scale. The key under the picture names each colour.</p>
+<p>P(X | Y) = 1/2.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20conditional%20probability">Practise conditional probability</a></p>
+</section>
+<section>
+<h2>Almost-sure equality</h2>
+<p>A statement holds almost surely when it can fail only on an event of probability 0.</p>
+<p>In this subject, two events count as equal when they differ only by such an event.</p>
+<p>When every outcome has a weight above 0, this is ordinary equality of sets.</p>
+<p>Almost-sure equality means whether X and Y differ only by an event of probability 0. We write it as X = Y.</p>
+<p>Here X and Y are events. The answer is true or false.</p>
+<p>By definition, X = Y ⇔ P(X \ Y ∪ (Y \ X)) = 0.</p>
+<h3>A worked example</h3>
+<p>Let Ω = {1, 2, 3, 4, 5, 6}, X = {5, 6} and Y = {2, 5}.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 587.0" width="680" height="587.0" role="img" aria-label="">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="587.0"/>
+<defs>
+<clipPath id="vf92362ff7b_in0"><path d="M134.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
+<clipPath id="vf92362ff7b_out0"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM134.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
+<clipPath id="vf92362ff7b_in1"><path d="M290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
+<clipPath id="vf92362ff7b_out1"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
+</defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<rect class="f0" fill="none" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
+<rect class="uedge" fill="none" stroke="#4b5563" stroke-width="2" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
+<text class="muted" fill="#374151" x="30" y="80.0" font-size="20" font-style="italic">Ω</text>
+<circle class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" cx="262.0" cy="243.0" r="128.0"/>
+<circle class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" cx="418.0" cy="243.0" r="128.0"/>
+<text class="t6" fill="#1d4ed8" x="156.2" y="150.8" font-size="26" font-weight="700" text-anchor="end">X</text>
+<text class="t7" fill="#b91c1c" x="523.8" y="150.8" font-size="26" font-weight="700">Y</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="118.0" y="394.0" font-size="21" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="62.0" y="394.0" font-size="21" text-anchor="middle">3</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="90.0" y="394.0" font-size="21" text-anchor="middle">4</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="230.0" y="247.0" font-size="21" text-anchor="middle">6</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="447.0" y="247.0" font-size="21" text-anchor="middle">2</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="342.0" y="247.0" font-size="21" text-anchor="middle">5</text>
+<text class="ink" fill="#111827" x="188.0" y="451.0" font-size="18" text-anchor="end">P(X)</text><rect class="f6 swatch" fill="none" stroke="#1d4ed8" stroke-width="4" x="200.0" y="432.0" width="400.0" height="28" rx="3"/><text class="ink" fill="#111827" x="610.0" y="453.0" font-size="18">1/3</text>
+<text class="ink" fill="#111827" x="188.0" y="493.0" font-size="18" text-anchor="end">P(Y)</text><rect class="f7 swatch" fill="none" stroke="#b91c1c" stroke-width="4" x="200.0" y="474.0" width="400.0" height="28" rx="3"/><text class="ink" fill="#111827" x="610.0" y="495.0" font-size="18">1/3</text>
+<rect class="f1 swatch" fill="none" stroke="#7c3aed" stroke-width="4" x="20" y="543.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="559.0" font-size="17">the event</text>
+</svg>
+</figure>
+<p>The circles are the sets X and Y. The box is the universe Ω, and each element is written inside the circles of the sets it belongs to. Each bar's length is the value under it, and the bars are drawn to the same scale. The key under the picture names each colour.</p>
+<p>X = Y is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20almost-sure%20equality">Practise almost-sure equality</a></p>
+</section>
+<section>
+<h2>Almost-sure inclusion</h2>
+<p>Almost-sure inclusion means whether the part of X outside Y has probability 0. We write it as X ⊆ Y.</p>
+<p>By definition, X ⊆ Y ⇔ P(X \ Y) = 0.</p>
+<p><a href="/?ask=quiz%20me%20on%20almost-sure%20inclusion">Practise almost-sure inclusion</a></p>
+</section>
+<section>
+<h2>The intersection bound</h2>
+<p>Theorem: the intersection bound.</p>
+<p>P(X ∩ Y) ≤ P(Y)</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20intersection%20bound">Practise the intersection bound</a></p>
+</section>
+<section>
+<h2>Monotonicity</h2>
+<p>Theorem: monotonicity.</p>
+<p>X ⊆ Y ⇒ P(X) ≤ P(Y)</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20monotonicity">Practise monotonicity</a></p>
+</section>
+<section>
+<h2>The upper bound</h2>
+<p>Theorem: the upper bound.</p>
+<p>P(X) ≤ 1</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20upper%20bound">Practise the upper bound</a></p>
+</section>
+<section>
+<h2>The complement rule</h2>
+<p>Two events are disjoint when they have no outcome in common.</p>
+<p>They are also called mutually exclusive, because they cannot both happen.</p>
+<p>Theorem: the complement rule.</p>
+<p>P(Xᶜ) = 1 − P(X)</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20complement%20rule">Practise the complement rule</a></p>
+</section>
+<section>
+<h2>The addition rule</h2>
+<p>Theorem: the addition rule.</p>
+<p>P(X ∪ Y) = P(X) + P(Y) − P(X ∩ Y)</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20addition%20rule">Practise the addition rule</a></p>
+</section>
+<section>
+<h2>Bonferroni's inequality</h2>
+<p>Theorem: Bonferroni's inequality.</p>
+<p>P(X ∩ Y) ≥ P(X) + P(Y) − 1</p>
+<p>≥ means “is greater than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20Bonferroni%27s%20inequality">Practise Bonferroni's inequality</a></p>
+</section>
+<section>
+<h2>Total probability</h2>
+<p>The event Y and its complement split the sample space into two parts.</p>
+<p>So X is split into the part inside Y and the part outside Y.</p>
+<p>The general law splits the sample space into any number of disjoint events and adds all the parts.</p>
+<p>Theorem: total probability.</p>
+<p>P(X) = P(X ∩ Y) + P(X ∩ Yᶜ)</p>
+<p><a href="/?ask=quiz%20me%20on%20total%20probability">Practise total probability</a></p>
+</section>
+<section>
+<h2>Bounds of a conditional probability</h2>
+<p>Theorem: bounds of a conditional probability.</p>
+<p>P(X | Y) ≥ 0 ∧ P(X | Y) ≤ 1</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p><a href="/?ask=quiz%20me%20on%20bounds%20of%20a%20conditional%20probability">Practise bounds of a conditional probability</a></p>
+</section>
+<section>
+<h2>Non-negativity</h2>
+<p>Axiom: non-negativity.</p>
+<p>∀r ∈ Ω: w(r) ≥ 0</p>
+<p>∀ means “for every”: ∀x ∈ S: P says that P holds for every element x of S.</p>
+<p><a href="/?ask=quiz%20me%20on%20non-negativity">Practise non-negativity</a></p>
+</section>
+<section>
+<h2>Unit measure</h2>
+<p>Axiom: unit measure.</p>
+<p>Σ_{r ∈ Ω} w(r) = 1</p>
+<p><a href="/?ask=quiz%20me%20on%20unit%20measure">Practise unit measure</a></p>
+</section>
+<section>
+<h2>Finite additivity</h2>
+<p>Axiom: finite additivity.</p>
+<p>E ∩ F = ∅ ⇒ P(E ∪ F) = P(E) + P(F)</p>
+<p><a href="/?ask=quiz%20me%20on%20finite%20additivity">Practise finite additivity</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cbse-class-7/">CBSE Class 7</a></li>
+<li><a href="/course/cbse-class-8/">CBSE Class 8</a></li>
+<li><a href="/course/cbse-class-10/">CBSE Class 10</a></li>
+<li><a href="/course/cbse-class-11/">CBSE Class 11</a></li>
+<li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
+<li><a href="/course/icse-class-7/">ICSE / ISC Class 7</a></li>
+<li><a href="/course/icse-class-8/">ICSE / ISC Class 8</a></li>
+<li><a href="/course/icse-class-10/">ICSE / ISC Class 10</a></li>
+<li><a href="/course/icse-class-11/">ICSE / ISC Class 11 (ISC)</a></li>
+<li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
+<li><a href="/course/cambridge-grade-5/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Stage 5 (Primary)</a></li>
+<li><a href="/course/cambridge-grade-6/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Stage 6 (Primary)</a></li>
+<li><a href="/course/cambridge-grade-7/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Stage 7 (Lower Secondary)</a></li>
+<li><a href="/course/cambridge-grade-8/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Stage 8 (Lower Secondary)</a></li>
+<li><a href="/course/cambridge-grade-9/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 9 (IGCSE)</a></li>
+<li><a href="/course/cambridge-grade-10/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 10 (IGCSE)</a></li>
+<li><a href="/course/cambridge-grade-11/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 11 (AS Level)</a></li>
+<li><a href="/course/ib-grade-5/">IB (PYP, MYP, DP) Grade 5 (PYP)</a></li>
+<li><a href="/course/ib-grade-6/">IB (PYP, MYP, DP) Grade 6 (MYP 1)</a></li>
+<li><a href="/course/ib-grade-7/">IB (PYP, MYP, DP) Grade 7 (MYP 2)</a></li>
+<li><a href="/course/ib-grade-8/">IB (PYP, MYP, DP) Grade 8 (MYP 3)</a></li>
+<li><a href="/course/ib-grade-9/">IB (PYP, MYP, DP) Grade 9 (MYP 4)</a></li>
+<li><a href="/course/ib-grade-10/">IB (PYP, MYP, DP) Grade 10 (MYP 5)</a></li>
+<li><a href="/course/ib-grade-11/">IB (PYP, MYP, DP) Grade 11 (DP 1)</a></li>
+<li><a href="/course/ib-grade-12/">IB (PYP, MYP, DP) Grade 12 (DP 2)</a></li>
+<li><a href="/course/kerala-class-7/">Kerala State (SCERT) Class 7</a></li>
+<li><a href="/course/kerala-class-8/">Kerala State (SCERT) Class 8</a></li>
+<li><a href="/course/kerala-class-10/">Kerala State (SCERT) Class 10</a></li>
+<li><a href="/course/kerala-class-11/">Kerala State (SCERT) Plus One (Class 11)</a></li>
+<li><a href="/course/kerala-class-12/">Kerala State (SCERT) Plus Two (Class 12)</a></li>
+<li><a href="/course/jee-main-class-11-portion/">JEE Main Class 11 portion</a></li>
+<li><a href="/course/jee-main-class-12-portion/">JEE Main Class 12 portion</a></li>
+<li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
+<li><a href="/course/gate-cs-engineering-mathematics/">GATE Computer Science Engineering mathematics</a></li>
+<li><a href="/course/cat-quant/">CAT Quantitative Ability</a></li>
+<li><a href="/course/sat-math/">SAT (Math) Math</a></li>
+<li><a href="/course/ktu-btech-cse-mathematics/">KTU B.Tech Computer Science and Engineering Mathematics for computing</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

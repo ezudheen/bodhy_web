@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groups: remainders under addition: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A group is a set with an operation that combines any two elements into an element of the set. The operation is associative, there is an identity element, and…">
+<link rel="canonical" href="https://www.bodhy.io/learn/groups/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Groups: remainders under addition: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A group is a set with an operation that combines any two elements into an element of the set. The operation is associative, there is an identity element, and…">
+<meta property="og:url" content="https://www.bodhy.io/learn/groups/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Groups: remainders under addition</h1>
+<p><a class="go" href="/?ask=teach%20me%20Groups%3A%20remainders%20under%20addition">Learn Groups: remainders under addition with the tutor</a></p>
+<section>
+<h2>Inverse in ℤₙ</h2>
+<p>A group is a set with an operation that combines any two elements into an element of the set.</p>
+<p>The operation is associative, there is an identity element, and every element has an inverse.</p>
+<p>The elements of the group ℤₙ are the n remainders on division by n.</p>
+<p>The operation adds two elements and keeps the remainder of the sum on division by n. The identity element is 0.</p>
+<p>The inverse of an element is the element that combines with it to give the identity element.</p>
+<p>Inverse in ℤₙ means the element that adds to X to give 0. We write it as inverse(X, n).</p>
+<p>Here X is an element and n is a modulus, and the result is a number.</p>
+<p>For the group ℤₙ under addition, inverse(X, n) = (n − X) mod n.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let X = 2 and n = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="the inverse in ℤₙ">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<ellipse class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="340.0" cy="230.0" rx="120.0" ry="120.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 119.6 L340.0 110.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M435.6 285.2 L443.9 290.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M244.4 285.2 L236.1 290.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="145.1" font-size="18.0" text-anchor="middle">0</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="419.0" y="281.9" font-size="18.0" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="261.0" y="281.9" font-size="18.0" text-anchor="middle">2</text>
+<circle class="t6" fill="#1d4ed8" cx="236.1" cy="290.0" r="9.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="228.1" y="260.0" font-size="18.0" text-anchor="end">X = 2</text>
+<circle class="t4" fill="#9a3412" cx="443.9" cy="290.0" r="9.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="453.9" y="274.3" font-size="18.0" text-anchor="start">−X = ?</text>
+</svg>
+</figure>
+<p>The picture shows the elements of the group round a circle, with an element and the one that brings it back to 0. The circle with the numbers round it is a clock face. The point marked X is an element. The point is the inverse in ℤₙ.</p>
+<p>inverse(X, n) = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20inverse%20in%20%E2%84%A4%E2%82%99">Practise inverse in ℤₙ</a></p>
+</section>
+<section>
+<h2>Order of an element of ℤₙ</h2>
+<p>The order of an element is the smallest positive number of copies of it that combine to give the identity element.</p>
+<p>Order of an element of ℤₙ means the smallest positive number of copies of X whose sum is 0 in ℤₙ. We write it as order(X, n).</p>
+<p>For the group ℤₙ under addition, order(X, n) = n / gcd(X, n).</p>
+<p>gcd(X, Y) is the greatest common divisor of X and Y: the largest whole number that divides both.</p>
+<h3>A worked example</h3>
+<p>Let X = 2 and n = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="the order of an element">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<ellipse class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="340.0" cy="230.0" rx="120.0" ry="120.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 119.6 L340.0 110.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M435.6 285.2 L443.9 290.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M244.4 285.2 L236.1 290.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="145.1" font-size="18.0" text-anchor="middle">0</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="419.0" y="281.9" font-size="18.0" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="261.0" y="281.9" font-size="18.0" text-anchor="middle">2</text>
+<path class="s1" fill="none" stroke="#7c3aed" stroke-width="3.5" stroke-linejoin="round" d="M340.0 110.0 L236.1 290.0 L443.9 290.0 Z"/>
+<circle class="t1" fill="#6d28d9" cx="340.0" cy="110.0" r="6.0"/>
+<circle class="t1" fill="#6d28d9" cx="236.1" cy="290.0" r="6.0"/>
+<circle class="t1" fill="#6d28d9" cx="443.9" cy="290.0" r="6.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="381.3" font-size="18.0" text-anchor="middle">order of 2 in ℤ3 = ?</text>
+</svg>
+</figure>
+<p>The picture shows the elements of the group round a circle, and the ones visited by adding 2 again and again. The circle with the numbers round it is a clock face. The shape is the path of the multiples of 2. The point is a multiple of 2. X is an element.</p>
+<p>order(X, n) = 3.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20order%20of%20an%20element%20of%20%E2%84%A4%E2%82%99">Practise order of an element of ℤₙ</a></p>
+</section>
+<section>
+<h2>An element plus its inverse is 0</h2>
+<p>Theorem: an element plus its inverse is 0.</p>
+<p>X &lt; n ⇒ (X + inverse(X, n)) mod n = 0</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<h3>A worked example</h3>
+<p>Let X = 2 and n = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="the inverse in ℤₙ">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<ellipse class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="340.0" cy="230.0" rx="120.0" ry="120.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 119.6 L340.0 110.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M435.6 285.2 L443.9 290.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M244.4 285.2 L236.1 290.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="145.1" font-size="18.0" text-anchor="middle">0</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="419.0" y="281.9" font-size="18.0" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="261.0" y="281.9" font-size="18.0" text-anchor="middle">2</text>
+<circle class="t6" fill="#1d4ed8" cx="236.1" cy="290.0" r="9.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="228.1" y="260.0" font-size="18.0" text-anchor="end">X = 2</text>
+<circle class="t4" fill="#9a3412" cx="443.9" cy="290.0" r="9.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="453.9" y="274.3" font-size="18.0" text-anchor="start">−X = ?</text>
+</svg>
+</figure>
+<p>The picture shows the elements of the group round a circle, with an element and the one that brings it back to 0. The circle with the numbers round it is a clock face. The point marked X is an element. The point is the inverse in ℤₙ.</p>
+<p>X &lt; n ⇒ (X + inverse(X, n)) mod n = 0 is true.</p>
+<p>So X &lt; n ⇒ (X + inverse(X, n)) mod n = 0. This holds in every example.</p>
+<p><a href="/?ask=quiz%20me%20on%20an%20element%20plus%20its%20inverse%20is%200">Practise an element plus its inverse is 0</a></p>
+</section>
+<section>
+<h2>The order of an element divides the order of the group</h2>
+<p>The order of a group is the number of its elements. The order of ℤₙ is n.</p>
+<p>By Lagrange's theorem, the order of each element of a finite group divides the order of the group.</p>
+<p>Theorem: the order of an element divides the order of the group.</p>
+<p>X &lt; n ∧ X &gt; 0 ⇒ n mod order(X, n) = 0</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20order%20of%20an%20element%20divides%20the%20order%20of%20the%20group">Practise the order of an element divides the order of the group</a></p>
+</section>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

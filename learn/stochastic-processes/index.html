@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markov chains: first ideas: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A Markov chain is a random process that moves from state to state in steps. The chance of the next state depends only on the present state, and not on the…">
+<link rel="canonical" href="https://www.bodhy.io/learn/stochastic-processes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Markov chains: first ideas: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A Markov chain is a random process that moves from state to state in steps. The chance of the next state depends only on the present state, and not on the…">
+<meta property="og:url" content="https://www.bodhy.io/learn/stochastic-processes/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Markov chains: first ideas</h1>
+<p><a class="go" href="/?ask=teach%20me%20Markov%20chains%3A%20first%20ideas">Learn Markov chains: first ideas with the tutor</a></p>
+<section>
+<h2>Chance of state 1 after one step</h2>
+<p>A Markov chain is a random process that moves from state to state in steps.</p>
+<p>The chance of the next state depends only on the present state, and not on the earlier states.</p>
+<p>The chain of this lesson has two states, 1 and 2. In one step it moves to the other state or stays.</p>
+<p>The chances of moving and staying from a state add up to 1.</p>
+<p>The chain can be in state 1 after a step in two ways. It was in state 1 and stayed, or it was in state 2 and moved.</p>
+<p>The chances of these two ways are added.</p>
+<p>Chance of state 1 after one step means the chance of being in state 1 after one more step. We write it as next chance(X, Y, Z).</p>
+<p>Here X is a present chance in tenths of state 1, Y is a chance in tenths of leaving state 1 and Z is a chance in tenths of returning to state 1, and the result is a number.</p>
+<p>For a chain with two states, next chance(X, Y, Z) = X / 10 × (1 − Y / 10) + (1 − X / 10) × (Z / 10).</p>
+<h3>A worked example</h3>
+<p>Let X = 4, Y = 6 and Z = 8.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372.3" width="680" height="372.3" role="img" aria-label="a two-state Markov chain">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="372.3"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="227.0" cy="227.0" r="24.0"/><text class="ink" fill="#111827" x="227.0" y="233.0" font-size="17" text-anchor="middle">1</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="453.0" cy="227.0" r="24.0"/><text class="ink" fill="#111827" x="453.0" y="233.0" font-size="17" text-anchor="middle">2</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M251.0 227.0 Q339.0 245.0 427.0 227.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="339.0" y="254.6" font-size="16.0" text-anchor="middle">3/5</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M429.0 227.0 Q341.0 209.0 253.0 227.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="341.0" y="210.6" font-size="16.0" text-anchor="middle">4/5</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M215.0 206.6 C193.4 159.8 260.6 159.8 239.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="227.0" y="161.8" font-size="16.0" text-anchor="middle">2/5</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M441.0 206.6 C419.4 159.8 486.6 159.8 465.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="453.0" y="161.8" font-size="16.0" text-anchor="middle">1/5</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="318.0" font-size="18.0" text-anchor="middle">long run in state 1: π = ?</text>
+<text class="t1 halo" fill="#6d28d9" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="346.3" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows the two states of the chain and the chances of moving between them. The label shows the stationary chance of state 1. X is a present chance in tenths of state 1.</p>
+<p>next chance(X, Y, Z) = 16/25.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20chance%20of%20state%201%20after%20one%20step">Practise chance of state 1 after one step</a></p>
+</section>
+<section>
+<h2>Stationary chance of state 1</h2>
+<p>A stationary distribution is a set of chances for the states that a step does not change.</p>
+<p>When every move of this chain has a chance between 0 and 1, the chances approach it from any start.</p>
+<p>Stationary chance of state 1 means the chance of state 1 that a step leaves unchanged, which is also its chance in the long run. We write it as π(Y, Z).</p>
+<p>Here Y is a chance in tenths of leaving state 1 and Z is a chance in tenths of returning to state 1, and the result is a number.</p>
+<p>For a chain with two states, π(Y, Z) = Z / (Y + Z).</p>
+<h3>A worked example</h3>
+<p>Let Y = 5 and Z = 8.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372.0" width="680" height="372.0" role="img" aria-label="a two-state Markov chain">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="372.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="227.0" cy="227.0" r="24.0"/><text class="ink" fill="#111827" x="227.0" y="233.0" font-size="17" text-anchor="middle">1</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="453.0" cy="227.0" r="24.0"/><text class="ink" fill="#111827" x="453.0" y="233.0" font-size="17" text-anchor="middle">2</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M251.0 227.0 Q339.0 245.0 427.0 227.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="339.0" y="254.6" font-size="16.0" text-anchor="middle">1/2</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M429.0 227.0 Q341.0 209.0 253.0 227.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="341.0" y="210.6" font-size="16.0" text-anchor="middle">4/5</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M215.0 206.6 C193.4 159.8 260.6 159.8 239.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="227.0" y="161.8" font-size="16.0" text-anchor="middle">1/2</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M441.0 206.6 C419.4 159.8 486.6 159.8 465.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="453.0" y="161.8" font-size="16.0" text-anchor="middle">1/5</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="318.0" font-size="18.0" text-anchor="middle">long run in state 1: π = ?</text>
+</svg>
+</figure>
+<p>The picture shows the two states of the chain and the chances of moving between them. The label shows the stationary chance of state 1.</p>
+<p>π(Y, Z) = 8/13.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20stationary%20chance%20of%20state%201">Practise stationary chance of state 1</a></p>
+</section>
+<section>
+<h2>a step does not change the stationary distribution</h2>
+<p>Theorem: a step does not change the stationary distribution.</p>
+<p>π(Y, Z) × (1 − Y / 10) + (1 − π(Y, Z)) × (Z / 10) = π(Y, Z)</p>
+<h3>A worked example</h3>
+<p>Let Y = 5 and Z = 8.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372.0" width="680" height="372.0" role="img" aria-label="a two-state Markov chain">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="372.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="227.0" cy="227.0" r="24.0"/><text class="ink" fill="#111827" x="227.0" y="233.0" font-size="17" text-anchor="middle">1</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="453.0" cy="227.0" r="24.0"/><text class="ink" fill="#111827" x="453.0" y="233.0" font-size="17" text-anchor="middle">2</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M251.0 227.0 Q339.0 245.0 427.0 227.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="339.0" y="254.6" font-size="16.0" text-anchor="middle">1/2</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M429.0 227.0 Q341.0 209.0 253.0 227.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="341.0" y="210.6" font-size="16.0" text-anchor="middle">4/5</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M215.0 206.6 C193.4 159.8 260.6 159.8 239.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="227.0" y="161.8" font-size="16.0" text-anchor="middle">1/2</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M441.0 206.6 C419.4 159.8 486.6 159.8 465.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="453.0" y="161.8" font-size="16.0" text-anchor="middle">1/5</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="318.0" font-size="18.0" text-anchor="middle">long run in state 1: π = ?</text>
+</svg>
+</figure>
+<p>The picture shows the two states of the chain and the chances of moving between them. The label shows the stationary chance of state 1.</p>
+<p>π(Y, Z) × (1 − Y / 10) + (1 − π(Y, Z)) × (Z / 10) = 8/13.</p>
+<p>π(Y, Z) = 8/13.</p>
+<p>π(Y, Z) × (1 − Y / 10) + (1 − π(Y, Z)) × (Z / 10) = π(Y, Z) is true.</p>
+<p>So π(Y, Z) × (1 − Y / 10) + (1 − π(Y, Z)) × (Z / 10) = π(Y, Z). This holds in every example.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20step%20does%20not%20change%20the%20stationary%20distribution">Practise a step does not change the stationary distribution</a></p>
+</section>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coding and decoding: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Coding changes a word into a code by a fixed rule. Decoding uses the rule backwards to find the word. Many codes use the place of a letter in the alphabet.…">
+<link rel="canonical" href="https://www.bodhy.io/learn/coding-decoding/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Coding and decoding: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Coding changes a word into a code by a fixed rule. Decoding uses the rule backwards to find the word. Many codes use the place of a letter in the alphabet.…">
+<meta property="og:url" content="https://www.bodhy.io/learn/coding-decoding/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Coding and decoding</h1>
+<p><a class="go" href="/?ask=teach%20me%20Coding%20and%20decoding">Learn Coding and decoding with the tutor</a></p>
+<section>
+<h2>Letter shifted forward</h2>
+<p>Coding changes a word into a code by a fixed rule. Decoding uses the rule backwards to find the word.</p>
+<p>Many codes use the place of a letter in the alphabet. The English alphabet has 26 letters, from A at place 1 to Z at place 26.</p>
+<p>A shift code replaces each letter by the letter a fixed number of places further on in the alphabet.</p>
+<p>After Z the count begins again at A. The word is decoded by moving every letter back by the same number of places.</p>
+<p>Letter shifted forward means the place of the letter K places after the letter at place P, wrapping from Z back to A. We write it as place after shift(P, K).</p>
+<p>Here P is a letter position and K is a shift, and the result is a number.</p>
+<p>The formula is place after shift(P, K) = (P + K − 1) mod 26 + 1.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let P = 17 and K = 2.</p>
+<p>place after shift(P, K) = 19.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20letter%20shifted%20forward">Practise letter shifted forward</a></p>
+</section>
+<section>
+<h2>Letter shifted back</h2>
+<p>Letter shifted back means the place of the letter K places before the letter at place P, wrapping from A back to Z. We write it as place before shift(P, K).</p>
+<p>The formula is place before shift(P, K) = (P − K − 1 + 26) mod 26 + 1.</p>
+<h3>A worked example</h3>
+<p>Let P = 17 and K = 2.</p>
+<p>place before shift(P, K) = 15.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20letter%20shifted%20back">Practise letter shifted back</a></p>
+</section>
+<section>
+<h2>Opposite letter</h2>
+<p>The opposite of a letter is found by writing the alphabet backwards under the alphabet.</p>
+<p>So A and Z are opposite, B and Y are opposite, and so on.</p>
+<p>The two places always add up to 27.</p>
+<p>Opposite letter means the place of the letter that is as far from Z as the letter at place P is from A. We write it as opposite place(P).</p>
+<p>Here P is a letter position, and the result is a number.</p>
+<p>The formula is opposite place(P) = 27 − P.</p>
+<h3>A worked example</h3>
+<p>Let P = 17.</p>
+<p>opposite place(P) = 10.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20opposite%20letter">Practise opposite letter</a></p>
+</section>
+<section>
+<h2>a letter and its opposite</h2>
+<p>A letter and its opposite means the sum of the places of a letter and its opposite letter, which is always 27. We write it as sum(P).</p>
+<p>The formula is sum(P) = P + (27 − P).</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20letter%20and%20its%20opposite">Practise a letter and its opposite</a></p>
+</section>
+<section>
+<h2>Value of a word of one repeated letter</h2>
+<p>In some codes the value of a word is the sum of the places of its letters.</p>
+<p>When all the letters are the same, the sum is the place of that letter times the number of letters.</p>
+<p>Value of a word of one repeated letter means the code value of a word of N copies of the letter at place P, when a word's value is the sum of its letters' places. We write it as value(P, N).</p>
+<p>Here P is a letter position and N is a number of letters, and the result is a number.</p>
+<p>The formula is value(P, N) = PN.</p>
+<p><a href="/?ask=quiz%20me%20on%20value%20of%20a%20word%20of%20one%20repeated%20letter">Practise value of a word of one repeated letter</a></p>
+</section>
+<section>
+<h2>Shifting back undoes shifting forward</h2>
+<p>Theorem: shifting back undoes shifting forward.</p>
+<p>place before shift(place after shift(P, K), K) = P</p>
+<p><a href="/?ask=quiz%20me%20on%20shifting%20back%20undoes%20shifting%20forward">Practise shifting back undoes shifting forward</a></p>
+</section>
+<section>
+<h2>The opposite of the opposite is the letter</h2>
+<p>Theorem: the opposite of the opposite is the letter.</p>
+<p>opposite place(opposite place(P)) = P</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20opposite%20of%20the%20opposite%20is%20the%20letter">Practise the opposite of the opposite is the letter</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/placement-reasoning/">Campus placement (company tests) Logical reasoning</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

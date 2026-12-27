@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recursion, greedy algorithms and dynamic programming: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Divide and conquer splits a problem into smaller separate problems, solves each one, and combines the results.">
+<link rel="canonical" href="https://www.bodhy.io/learn/recursion-dp/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Recursion, greedy algorithms and dynamic programming: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Divide and conquer splits a problem into smaller separate problems, solves each one, and combines the results.">
+<meta property="og:url" content="https://www.bodhy.io/learn/recursion-dp/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Recursion, greedy algorithms and dynamic programming</h1>
+<p><a class="go" href="/?ask=teach%20me%20Recursion%2C%20greedy%20algorithms%20and%20dynamic%20programming">Learn Recursion, greedy algorithms and dynamic programming with the tutor</a></p>
+<section>
+<h2>Technique for a task</h2>
+<p>Divide and conquer splits a problem into smaller separate problems, solves each one, and combines the results.</p>
+<p>Dynamic programming is used when the same smaller problems return. It solves each of them once and keeps the result.</p>
+<p>A greedy algorithm takes the best choice at each step and never changes it. The result is best for some problems only.</p>
+<p>Technique for a task means the technique that the usual algorithm for task X uses. We write it as technique(X).</p>
+<p>Here X is a task, and the result is a technique.</p>
+<h3>A worked example</h3>
+<p>Let X = merge sort.</p>
+<p>technique(X) = divide and conquer.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20technique%20for%20a%20task">Practise technique for a task</a></p>
+</section>
+<section>
+<h2>Number of moves of the Tower of Hanoi</h2>
+<p>A recursive algorithm solves a problem by solving smaller cases of the same problem.</p>
+<p>It needs a base case, which is a small case that it solves directly.</p>
+<p>The Tower of Hanoi has three pegs and discs of different sizes. All discs begin on one peg, the largest at the bottom.</p>
+<p>Each move takes one top disc to another peg. A disc is never put on a smaller one.</p>
+<p>Number of moves of the Tower of Hanoi means the fewest moves that carry N discs from one peg to another with no disc ever on a smaller one. We write it as moves(N).</p>
+<p>Here N is a number of discs, and the result is a number.</p>
+<p>The formula is moves(N) = 2^N − 1.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let N = 5.</p>
+<p>moves(N) = 31.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20moves%20of%20the%20Tower%20of%20Hanoi">Practise number of moves of the Tower of Hanoi</a></p>
+</section>
+<section>
+<h2>Number of cells of the knapsack table</h2>
+<p>Dynamic programming keeps the results of smaller problems in the cells of a table.</p>
+<p>The first row and the first column stand for the empty cases.</p>
+<p>In the 0/1 knapsack each item has a weight and a value, and it is taken whole or left.</p>
+<p>The aim is the greatest total value with a total weight that is not above the capacity.</p>
+<p>Number of cells of the knapsack table means the number of cells of the knapsack table for N items and capacity W, with 0 items and capacity 0 included. We write it as knapsack cells(N, W).</p>
+<p>Here N is a number of items and W is a capacity, and the result is a number.</p>
+<p>The formula is knapsack cells(N, W) = (N + 1) × (W + 1).</p>
+<h3>A worked example</h3>
+<p>Let N = 5 and W = 8.</p>
+<p>knapsack cells(N, W) = 54.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20cells%20of%20the%20knapsack%20table">Practise number of cells of the knapsack table</a></p>
+</section>
+<section>
+<h2>Number of cells of the LCS table</h2>
+<p>A subsequence keeps some items of a sequence in their order. The items need not be neighbours.</p>
+<p>The longest common subsequence, LCS for short, is the longest one that two sequences share.</p>
+<p>Number of cells of the LCS table means the number of cells of the table for sequences of lengths M and N, with length 0 included. We write it as LCS cells(M, N).</p>
+<p>Here M and N are sequence lengths, and the result is a number.</p>
+<p>The formula is LCS cells(M, N) = (M + 1) × (N + 1).</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20cells%20of%20the%20LCS%20table">Practise number of cells of the LCS table</a></p>
+</section>
+<section>
+<h2>Number of calls of naive recursive Fibonacci</h2>
+<p>The Fibonacci numbers begin with 0 and 1, and each later one is the sum of the two before it.</p>
+<p>The naive algorithm calls itself for terms N − 1 and N − 2. Terms 0 and 1 need one call each.</p>
+<p>So the calls for term N are the calls for the two earlier terms, plus one.</p>
+<p>Number of calls of naive recursive Fibonacci means the number of calls naive recursive Fibonacci makes for term N, where N is at most 6. We write it as calls(N).</p>
+<p>Here N is a place in the Fibonacci sequence, and the result is a number.</p>
+<p>For terms 1 to 6, calls(N) = if N &lt; 2 then 1 else if N = 2 then 3 else if N = 3 then 5 else if N = 4 then 9 else if N = 5 then 15 else 25.</p>
+<p>if P then X else Y gives X when P is true, and Y when it is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20calls%20of%20naive%20recursive%20Fibonacci">Practise number of calls of naive recursive Fibonacci</a></p>
+</section>
+<section>
+<h2>One more disc doubles the moves and adds one</h2>
+<p>Theorem: one more disc doubles the moves and adds one.</p>
+<p>moves(N + 1) = 2 × moves(N) + 1</p>
+<p><a href="/?ask=quiz%20me%20on%20one%20more%20disc%20doubles%20the%20moves%20and%20adds%20one">Practise one more disc doubles the moves and adds one</a></p>
+</section>
+<section>
+<h2>a Fibonacci number by dynamic programming</h2>
+<p>Here is an algorithm for “a Fibonacci number by dynamic programming”:</p>
+<p>Let N be a whole number from 2 to 10.
+Let F be the list [0, 1].
+For each I from 2 to N:
+  Append item (I minus 1) of F plus item (I minus 2) of F to F.
+Give item N of F as the answer.</p>
+<p>Fibonacci number 0 is 0 and number 1 is 1. Each later number is the sum of the two before it. The list F keeps every number found.</p>
+<p>It takes N as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>Its answer is item N of F.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20Fibonacci%20number%20by%20dynamic%20programming">Practise a Fibonacci number by dynamic programming</a></p>
+</section>
+<section>
+<h2>The number of ways to climb N stairs, one or two at a time</h2>
+<p>Here is an algorithm for “the number of ways to climb N stairs, one or two at a time”:</p>
+<p>Let N be a whole number from 1 to 8.
+Let Ways be the list [1, 1].
+For each I from 2 to N:
+  Append item (I minus 1) of Ways plus item (I minus 2) of Ways to Ways.
+Give item N of Ways as the answer.</p>
+<p>The last step comes from stair N − 1 or from stair N − 2, so the ways to reach those two stairs are added.</p>
+<p>Its answer is item N of Ways.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20number%20of%20ways%20to%20climb%20N%20stairs%2C%20one%20or%20two%20at%20a%20time">Practise the number of ways to climb N stairs, one or two at a time</a></p>
+</section>
+<section>
+<h2>The number of ways to make the amount X from the coins C</h2>
+<p>Here is an algorithm for “the number of ways to make the amount X from the coins C”:</p>
+<p>Let C be a list of 1 to 3 whole numbers from 1 to 5.
+Let X be a whole number from 1 to 8.
+Assume for every I from 1 to the length of C minus 1, item I of C is greater than item (I minus 1) of C.
+Let Ways be the list [1].
+For each A from 1 to X:
+  Append 0 to Ways.
+For each I from 0 to the length of C minus 1:
+  Let Face be item I of C.
+  For each S from Face to X:
+    Set item S of Ways to item S of Ways plus item (S minus Face) of Ways.
+Give item X of Ways as the answer.</p>
+<p>C lists the values of the coins, and each kind of coin may be used many times. The order of the coins does not matter.</p>
+<p>It takes C and X as its inputs, given in the first lines.</p>
+<p>Its answer is item X of Ways.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20number%20of%20ways%20to%20make%20the%20amount%20X%20from%20the%20coins%20C">Practise the number of ways to make the amount X from the coins C</a></p>
+</section>
+<section>
+<h2>The fewest coins for the amount X by the greedy method</h2>
+<p>Here is an algorithm for “the fewest coins for the amount X by the greedy method”:</p>
+<p>Let X be a whole number from 1 to 40.
+Let Coins be the list [10, 5, 2, 1].
+Let Left be X.
+Let Count be 0.
+For each I from 0 to 3:
+  While Left is at least item I of Coins:
+    Subtract item I of Coins from Left.
+    Add 1 to Count.
+Give Count as the answer.</p>
+<p>The coins are 10, 5, 2 and 1. The greedy method takes the largest coin that still fits. This gives the fewest coins for these values, but not for every set of values.</p>
+<p>It takes X as its input, given in the first line.</p>
+<p>The steps before the last line compute Count. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20fewest%20coins%20for%20the%20amount%20X%20by%20the%20greedy%20method">Practise the fewest coins for the amount X by the greedy method</a></p>
+</section>
+<section>
+<h2>The greatest value a 0/1 knapsack can hold</h2>
+<p>Here is an algorithm for “the greatest value a 0/1 knapsack can hold”:</p>
+<p>Let Wt be a list of 2 to 3 whole numbers from 1 to 4.
+Let Val be a list of 2 to 3 whole numbers from 1 to 9.
+Let Cap be a whole number from 1 to 6.
+Assume the length of Wt is the length of Val.
+Let Best be the empty list.
+For each C from 0 to Cap:
+  Append 0 to Best.
+For each I from 0 to the length of Wt minus 1:
+  Let W be item I of Wt.
+  Let V be item I of Val.
+  For each K from 0 to Cap minus W:
+    Set C to Cap minus K.
+    Let Take be item (C minus W) of Best plus V.
+    If Take is greater than item C of Best:
+      Set item C of Best to Take.
+Give item Cap of Best as the answer.</p>
+<p>Wt lists the weights of the items and Val lists their values. Each item is taken whole or left. The total weight is at most Cap.</p>
+<p>It takes Wt, Val and Cap as its inputs, given in the first lines.</p>
+<p>Its answer is item Cap of Best.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20greatest%20value%20a%200%2F1%20knapsack%20can%20hold">Practise the greatest value a 0/1 knapsack can hold</a></p>
+</section>
+<section>
+<h2>The length of the longest common subsequence</h2>
+<p>Here is an algorithm for “the length of the longest common subsequence”:</p>
+<p>Let U be a list of 1 to 4 whole numbers from 1 to 2.
+Let V be a list of 1 to 4 whole numbers from 1 to 2.
+Picture U as a word.
+Picture V as a word.
+Let M be the length of U.
+Let N be the length of V.
+Let R be N plus 1.
+Let T be the empty list.
+For each K from 0 to (M plus 1) times R minus 1:
+  Append 0 to T.
+For each I from 1 to M:
+  For each J from 1 to N:
+    Let Here be I times R plus J.
+    If item (I minus 1) of U is item (J minus 1) of V:
+      Set item Here of T to item (Here minus R minus 1) of T plus 1.
+    Otherwise:
+      Set item Here of T to the larger of item (Here minus R) of T and item (Here minus 1) of T.
+Give item (M times R plus N) of T as the answer.</p>
+<p>Each letter is a number: 1 is a, 2 is b, and so on. A subsequence keeps the order of the letters, but they need not be neighbours.</p>
+<p>It takes U and V as its inputs, given in the first lines.</p>
+<p>Its answer is item M times R plus N of T.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20length%20of%20the%20longest%20common%20subsequence">Practise the length of the longest common subsequence</a></p>
+</section>
+<section>
+<h2>The number of moves of the Tower of Hanoi with N discs</h2>
+<p>Here is an algorithm for “the number of moves of the Tower of Hanoi with N discs”:</p>
+<p>Let N be a whole number from 1 to 6.
+Let Moves be the list [0].
+For each I from 1 to N:
+  Append 2 times item (I minus 1) of Moves plus 1 to Moves.
+Give item N of Moves as the answer.</p>
+<p>To move I discs, move I − 1 discs aside, move the largest disc, and move the I − 1 discs back on it.</p>
+<p>Its answer is item N of Moves.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20number%20of%20moves%20of%20the%20Tower%20of%20Hanoi%20with%20N%20discs">Practise the number of moves of the Tower of Hanoi with N discs</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/gate-cs-algorithms/">GATE Computer Science Algorithms</a></li>
+<li><a href="/course/programming-dsa-algorithm-design/">Programming, algorithms and data structures Algorithm design and analysis</a></li>
+<li><a href="/course/placement-coding/">Campus placement (company tests) Coding round</a></li>
+<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

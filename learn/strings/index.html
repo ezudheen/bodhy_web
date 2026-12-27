@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strings and string algorithms: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A string is a finite sequence of letters taken from an alphabet. Its length is the number of letters in it. The empty string has no letters, so its length is…">
+<link rel="canonical" href="https://www.bodhy.io/learn/strings/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Strings and string algorithms: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A string is a finite sequence of letters taken from an alphabet. Its length is the number of letters in it. The empty string has no letters, so its length is…">
+<meta property="og:url" content="https://www.bodhy.io/learn/strings/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Strings and string algorithms</h1>
+<p><a class="go" href="/?ask=teach%20me%20Strings%20and%20string%20algorithms">Learn Strings and string algorithms with the tutor</a></p>
+<section>
+<h2>Number of substrings</h2>
+<p>A string is a finite sequence of letters taken from an alphabet. Its length is the number of letters in it.</p>
+<p>The empty string has no letters, so its length is 0.</p>
+<p>A substring is a block of neighbouring letters of a string. A prefix is a substring at the beginning of the string.</p>
+<p>Here substrings are counted by their places. Equal blocks at different places are counted separately.</p>
+<p>Number of substrings means the number of non-empty substrings of a string of N letters, one for each choice of a start and an end. We write it as substrings(N).</p>
+<p>Here N is a string length, and the result is a number.</p>
+<p>The formula is substrings(N) = N × (N + 1) / 2.</p>
+<h3>A worked example</h3>
+<p>Let N = 5.</p>
+<p>substrings(N) = 15.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20substrings">Practise number of substrings</a></p>
+</section>
+<section>
+<h2>Number of prefixes</h2>
+<p>Number of prefixes means the number of prefixes of a string of N letters, the empty prefix included. We write it as prefixes(N).</p>
+<p>The formula is prefixes(N) = N + 1.</p>
+<h3>A worked example</h3>
+<p>Let N = 5.</p>
+<p>prefixes(N) = 6.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20prefixes">Practise number of prefixes</a></p>
+</section>
+<section>
+<h2>Number of strings</h2>
+<p>Number of strings means the number of strings of length N made from an alphabet of K letters. We write it as strings(K, N).</p>
+<p>Here K is an alphabet size and N is a short string length, and the result is a number.</p>
+<p>The formula is strings(K, N) = K^N.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let K = 18 and N = 3.</p>
+<p>strings(K, N) = 5832.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20strings">Practise number of strings</a></p>
+</section>
+<section>
+<h2>Number of shifts of naive matching</h2>
+<p>String matching looks for a short string, the pattern, inside a longer string, the text.</p>
+<p>A shift is a place in the text where the pattern may begin.</p>
+<p>The naive algorithm tries every shift. At each shift it compares letter by letter and stops at the first difference.</p>
+<p>Number of shifts of naive matching means the number of places where the naive algorithm tries a pattern of M letters in a text of N letters. We write it as shifts(N, M).</p>
+<p>Here N is a string length and M is a short string length, and the result is a number.</p>
+<p>The formula is shifts(N, M) = N − M + 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20shifts%20of%20naive%20matching">Practise number of shifts of naive matching</a></p>
+</section>
+<section>
+<h2>Largest number of comparisons of naive matching</h2>
+<p>Largest number of comparisons of naive matching means the largest number of letter comparisons the naive algorithm makes, up to M at each shift. We write it as comparisons(N, M).</p>
+<p>The formula is comparisons(N, M) = (N − M + 1) × M.</p>
+<p><a href="/?ask=quiz%20me%20on%20largest%20number%20of%20comparisons%20of%20naive%20matching">Practise largest number of comparisons of naive matching</a></p>
+</section>
+<section>
+<h2>a string has at least as many substrings as non-empty prefixes</h2>
+<p>Theorem: a string has at least as many substrings as non-empty prefixes.</p>
+<p>substrings(N) ≥ prefixes(N) − 1</p>
+<p>≥ means “is greater than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20string%20has%20at%20least%20as%20many%20substrings%20as%20non-empty%20prefixes">Practise a string has at least as many substrings as non-empty prefixes</a></p>
+</section>
+<section>
+<h2>Naive pattern search</h2>
+<p>Here is an algorithm for “naive pattern search”:</p>
+<p>Let T be a list of 4 to 6 whole numbers from 1 to 2.
+Let P be a list of 2 whole numbers from 1 to 2.
+Picture P as a word.
+Picture T as a word.
+Let Count be 0.
+For each S from 0 to the length of T minus the length of P:
+  Let Match be true.
+  For each J from 0 to the length of P minus 1:
+    If item (S plus J) of T is not item J of P:
+      Set Match to false.
+  If Match:
+    Add 1 to Count.
+Give Count as the answer.</p>
+<p>Each letter is a number: 1 is a, 2 is b, and so on. T is the text and P is the pattern. The result is the number of places where P occurs in T.</p>
+<p>It takes T and P as its inputs, given in the first lines.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute Count. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20naive%20pattern%20search">Practise naive pattern search</a></p>
+</section>
+<section>
+<h2>Reversing a word</h2>
+<p>Here is an algorithm for “reversing a word”:</p>
+<p>Let W be a list of 1 to 6 whole numbers from 1 to 26.
+Picture W as a word.
+Let N be the length of W.
+For each I from 0 to N divided by 2 minus 1:
+  Swap items I and (N minus 1 minus I) of W.
+Give W as the answer.</p>
+<p>Each letter is a number: 1 is a, 2 is b, and so on.</p>
+<p>It takes W as its input, given in the first line.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p>The steps before the last line compute W. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20reversing%20a%20word">Practise reversing a word</a></p>
+</section>
+<section>
+<h2>Checking whether a word is a palindrome</h2>
+<p>Here is an algorithm for “checking whether a word is a palindrome”:</p>
+<p>Let W be a list of 1 to 5 whole numbers from 1 to 2.
+Picture W as a word.
+Let Lo be 0.
+Let Hi be the length of W minus 1.
+Let Same be 1.
+While Lo is less than Hi and Same is 1:
+  If item Lo of W is not item Hi of W:
+    Set Same to 0.
+  Add 1 to Lo.
+  Subtract 1 from Hi.
+Give whether Same is 1 as the answer.</p>
+<p>Each letter is a number: 1 is a, 2 is b, and so on. A palindrome reads the same forwards and backwards.</p>
+<p>Its answer is true when Same is 1, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20whether%20a%20word%20is%20a%20palindrome">Practise checking whether a word is a palindrome</a></p>
+</section>
+<section>
+<h2>The Hamming distance of two words</h2>
+<p>Here is an algorithm for “the Hamming distance of two words”:</p>
+<p>Let U be a list of 4 whole numbers from 1 to 3.
+Let V be a list of 4 whole numbers from 1 to 3.
+Picture U as a word.
+Picture V as a word.
+Let D be 0.
+For each I from 0 to the length of U minus 1:
+  If item I of U is not item I of V:
+    Add 1 to D.
+Give D as the answer.</p>
+<p>Each letter is a number: 1 is a, 2 is b, and so on. The Hamming distance of two words of equal length is the number of positions where their letters differ.</p>
+<p>It takes U and V as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute D. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20Hamming%20distance%20of%20two%20words">Practise the Hamming distance of two words</a></p>
+</section>
+<section>
+<h2>Shifting the letters of a word</h2>
+<p>Here is an algorithm for “shifting the letters of a word”:</p>
+<p>Let W be a list of 1 to 5 whole numbers from 1 to 26.
+Let K be a whole number from 1 to 5.
+Picture W as a word.
+For each I from 0 to the length of W minus 1:
+  Set item I of W to (item I of W plus K minus 1) modulo 26 plus 1.
+Give W as the answer.</p>
+<p>Each letter is a number: 1 is a, 2 is b, and so on. Each letter moves K places forward in the alphabet, and a comes after z.</p>
+<p>It takes W and K as its inputs, given in the first lines.</p>
+<p><a href="/?ask=quiz%20me%20on%20shifting%20the%20letters%20of%20a%20word">Practise shifting the letters of a word</a></p>
+</section>
+<section>
+<h2>Counting a letter in a word</h2>
+<p>Here is an algorithm for “counting a letter in a word”:</p>
+<p>Let W be a list of 1 to 6 whole numbers from 1 to 3.
+Let X be a whole number from 1 to 3.
+Picture W as a word.
+Let C be 0.
+For each I from 0 to the length of W minus 1:
+  If item I of W is X:
+    Add 1 to C.
+Give C as the answer.</p>
+<p>Each letter is a number: 1 is a, 2 is b, and so on. The result is the number of times that the letter X occurs in W.</p>
+<p>It takes W and X as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute C. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20counting%20a%20letter%20in%20a%20word">Practise counting a letter in a word</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/gate-cs-algorithms/">GATE Computer Science Algorithms</a></li>
+<li><a href="/course/programming-dsa-strings-hashing/">Programming, algorithms and data structures Strings and hashing</a></li>
+<li><a href="/course/placement-coding/">Campus placement (company tests) Coding round</a></li>
+<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

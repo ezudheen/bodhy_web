@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algorithms: searching, sorting and their cost: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="The cost of a search or a sort is measured here by the number of comparisons between items. The worst case is the input that needs the most comparisons.">
+<link rel="canonical" href="https://www.bodhy.io/learn/algorithms/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Algorithms: searching, sorting and their cost: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="The cost of a search or a sort is measured here by the number of comparisons between items. The worst case is the input that needs the most comparisons.">
+<meta property="og:url" content="https://www.bodhy.io/learn/algorithms/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Algorithms: searching, sorting and their cost</h1>
+<p><a class="go" href="/?ask=teach%20me%20Algorithms%3A%20searching%2C%20sorting%20and%20their%20cost">Learn Algorithms: searching, sorting and their cost with the tutor</a></p>
+<section>
+<h2>Comparisons in linear search</h2>
+<p>The cost of a search or a sort is measured here by the number of comparisons between items.</p>
+<p>The worst case is the input that needs the most comparisons.</p>
+<p>Linear search looks at the items of a list one after another, until it finds the item or reaches the end.</p>
+<p>In the worst case the item is the last one, or it is not in the list.</p>
+<p>Comparisons in linear search means the most comparisons linear search makes on a list of n items. We write it as linear search(n).</p>
+<p>Here n is a list size, and the result is a number.</p>
+<p>The formula is linear search(n) = n.</p>
+<h3>A worked example</h3>
+<p>Let n = 17.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 198.6" width="680" height="198.6" role="img" aria-label="linear search">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="198.6"/>
+<defs><marker id="fa-a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="t6" fill="#1d4ed8" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M51.3 126.2 L77.3 126.2 L77.3 100.2 L51.3 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M80.2 126.2 L106.2 126.2 L106.2 100.2 L80.2 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M109.1 126.2 L135.0 126.2 L135.0 100.2 L109.1 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M137.9 126.2 L163.9 126.2 L163.9 100.2 L137.9 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M166.8 126.2 L192.8 126.2 L192.8 100.2 L166.8 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M195.7 126.2 L221.6 126.2 L221.6 100.2 L195.7 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M224.5 126.2 L250.5 126.2 L250.5 100.2 L224.5 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M253.4 126.2 L279.4 126.2 L279.4 100.2 L253.4 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M282.3 126.2 L308.2 126.2 L308.2 100.2 L282.3 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M311.1 126.2 L337.1 126.2 L337.1 100.2 L311.1 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M340.0 126.2 L366.0 126.2 L366.0 100.2 L340.0 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M368.9 126.2 L394.8 126.2 L394.8 100.2 L368.9 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M397.7 126.2 L423.7 126.2 L423.7 100.2 L397.7 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M426.6 126.2 L452.6 126.2 L452.6 100.2 L426.6 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M455.5 126.2 L481.5 126.2 L481.5 100.2 L455.5 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M484.3 126.2 L510.3 126.2 L510.3 100.2 L484.3 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M513.2 126.2 L539.2 126.2 L539.2 100.2 L513.2 100.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#fa-a)" d="M51.3 88.7 L539.2 88.7"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="296.7" y="156.0" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows a list searched from the first item to the last, one comparison for each item. The shape is one item of the list. The arrow is the direction of the search. n is a list size.</p>
+<p>linear search(n) = 17.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20comparisons%20in%20linear%20search">Practise comparisons in linear search</a></p>
+</section>
+<section>
+<h2>Comparisons in binary search</h2>
+<p>Binary search works on a sorted list. It compares the wanted item with the middle item, and keeps only the half that can hold it.</p>
+<p>A list of 2ᵏ − 1 items needs at most k comparisons, because each comparison leaves less than half of the items.</p>
+<p>Comparisons in binary search means the most comparisons binary search makes on a sorted list of n items. We write it as binary search(n).</p>
+<p>Here n is a sorted list size, and the result is a number.</p>
+<h3>A worked example</h3>
+<p>Let n = 31.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 332.0" width="680" height="332.0" role="img" aria-label="binary search">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="332.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" d="M182.0 95.2 L498.0 95.2"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="350.0" y="101.5" font-size="18.0" text-anchor="start">31 left</text>
+<path class="s1" fill="none" stroke="#7c3aed" stroke-width="3.5" d="M182.0 133.1 L340.0 133.1"/>
+<text class="t1 halo" fill="#6d28d9" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="271.0" y="139.4" font-size="18.0" text-anchor="start">15 left</text>
+<path class="s1" fill="none" stroke="#7c3aed" stroke-width="3.5" d="M182.0 171.0 L261.0 171.0"/>
+<text class="t1 halo" fill="#6d28d9" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="231.5" y="177.3" font-size="18.0" text-anchor="start">7 left</text>
+<path class="s1" fill="none" stroke="#7c3aed" stroke-width="3.5" d="M182.0 209.0 L221.5 209.0"/>
+<text class="t1 halo" fill="#6d28d9" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="211.7" y="215.3" font-size="18.0" text-anchor="start">3 left</text>
+<path class="s1" fill="none" stroke="#7c3aed" stroke-width="3.5" d="M182.0 246.9 L201.7 246.9"/>
+<text class="t1 halo" fill="#6d28d9" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="201.8" y="253.2" font-size="18.0" text-anchor="start">1 left</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="291.1" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows a sorted list halved at each comparison, until one item is left. The line marked n is a sorted list size.</p>
+<p>binary search(n) = 5.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20comparisons%20in%20binary%20search">Practise comparisons in binary search</a></p>
+</section>
+<section>
+<h2>Comparisons in bubble sort</h2>
+<p>Bubble sort goes through the list in passes. Each pass compares neighbouring items and swaps those in the wrong order.</p>
+<p>The first pass makes n − 1 comparisons, and each later pass makes one fewer.</p>
+<p>Comparisons in bubble sort means the number of comparisons bubble sort makes on a list of n items when it does not stop early. We write it as bubble sort(n).</p>
+<p>The formula is bubble sort(n) = n × (n − 1) / 2.</p>
+<h3>A worked example</h3>
+<p>Let n = 17.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 353.4" width="680" height="353.4" role="img" aria-label="bubble sort's comparisons">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="353.4"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 105.3 L262.7 105.3 L262.7 96.6 L254.0 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 105.3 L273.6 105.3 L273.6 96.6 L264.9 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 105.3 L284.5 105.3 L284.5 96.6 L275.8 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 105.3 L295.4 105.3 L295.4 96.6 L286.6 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 105.3 L306.2 105.3 L306.2 96.6 L297.5 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 105.3 L317.1 105.3 L317.1 96.6 L308.4 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M319.3 105.3 L328.0 105.3 L328.0 96.6 L319.3 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M330.2 105.3 L338.9 105.3 L338.9 96.6 L330.2 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M341.1 105.3 L349.8 105.3 L349.8 96.6 L341.1 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M352.0 105.3 L360.7 105.3 L360.7 96.6 L352.0 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M362.9 105.3 L371.6 105.3 L371.6 96.6 L362.9 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M373.8 105.3 L382.5 105.3 L382.5 96.6 L373.8 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M384.6 105.3 L393.4 105.3 L393.4 96.6 L384.6 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M395.5 105.3 L404.2 105.3 L404.2 96.6 L395.5 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M406.4 105.3 L415.1 105.3 L415.1 96.6 L406.4 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M417.3 105.3 L426.0 105.3 L426.0 96.6 L417.3 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 117.2 L262.7 117.2 L262.7 108.5 L254.0 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 117.2 L273.6 117.2 L273.6 108.5 L264.9 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 117.2 L284.5 117.2 L284.5 108.5 L275.8 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 117.2 L295.4 117.2 L295.4 108.5 L286.6 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 117.2 L306.2 117.2 L306.2 108.5 L297.5 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 117.2 L317.1 117.2 L317.1 108.5 L308.4 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M319.3 117.2 L328.0 117.2 L328.0 108.5 L319.3 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M330.2 117.2 L338.9 117.2 L338.9 108.5 L330.2 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M341.1 117.2 L349.8 117.2 L349.8 108.5 L341.1 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M352.0 117.2 L360.7 117.2 L360.7 108.5 L352.0 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M362.9 117.2 L371.6 117.2 L371.6 108.5 L362.9 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M373.8 117.2 L382.5 117.2 L382.5 108.5 L373.8 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M384.6 117.2 L393.4 117.2 L393.4 108.5 L384.6 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M395.5 117.2 L404.2 117.2 L404.2 108.5 L395.5 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M406.4 117.2 L415.1 117.2 L415.1 108.5 L406.4 108.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 129.2 L262.7 129.2 L262.7 120.5 L254.0 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 129.2 L273.6 129.2 L273.6 120.5 L264.9 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 129.2 L284.5 129.2 L284.5 120.5 L275.8 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 129.2 L295.4 129.2 L295.4 120.5 L286.6 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 129.2 L306.2 129.2 L306.2 120.5 L297.5 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 129.2 L317.1 129.2 L317.1 120.5 L308.4 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M319.3 129.2 L328.0 129.2 L328.0 120.5 L319.3 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M330.2 129.2 L338.9 129.2 L338.9 120.5 L330.2 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M341.1 129.2 L349.8 129.2 L349.8 120.5 L341.1 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M352.0 129.2 L360.7 129.2 L360.7 120.5 L352.0 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M362.9 129.2 L371.6 129.2 L371.6 120.5 L362.9 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M373.8 129.2 L382.5 129.2 L382.5 120.5 L373.8 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M384.6 129.2 L393.4 129.2 L393.4 120.5 L384.6 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M395.5 129.2 L404.2 129.2 L404.2 120.5 L395.5 120.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 141.2 L262.7 141.2 L262.7 132.5 L254.0 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 141.2 L273.6 141.2 L273.6 132.5 L264.9 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 141.2 L284.5 141.2 L284.5 132.5 L275.8 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 141.2 L295.4 141.2 L295.4 132.5 L286.6 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 141.2 L306.2 141.2 L306.2 132.5 L297.5 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 141.2 L317.1 141.2 L317.1 132.5 L308.4 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M319.3 141.2 L328.0 141.2 L328.0 132.5 L319.3 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M330.2 141.2 L338.9 141.2 L338.9 132.5 L330.2 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M341.1 141.2 L349.8 141.2 L349.8 132.5 L341.1 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M352.0 141.2 L360.7 141.2 L360.7 132.5 L352.0 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M362.9 141.2 L371.6 141.2 L371.6 132.5 L362.9 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M373.8 141.2 L382.5 141.2 L382.5 132.5 L373.8 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M384.6 141.2 L393.4 141.2 L393.4 132.5 L384.6 132.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 153.2 L262.7 153.2 L262.7 144.5 L254.0 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 153.2 L273.6 153.2 L273.6 144.5 L264.9 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 153.2 L284.5 153.2 L284.5 144.5 L275.8 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 153.2 L295.4 153.2 L295.4 144.5 L286.6 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 153.2 L306.2 153.2 L306.2 144.5 L297.5 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 153.2 L317.1 153.2 L317.1 144.5 L308.4 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M319.3 153.2 L328.0 153.2 L328.0 144.5 L319.3 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M330.2 153.2 L338.9 153.2 L338.9 144.5 L330.2 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M341.1 153.2 L349.8 153.2 L349.8 144.5 L341.1 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M352.0 153.2 L360.7 153.2 L360.7 144.5 L352.0 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M362.9 153.2 L371.6 153.2 L371.6 144.5 L362.9 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M373.8 153.2 L382.5 153.2 L382.5 144.5 L373.8 144.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 165.2 L262.7 165.2 L262.7 156.4 L254.0 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 165.2 L273.6 165.2 L273.6 156.4 L264.9 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 165.2 L284.5 165.2 L284.5 156.4 L275.8 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 165.2 L295.4 165.2 L295.4 156.4 L286.6 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 165.2 L306.2 165.2 L306.2 156.4 L297.5 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 165.2 L317.1 165.2 L317.1 156.4 L308.4 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M319.3 165.2 L328.0 165.2 L328.0 156.4 L319.3 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M330.2 165.2 L338.9 165.2 L338.9 156.4 L330.2 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M341.1 165.2 L349.8 165.2 L349.8 156.4 L341.1 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M352.0 165.2 L360.7 165.2 L360.7 156.4 L352.0 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M362.9 165.2 L371.6 165.2 L371.6 156.4 L362.9 156.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 177.1 L262.7 177.1 L262.7 168.4 L254.0 168.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 177.1 L273.6 177.1 L273.6 168.4 L264.9 168.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 177.1 L284.5 177.1 L284.5 168.4 L275.8 168.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 177.1 L295.4 177.1 L295.4 168.4 L286.6 168.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 177.1 L306.2 177.1 L306.2 168.4 L297.5 168.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 177.1 L317.1 177.1 L317.1 168.4 L308.4 168.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M319.3 177.1 L328.0 177.1 L328.0 168.4 L319.3 168.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M330.2 177.1 L338.9 177.1 L338.9 168.4 L330.2 168.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M341.1 177.1 L349.8 177.1 L349.8 168.4 L341.1 168.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M352.0 177.1 L360.7 177.1 L360.7 168.4 L352.0 168.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 189.1 L262.7 189.1 L262.7 180.4 L254.0 180.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 189.1 L273.6 189.1 L273.6 180.4 L264.9 180.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 189.1 L284.5 189.1 L284.5 180.4 L275.8 180.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 189.1 L295.4 189.1 L295.4 180.4 L286.6 180.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 189.1 L306.2 189.1 L306.2 180.4 L297.5 180.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 189.1 L317.1 189.1 L317.1 180.4 L308.4 180.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M319.3 189.1 L328.0 189.1 L328.0 180.4 L319.3 180.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M330.2 189.1 L338.9 189.1 L338.9 180.4 L330.2 180.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M341.1 189.1 L349.8 189.1 L349.8 180.4 L341.1 180.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 201.1 L262.7 201.1 L262.7 192.4 L254.0 192.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 201.1 L273.6 201.1 L273.6 192.4 L264.9 192.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 201.1 L284.5 201.1 L284.5 192.4 L275.8 192.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 201.1 L295.4 201.1 L295.4 192.4 L286.6 192.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 201.1 L306.2 201.1 L306.2 192.4 L297.5 192.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 201.1 L317.1 201.1 L317.1 192.4 L308.4 192.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M319.3 201.1 L328.0 201.1 L328.0 192.4 L319.3 192.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M330.2 201.1 L338.9 201.1 L338.9 192.4 L330.2 192.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 213.1 L262.7 213.1 L262.7 204.4 L254.0 204.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 213.1 L273.6 213.1 L273.6 204.4 L264.9 204.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 213.1 L284.5 213.1 L284.5 204.4 L275.8 204.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 213.1 L295.4 213.1 L295.4 204.4 L286.6 204.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 213.1 L306.2 213.1 L306.2 204.4 L297.5 204.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 213.1 L317.1 213.1 L317.1 204.4 L308.4 204.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M319.3 213.1 L328.0 213.1 L328.0 204.4 L319.3 204.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 225.0 L262.7 225.0 L262.7 216.3 L254.0 216.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 225.0 L273.6 225.0 L273.6 216.3 L264.9 216.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 225.0 L284.5 225.0 L284.5 216.3 L275.8 216.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 225.0 L295.4 225.0 L295.4 216.3 L286.6 216.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 225.0 L306.2 225.0 L306.2 216.3 L297.5 216.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M308.4 225.0 L317.1 225.0 L317.1 216.3 L308.4 216.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 237.0 L262.7 237.0 L262.7 228.3 L254.0 228.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 237.0 L273.6 237.0 L273.6 228.3 L264.9 228.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 237.0 L284.5 237.0 L284.5 228.3 L275.8 228.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 237.0 L295.4 237.0 L295.4 228.3 L286.6 228.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M297.5 237.0 L306.2 237.0 L306.2 228.3 L297.5 228.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 249.0 L262.7 249.0 L262.7 240.3 L254.0 240.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 249.0 L273.6 249.0 L273.6 240.3 L264.9 240.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 249.0 L284.5 249.0 L284.5 240.3 L275.8 240.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M286.6 249.0 L295.4 249.0 L295.4 240.3 L286.6 240.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 261.0 L262.7 261.0 L262.7 252.3 L254.0 252.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 261.0 L273.6 261.0 L273.6 252.3 L264.9 252.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.8 261.0 L284.5 261.0 L284.5 252.3 L275.8 252.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 273.0 L262.7 273.0 L262.7 264.2 L254.0 264.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 273.0 L273.6 273.0 L273.6 264.2 L264.9 264.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 284.9 L262.7 284.9 L262.7 276.2 L254.0 276.2 Z"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="346.5" y="327.4" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows the comparisons of each pass of bubble sort, one row for each pass. The shape is one comparison of a pass. n is a list size.</p>
+<p>bubble sort(n) = 136.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20comparisons%20in%20bubble%20sort">Practise comparisons in bubble sort</a></p>
+</section>
+<section>
+<h2>Worst-case growth</h2>
+<p>An algorithm is a finite list of exact steps that solves a problem.</p>
+<p>A search looks for an item in a list. A sort puts the items of a list in order.</p>
+<p>Big O notation tells how fast the cost grows with the list size n. It leaves out constant factors and smaller terms.</p>
+<p>For example, n(n − 1)/2 comparisons are O(n²).</p>
+<p>Worst-case growth means the big-O class of the worst-case number of comparisons of an algorithm. We write it as growth(X).</p>
+<p>Here X is an algorithm, and the result is a growth class.</p>
+<p><a href="/?ask=quiz%20me%20on%20worst-case%20growth">Practise worst-case growth</a></p>
+</section>
+<section>
+<h2>In the worst case, binary search makes no more comparisons than linear search</h2>
+<p>Theorem: in the worst case, binary search makes no more comparisons than linear search.</p>
+<p>binary search(n) ≤ n</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20in%20the%20worst%20case%2C%20binary%20search%20makes%20no%20more%20comparisons%20than%20linear%20search">Practise in the worst case, binary search makes no more comparisons than linear search</a></p>
+</section>
+<section>
+<h2>Bubble sort</h2>
+<p>Here is an algorithm for “bubble sort”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let N be the length of A.
+For each i from 1 to N minus 1:
+  For each j from 0 to N minus 1 minus i:
+    If item j of A is greater than item (j plus 1) of A:
+      Swap items j and (j plus 1) of A.
+Give A as the answer.</p>
+<p>Each pass compares neighbouring items and swaps two that are in the wrong order. After pass i, the i greatest items are at the end, in order.</p>
+<p>It takes A as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute A. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20bubble%20sort">Practise bubble sort</a></p>
+</section>
+<section>
+<h2>Insertion sort</h2>
+<p>Here is an algorithm for “insertion sort”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+For each i from 1 to the length of A minus 1:
+  Let j be i.
+  While j is greater than 0 and item (j minus 1) of A is greater than item j of A:
+    Swap items (j minus 1) and j of A.
+    Subtract 1 from j.
+Give A as the answer.</p>
+<p>The items before position i are already in order. Item i moves left past every greater item, until it is in its place.</p>
+<p><a href="/?ask=quiz%20me%20on%20insertion%20sort">Practise insertion sort</a></p>
+</section>
+<section>
+<h2>Selection sort</h2>
+<p>Here is an algorithm for “selection sort”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+For each i from 0 to the length of A minus 2:
+  Let M be i.
+  For each j from i plus 1 to the length of A minus 1:
+    If item j of A is less than item M of A:
+      Set M to j.
+  Swap items i and M of A.
+Give A as the answer.</p>
+<p>Round i finds the smallest item from position i to the end, at position M. It then swaps this item into position i.</p>
+<p><a href="/?ask=quiz%20me%20on%20selection%20sort">Practise selection sort</a></p>
+</section>
+<section>
+<h2>Linear search</h2>
+<p>Here is an algorithm for “linear search”:</p>
+<p>Let A be a list of 0 to 4 whole numbers from 1 to 5.
+Let X be a whole number from 1 to 5.
+Let Pos be minus 1.
+Let i be 0.
+While i is less than the length of A and Pos is minus 1:
+  If item i of A is X:
+    Set Pos to i.
+  Add 1 to i.
+Give Pos as the answer.</p>
+<p>Compare X with the items one after another. Give the position of the first X in A, or -1 when X is not in A.</p>
+<p>It takes A and X as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute Pos. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20linear%20search">Practise linear search</a></p>
+</section>
+<section>
+<h2>Binary search</h2>
+<p>Here is an algorithm for “binary search”:</p>
+<p>Let A be a list of 0 to 4 whole numbers from 1 to 5.
+Let X be a whole number from 1 to 5.
+Assume A is sorted.
+Let Lo be 0.
+Let Hi be the length of A minus 1.
+Let Pos be minus 1.
+While Lo is at most Hi and Pos is minus 1:
+  Let Mid be (Lo plus Hi) divided by 2.
+  If item Mid of A is X:
+    Set Pos to Mid.
+  Otherwise:
+    If item Mid of A is less than X:
+      Set Lo to Mid plus 1.
+    Otherwise:
+      Set Hi to Mid minus 1.
+Give Pos as the answer.</p>
+<p>The list must be sorted. Compare X with the middle item, and go on with only the half that can hold X. Give a position of X in A, or -1 when X is not in A. When X occurs more than once, give the position that the halving meets first.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p><a href="/?ask=quiz%20me%20on%20binary%20search">Practise binary search</a></p>
+</section>
+<section>
+<h2>Merging two sorted lists</h2>
+<p>Here is an algorithm for “merging two sorted lists”:</p>
+<p>Let A be a list of 0 to 3 whole numbers from 1 to 5.
+Let B be a list of 0 to 3 whole numbers from 1 to 5.
+Assume A is sorted.
+Assume B is sorted.
+Let Out be the empty list.
+Let i be 0.
+Let j be 0.
+While i is less than the length of A or j is less than the length of B:
+  If j is the length of B or (i is less than the length of A and item i of A is at most item j of B):
+    Append item i of A to Out.
+    Add 1 to i.
+  Otherwise:
+    Append item j of B to Out.
+    Add 1 to j.
+Give Out as the answer.</p>
+<p>Compare the first unused items of the two lists, and append the smaller one to Out. When one list is used up, take the rest of the other.</p>
+<p>It takes A and B as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute Out. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20merging%20two%20sorted%20lists">Practise merging two sorted lists</a></p>
+</section>
+<section>
+<h2>Merge sort</h2>
+<p>Here is an algorithm for “merge sort”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let N be the length of A.
+Let W be 1.
+While W is less than N:
+  Let Out be the empty list.
+  Let Lo be 0.
+  While Lo is less than N:
+    Let Mid be the smaller of Lo plus W and N.
+    Let Hi be the smaller of Lo plus 2 times W and N.
+    Let i be Lo.
+    Let j be Mid.
+    While i is less than Mid or j is less than Hi:
+      If j is Hi or (i is less than Mid and item i of A is at most item j of A):
+        Append item i of A to Out.
+        Add 1 to i.
+      Otherwise:
+        Append item j of A to Out.
+        Add 1 to j.
+    Set Lo to Hi.
+  Set A to Out.
+  Double W.
+Give A as the answer.</p>
+<p>A run of one item is sorted. Each round merges neighbouring sorted runs of W items into sorted runs of up to 2 times W items. This form works from small runs to large ones and needs no recursion.</p>
+<p><a href="/?ask=quiz%20me%20on%20merge%20sort">Practise merge sort</a></p>
+</section>
+<section>
+<h2>Quick sort</h2>
+<p>Here is an algorithm for “quick sort”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let Stack be the empty list.
+Append 0 to Stack.
+Append the length of A minus 1 to Stack.
+While the length of Stack is greater than 0:
+  Let Hi be item (the length of Stack minus 1) of Stack.
+  Remove the last item of Stack.
+  Let Lo be item (the length of Stack minus 1) of Stack.
+  Remove the last item of Stack.
+  If Lo is less than Hi:
+    Let P be item Hi of A.
+    Let k be Lo.
+    For each j from Lo to Hi minus 1:
+      If item j of A is less than P:
+        Swap items k and j of A.
+        Add 1 to k.
+    Swap items k and Hi of A.
+    Append Lo to Stack.
+    Append k minus 1 to Stack.
+    Append k plus 1 to Stack.
+    Append Hi to Stack.
+Give A as the answer.</p>
+<p>Take the last item of a part as the pivot P. Put the smaller items before P and the others after it. Sort the two parts in the same way. Stack holds the ends of the parts still to be sorted.</p>
+<p><a href="/?ask=quiz%20me%20on%20quick%20sort">Practise quick sort</a></p>
+</section>
+<section>
+<h2>Heap sort</h2>
+<p>Here is an algorithm for “heap sort”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Picture A as a binary tree.
+Let N be the length of A.
+For each T from 0 to N divided by 2 minus 1:
+  Let R be N divided by 2 minus 1 minus T.
+  Let Done be false.
+  While not Done:
+    Let Big be R.
+    If 2 times R plus 1 is less than N and item (2 times R plus 1) of A is greater than item Big of A:
+      Set Big to 2 times R plus 1.
+    If 2 times R plus 2 is less than N and item (2 times R plus 2) of A is greater than item Big of A:
+      Set Big to 2 times R plus 2.
+    If Big is R:
+      Set Done to true.
+    Otherwise:
+      Swap items R and Big of A.
+      Set R to Big.
+For each T from 1 to N minus 1:
+  Let M be N minus T.
+  Swap items 0 and M of A.
+  Set R to 0.
+  Set Done to false.
+  While not Done:
+    Set Big to R.
+    If 2 times R plus 1 is less than M and item (2 times R plus 1) of A is greater than item Big of A:
+      Set Big to 2 times R plus 1.
+    If 2 times R plus 2 is less than M and item (2 times R plus 2) of A is greater than item Big of A:
+      Set Big to 2 times R plus 2.
+    If Big is R:
+      Set Done to true.
+    Otherwise:
+      Swap items R and Big of A.
+      Set R to Big.
+Give A as the answer.</p>
+<p>In a max-heap no item is greater than its parent, so the greatest item is at the root. The children of item R are items 2 times R plus 1 and 2 times R plus 2. First build a max-heap. Then swap the root with the last item and repair the smaller heap, again and again.</p>
+<p><a href="/?ask=quiz%20me%20on%20heap%20sort">Practise heap sort</a></p>
+</section>
+<section>
+<h2>Counting sort</h2>
+<p>Here is an algorithm for “counting sort”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let Max be 0.
+For each i from 0 to the length of A minus 1:
+  If item i of A is greater than Max:
+    Set Max to item i of A.
+Let Counts be the empty list.
+For each V from 0 to Max:
+  Append 0 to Counts.
+For each i from 0 to the length of A minus 1:
+  Set V to item i of A.
+  Set item V of Counts to item V of Counts plus 1.
+Let Out be the empty list.
+For each V from 0 to Max:
+  For each k from 1 to item V of Counts:
+    Append V to Out.
+Give Out as the answer.</p>
+<p>Item V of Counts is the number of times that V occurs in A. Each value is then written as often as it occurs. No two items are compared with each other.</p>
+<p><a href="/?ask=quiz%20me%20on%20counting%20sort">Practise counting sort</a></p>
+</section>
+<section>
+<h2>Sorting in descending order</h2>
+<p>Here is an algorithm for “sorting in descending order”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+For each i from 0 to the length of A minus 2:
+  Let M be i.
+  For each j from i plus 1 to the length of A minus 1:
+    If item j of A is greater than item M of A:
+      Set M to j.
+  Swap items i and M of A.
+Give A as the answer.</p>
+<p>This is selection sort with the greatest item first. Round i finds the greatest item from position i to the end, and swaps it into position i.</p>
+<p><a href="/?ask=quiz%20me%20on%20sorting%20in%20descending%20order">Practise sorting in descending order</a></p>
+</section>
+<section>
+<h2>Checking whether a list is sorted</h2>
+<p>Here is an algorithm for “checking whether a list is sorted”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let Ok be true.
+For each i from 1 to the length of A minus 1:
+  If item (i minus 1) of A is greater than item i of A:
+    Set Ok to false.
+Give Ok as the answer.</p>
+<p>A list is sorted when no item is greater than the item after it. Equal neighbours are allowed.</p>
+<p>Its answer is true when Ok is true, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20whether%20a%20list%20is%20sorted">Practise checking whether a list is sorted</a></p>
+</section>
+<section>
+<h2>The prefix sums of a list</h2>
+<p>Here is an algorithm for “the prefix sums of a list”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let Out be the empty list.
+Let S be 0.
+For each i from 0 to the length of A minus 1:
+  Add item i of A to S.
+  Append S to Out.
+Give Out as the answer.</p>
+<p>Item i of Out is the sum of the items of A from item 0 to item i.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20prefix%20sums%20of%20a%20list">Practise the prefix sums of a list</a></p>
+</section>
+<section>
+<h2>The largest sum of a subarray</h2>
+<p>Here is an algorithm for “the largest sum of a subarray”:</p>
+<p>Let A be a list of 1 to 5 integers from minus 5 to 5.
+Let Best be item 0 of A.
+Let Cur be 0.
+For each i from 0 to the length of A minus 1:
+  Set Cur to the larger of Cur plus item i of A and item i of A.
+  Set Best to the larger of Best and Cur.
+Give Best as the answer.</p>
+<p>A subarray is one or more neighbouring items of A. This is Kadane's algorithm. Cur is the largest sum of a subarray that ends at item i.</p>
+<p>The steps before the last line compute Best. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20largest%20sum%20of%20a%20subarray">Practise the largest sum of a subarray</a></p>
+</section>
+<section>
+<h2>Checking for a pair with a given sum</h2>
+<p>Here is an algorithm for “checking for a pair with a given sum”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let X be a whole number from 2 to 10.
+Let Found be false.
+For each i from 0 to the length of A minus 1:
+  For each j from i plus 1 to the length of A minus 1:
+    If item i of A plus item j of A is X:
+      Set Found to true.
+Give Found as the answer.</p>
+<p>A pair is two items at different positions of A. The two items may be equal.</p>
+<p>Its answer is true when Found is true, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20for%20a%20pair%20with%20a%20given%20sum">Practise checking for a pair with a given sum</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
+<li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
+<li><a href="/course/gate-cs-algorithms/">GATE Computer Science Algorithms</a></li>
+<li><a href="/course/programming-dsa-searching-sorting/">Programming, algorithms and data structures Searching and sorting</a></li>
+<li><a href="/course/placement-technical/">Campus placement (company tests) Technical: CS fundamentals</a></li>
+<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operating systems: scheduling and memory: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="An operating system is the software that manages the hardware of a computer and runs its programs. A process is a program that is being executed.">
+<link rel="canonical" href="https://www.bodhy.io/learn/operating-systems/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Operating systems: scheduling and memory: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="An operating system is the software that manages the hardware of a computer and runs its programs. A process is a program that is being executed.">
+<meta property="og:url" content="https://www.bodhy.io/learn/operating-systems/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Operating systems: scheduling and memory</h1>
+<p><a class="go" href="/?ask=teach%20me%20Operating%20systems%3A%20scheduling%20and%20memory">Learn Operating systems: scheduling and memory with the tutor</a></p>
+<section>
+<h2>Average waiting time under FCFS</h2>
+<p>An operating system is the software that manages the hardware of a computer and runs its programs.</p>
+<p>A process is a program that is being executed.</p>
+<p>A CPU runs one process at a time, and the other ready processes wait in a queue.</p>
+<p>CPU scheduling decides which process runs next. The burst time of a process is the CPU time it needs.</p>
+<p>The waiting time of a process is the time it spends in the ready queue.</p>
+<p>Its turnaround time is the whole time from its arrival to its end.</p>
+<p>First come, first served runs the processes in the order in which they arrive, each to the end of its burst.</p>
+<p>The first process does not wait. The second waits for the burst of the first. The third waits for the first two bursts.</p>
+<p>Average waiting time under FCFS means the average waiting time when processes with bursts X, Y and Z all arrive at time 0 and run in that order. We write it as FCFS wait(X, Y, Z).</p>
+<p>Here X, Y and Z are burst times in ms, and the result is a number in ms.</p>
+<p>For three processes that arrive at the same time, FCFS wait(X, Y, Z) = (X + X + Y) / 3.</p>
+<h3>A worked example</h3>
+<p>Let X = 5, Y = 7 and Z = 8.</p>
+<p>FCFS wait(X, Y, Z) = 17/3.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20average%20waiting%20time%20under%20FCFS">Practise average waiting time under FCFS</a></p>
+</section>
+<section>
+<h2>Average waiting time under SJF</h2>
+<p>Shortest job first runs the waiting process with the shortest burst next.</p>
+<p>The shortest process does not wait. The next one waits for the shortest. The longest waits for both of the others.</p>
+<p>Average waiting time under SJF means the average waiting time when processes with bursts X, Y and Z all arrive at time 0 and shorter ones run first. We write it as SJF wait(X, Y, Z).</p>
+<p>For three processes that arrive at the same time, SJF wait(X, Y, Z) = (min(X, min(Y, Z)) + (X + Y + Z − max(X, max(Y, Z)))) / 3.</p>
+<p>min(X, Y) is the smaller of X and Y.</p>
+<p>max(X, Y) is the larger of X and Y.</p>
+<h3>A worked example</h3>
+<p>Let X = 5, Y = 7 and Z = 8.</p>
+<p>SJF wait(X, Y, Z) = 17/3.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20average%20waiting%20time%20under%20SJF">Practise average waiting time under SJF</a></p>
+</section>
+<section>
+<h2>Average turnaround time under FCFS</h2>
+<p>Average turnaround time under FCFS means the average time from arrival to end when processes with bursts X, Y and Z all arrive at time 0 and run in that order. We write it as FCFS turnaround(X, Y, Z).</p>
+<p>For three processes that arrive at the same time, FCFS turnaround(X, Y, Z) = (X + (X + Y) + (X + Y + Z)) / 3.</p>
+<h3>A worked example</h3>
+<p>Let X = 5, Y = 7 and Z = 8.</p>
+<p>FCFS turnaround(X, Y, Z) = 37/3.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20average%20turnaround%20time%20under%20FCFS">Practise average turnaround time under FCFS</a></p>
+</section>
+<section>
+<h2>Number of pages</h2>
+<p>Paging divides the logical address space of a process into blocks of equal size, called pages.</p>
+<p>A logical address has two parts. The page number names the page, and the offset gives the place inside that page.</p>
+<p>Each byte has its own address, so a page of 2ᴾ bytes needs P offset bits.</p>
+<p>Number of pages means the number of pages in a logical address space of 2ᴸ bytes with pages of 2ᴾ bytes. We write it as pages(L, P).</p>
+<p>Here L is an address space exponent and P is a page size exponent, and the result is a number.</p>
+<p>The formula is pages(L, P) = 2^(L − P).</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20pages">Practise number of pages</a></p>
+</section>
+<section>
+<h2>Number of offset bits</h2>
+<p>Number of offset bits means the number of bits of an address that give the place inside a page of 2ᴾ bytes. We write it as offset bits(P).</p>
+<p>Here P is a page size exponent, and the result is a number.</p>
+<p>The formula is offset bits(P) = P.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20offset%20bits">Practise number of offset bits</a></p>
+</section>
+<section>
+<h2>Number of turns in round robin</h2>
+<p>Round robin gives the CPU to each process in turn, for at most one time quantum.</p>
+<p>A process that has not finished goes to the back of the queue and waits for its next turn.</p>
+<p>The number of turns of a process is its burst divided by the quantum, rounded up to a whole number.</p>
+<p>Number of turns in round robin means the number of turns a process with burst X needs in round robin with quantum Q. We write it as RR turns(X, Q).</p>
+<p>Here X is a burst time in ms and Q is a time quantum in ms, and the result is a number.</p>
+<p>The formula is RR turns(X, Q) = floor((X + (Q − 1)) / Q).</p>
+<p>floor(x) is the largest whole number that is not more than x.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20turns%20in%20round%20robin">Practise number of turns in round robin</a></p>
+</section>
+<section>
+<h2>Changes of turn in round robin</h2>
+<p>Changes of turn in round robin means the number of times one turn ends and another begins for processes with bursts X, Y and Z and quantum Q, even for the same process. We write it as RR turn changes(X, Y, Z, Q).</p>
+<p>Here X, Y and Z are burst times in ms and Q is a time quantum in ms, and the result is a number.</p>
+<p>For three processes that arrive at the same time, RR turn changes(X, Y, Z, Q) = RR turns(X, Q) + RR turns(Y, Q) + RR turns(Z, Q) − 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20changes%20of%20turn%20in%20round%20robin">Practise changes of turn in round robin</a></p>
+</section>
+<section>
+<h2>For jobs that arrive together, shortest job first never has a longer average wait than first come first served</h2>
+<p>Theorem: for jobs that arrive together, shortest job first never has a longer average wait than first come first served.</p>
+<p>SJF wait(X, Y, Z) ≤ FCFS wait(X, Y, Z)</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20for%20jobs%20that%20arrive%20together%2C%20shortest%20job%20first%20never%20has%20a%20longer%20average%20wait%20than%20first%20come%20first%20served">Practise for jobs that arrive together, shortest job first never has a longer average wait than first come first served</a></p>
+</section>
+<section>
+<h2>Average turnaround is average wait plus average burst</h2>
+<p>Theorem: average turnaround is average wait plus average burst.</p>
+<p>FCFS turnaround(X, Y, Z) = FCFS wait(X, Y, Z) + (X + Y + Z) / 3</p>
+<p><a href="/?ask=quiz%20me%20on%20average%20turnaround%20is%20average%20wait%20plus%20average%20burst">Practise average turnaround is average wait plus average burst</a></p>
+</section>
+<section>
+<h2>a quantum at least as long as the burst gives one turn</h2>
+<p>Theorem: a quantum at least as long as the burst gives one turn.</p>
+<p>Q ≥ X ⇒ RR turns(X, Q) = 1</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>≥ means “is greater than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20quantum%20at%20least%20as%20long%20as%20the%20burst%20gives%20one%20turn">Practise a quantum at least as long as the burst gives one turn</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/placement-technical/">Campus placement (company tests) Technical: CS fundamentals</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pattern recognition: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Pattern recognition assigns an object to a class, or finds groups in data. It works from features. A feature is a property of the object that can be…">
+<link rel="canonical" href="https://www.bodhy.io/learn/pattern-recognition/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Pattern recognition: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Pattern recognition assigns an object to a class, or finds groups in data. It works from features. A feature is a property of the object that can be…">
+<meta property="og:url" content="https://www.bodhy.io/learn/pattern-recognition/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Pattern recognition</h1>
+<p><a class="go" href="/?ask=teach%20me%20Pattern%20recognition">Learn Pattern recognition with the tutor</a></p>
+<section>
+<h2>Family of a method</h2>
+<p>Pattern recognition assigns an object to a class, or finds groups in data.</p>
+<p>It works from features. A feature is a property of the object that can be measured, such as its length.</p>
+<p>A supervised method learns from samples whose classes are known. An unsupervised method works without the classes.</p>
+<p>A non-parametric method assumes no fixed form for the distribution. An ensemble method combines many classifiers.</p>
+<p>In its basic form, a support vector machine separates two classes by a straight boundary. With a kernel, its boundary may be curved.</p>
+<p>Family of a method means the family that the pattern recognition method X belongs to. We write it as family(X).</p>
+<p>Here X is a method, and the result is a family.</p>
+<h3>A worked example</h3>
+<p>Let X = support vector machines.</p>
+<p>family(X) = a linear classifier.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20family%20of%20a%20method">Practise family of a method</a></p>
+</section>
+<section>
+<h2>Trait of a feature selection method</h2>
+<p>Feature selection keeps the useful features and leaves out the others.</p>
+<p>The three ways differ in how a set of features is judged.</p>
+<p>Trait of a feature selection method means how the feature selection method X works. We write it as trait(X).</p>
+<p>Here X is a way of selecting features, and the result is a trait.</p>
+<h3>A worked example</h3>
+<p>Let X = a filter method.</p>
+<p>trait(X) = scores each feature by a statistic, without a classifier, and is fast.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20trait%20of%20a%20feature%20selection%20method">Practise trait of a feature selection method</a></p>
+</section>
+<section>
+<h2>Posterior of class 1</h2>
+<p>The prior is the probability of a class before the features are seen.</p>
+<p>The likelihood is the probability of the features when the class is known.</p>
+<p>Bayes' theorem combines them into the posterior, which is the probability of the class after the features are seen.</p>
+<p>Posterior of class 1 means the probability of class 1 after the features are seen, from a prior of P tenths and likelihoods of V tenths in class 1 and B tenths in class 2. We write it as posterior(P, V, B).</p>
+<p>Here P is a prior in tenths and V and B are likelihoods in tenths, and the result is a number.</p>
+<p>For two classes, with P, V and B in tenths, posterior(P, V, B) = PV / (PV + (10 − P) × B).</p>
+<h3>A worked example</h3>
+<p>Let P = 5, V = 8 and B = 1.</p>
+<p>posterior(P, V, B) = 8/9.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20posterior%20of%20class%201">Practise posterior of class 1</a></p>
+</section>
+<section>
+<h2>Bayes decision for class 1</h2>
+<p>The Bayes decision chooses the class with the largest posterior.</p>
+<p>No other rule on the same features has a smaller chance of error.</p>
+<p>The symbols ω₁ and ω₂ stand for class 1 and class 2.</p>
+<p>Bayes decision for class 1 means whether class 1 has the larger product of prior and likelihood, so that choosing it has the smaller chance of error. We write it as choose ω₁(P, V, B).</p>
+<p>Here P is a prior in tenths and V and B are likelihoods in tenths. The answer is true or false.</p>
+<p>For two classes, with P, V and B in tenths, choose ω₁(P, V, B) ⇔ PV &gt; (10 − P) × B.</p>
+<p><a href="/?ask=quiz%20me%20on%20Bayes%20decision%20for%20class%201">Practise Bayes decision for class 1</a></p>
+</section>
+<section>
+<h2>Maximum likelihood estimate of a proportion</h2>
+<p>The method of maximum likelihood chooses the value that makes the observed data most probable.</p>
+<p>For a proportion, this value is the share of the samples that show the event.</p>
+<p>Maximum likelihood estimate of a proportion means the probability of an event that makes K occurrences in N samples most likely. We write it as p̂(K, N).</p>
+<p>Here K is a number of successes and N is a number of samples, and the result is a number.</p>
+<p>The formula is p̂(K, N) = K / N.</p>
+<p><a href="/?ask=quiz%20me%20on%20maximum%20likelihood%20estimate%20of%20a%20proportion">Practise maximum likelihood estimate of a proportion</a></p>
+</section>
+<section>
+<h2>Bayesian estimate of a proportion</h2>
+<p>Bayesian estimation begins with a prior distribution for the unknown proportion. The data change it into a posterior distribution.</p>
+<p>A Beta prior with parameters V and B acts like V earlier successes and B earlier failures.</p>
+<p>Bayesian estimate of a proportion means the posterior mean of a proportion after K successes in N samples, for a Beta prior with parameters V and B. We write it as posterior mean(V, B, K, N).</p>
+<p>Here V is a first Beta parameter, B is a second Beta parameter, K is a number of successes and N is a number of samples, and the result is a number.</p>
+<p>The formula is posterior mean(V, B, K, N) = (V + K) / (V + B + N).</p>
+<p><a href="/?ask=quiz%20me%20on%20Bayesian%20estimate%20of%20a%20proportion">Practise Bayesian estimate of a proportion</a></p>
+</section>
+<section>
+<h2>Parzen window density</h2>
+<p>A Parzen window estimates a density without assuming its form.</p>
+<p>It takes the share of the samples inside a window around x and divides it by the width of the window.</p>
+<p>A wide window gives a smooth estimate, and a narrow window gives a rough one.</p>
+<p>Parzen window density means the estimated density at x when K of the N samples fall in a window of width H. We write it as density(K, N, H).</p>
+<p>Here K is a number of points in the window, N is a number of samples and H is a window width, and the result is a number.</p>
+<p>For one feature and a box-shaped window, density(K, N, H) = K / (NH).</p>
+<p><a href="/?ask=quiz%20me%20on%20Parzen%20window%20density">Practise Parzen window density</a></p>
+</section>
+<section>
+<h2>Fisher's criterion</h2>
+<p>Fisher's method projects the data on a line that separates the classes well.</p>
+<p>A good line puts the class means far apart and keeps each class narrow. Fisher's criterion measures both.</p>
+<p>Fisher's criterion means the squared distance of the class means over the sum of the class variances, for one feature. We write it as J(M, N, S, T).</p>
+<p>Here M and N are class means and S and T are class standard deviations, and the result is a number.</p>
+<p>The formula is J(M, N, S, T) = (M − N) × (M − N) / (S² + T²).</p>
+<p><a href="/?ask=quiz%20me%20on%20Fisher%27s%20criterion">Practise Fisher's criterion</a></p>
+</section>
+<section>
+<h2>Variance explained by the first component</h2>
+<p>Principal component analysis, or PCA, finds new directions along which the data vary most. It does not use the classes.</p>
+<p>The eigenvalues of the covariance matrix are the variances along these directions.</p>
+<p>Variance explained by the first component means the share of the variance PCA's first component keeps, when the variances along the two principal directions are L and M, and L is the larger. We write it as share(L, M).</p>
+<p>Here L and M are eigenvalues, and the result is a number.</p>
+<p>For data with two principal directions, share(L, M) = L / (L + M).</p>
+<p><a href="/?ask=quiz%20me%20on%20variance%20explained%20by%20the%20first%20component">Practise variance explained by the first component</a></p>
+</section>
+<section>
+<h2>Score of a linear classifier</h2>
+<p>A linear classifier multiplies each feature by a weight and adds a bias. The result is the score.</p>
+<p>The sign of the score decides the class. The points with score 0 form the boundary.</p>
+<p>Score of a linear classifier means the weighted sum of the features X and Y plus the bias B, whose sign decides the class. We write it as score(W, V, B, X, Y).</p>
+<p>Here W, V and B are weights and X and Y are feature values, and the result is a number.</p>
+<p>For two features, score(W, V, B, X, Y) = WX + VY + B.</p>
+<p><a href="/?ask=quiz%20me%20on%20score%20of%20a%20linear%20classifier">Practise score of a linear classifier</a></p>
+</section>
+<section>
+<h2>Class given by a perceptron</h2>
+<p>Class given by a perceptron means the class a perceptron gives a point, which is 1 when the score is positive and −1 otherwise. We write it as class(W, V, B, X, Y).</p>
+<p>For two features, class(W, V, B, X, Y) = if WX + VY + B &gt; 0 then 1 else 0 − 1.</p>
+<p>if P then X else Y gives X when P is true, and Y when it is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20class%20given%20by%20a%20perceptron">Practise class given by a perceptron</a></p>
+</section>
+<section>
+<h2>Choice of class 1 by logistic regression</h2>
+<p>Logistic regression turns the score into a probability between 0 and 1.</p>
+<p>A score of 0 gives the probability one half. A larger score gives a larger probability.</p>
+<p>Choice of class 1 by logistic regression means whether logistic regression gives class 1 a probability above one half, which holds exactly when the score is positive. We write it as class 1(W, B, X).</p>
+<p>Here W and B are weights and X is a feature value. The answer is true or false.</p>
+<p>For one feature and a cutoff of one half, class 1(W, B, X) ⇔ WX + B &gt; 0.</p>
+<p><a href="/?ask=quiz%20me%20on%20choice%20of%20class%201%20by%20logistic%20regression">Practise choice of class 1 by logistic regression</a></p>
+</section>
+<section>
+<h2>Margin of an SVM</h2>
+<p>A support vector machine chooses the boundary that is farthest from the nearest points of both classes.</p>
+<p>These nearest points are the support vectors.</p>
+<p>The margin here is the full width between the classes. Some texts call half of this width the margin.</p>
+<p>Margin of an SVM means the margin width of a support vector machine whose weight vector has length L, when support vectors score 1 or −1. We write it as margin(L).</p>
+<p>Here L is a length of the weight vector, and the result is a number.</p>
+<p>The formula is margin(L) = 2 / L.</p>
+<p><a href="/?ask=quiz%20me%20on%20margin%20of%20an%20SVM">Practise margin of an SVM</a></p>
+</section>
+<section>
+<h2>Accuracy of a vote of three</h2>
+<p>In a majority vote, each classifier gives a class and the class with most votes is chosen.</p>
+<p>The vote of three is right when at least two are right.</p>
+<p>The formula holds only when the classifiers make their errors independently.</p>
+<p>Accuracy of a vote of three means the accuracy of a majority vote of three independent classifiers that are each right V times in 10. We write it as accuracy(V).</p>
+<p>Here V is an accuracy in tenths, and the result is a number.</p>
+<p>For an accuracy of V tenths, accuracy(V) = (V³ + 3 × V² × (10 − V)) / 1000.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20accuracy%20of%20a%20vote%20of%20three">Practise accuracy of a vote of three</a></p>
+</section>
+<section>
+<h2>Boosting weight factor</h2>
+<p>Boosting trains weak classifiers one after another. Each new one gives more attention to the samples that were misclassified.</p>
+<p>AdaBoost does this by changing the weights of the samples.</p>
+<p>The error must be below one half.</p>
+<p>Boosting weight factor means the factor by which AdaBoost raises a misclassified sample's weight relative to a correctly classified one, when the weighted error is E tenths. We write it as factor(E).</p>
+<p>Here E is an error in tenths, and the result is a number.</p>
+<p>For an error of E tenths, factor(E) = (10 − E) / E.</p>
+<p><a href="/?ask=quiz%20me%20on%20boosting%20weight%20factor">Practise boosting weight factor</a></p>
+</section>
+<section>
+<h2>Chance a bootstrap sample misses a point</h2>
+<p>A bootstrap sample has as many draws as the training set has points. Each drawn point is put back, so some points repeat and others are missed.</p>
+<p>Bagging trains one classifier on each bootstrap sample.</p>
+<p>For a large training set, the chance to miss a point is about 0.37.</p>
+<p>Chance a bootstrap sample misses a point means the chance that N draws with replacement from N training points never pick a given point. We write it as chance(N).</p>
+<p>Here N is a sample size, and the result is a number.</p>
+<p>The formula is chance(N) = (N − 1)^N / N^N.</p>
+<p><a href="/?ask=quiz%20me%20on%20chance%20a%20bootstrap%20sample%20misses%20a%20point">Practise chance a bootstrap sample misses a point</a></p>
+</section>
+<section>
+<h2>a posterior is at most 1</h2>
+<p>Theorem: a posterior is at most 1.</p>
+<p>posterior(P, V, B) ≤ 1</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20posterior%20is%20at%20most%201">Practise a posterior is at most 1</a></p>
+</section>
+<section>
+<h2>a vote of three independent classifiers is at least as good as one of them, when each is right at least half the time</h2>
+<p>Theorem: a vote of three independent classifiers is at least as good as one of them, when each is right at least half the time.</p>
+<p>accuracy(V) ≥ V / 10</p>
+<p>≥ means “is greater than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20vote%20of%20three%20independent%20classifiers%20is%20at%20least%20as%20good%20as%20one%20of%20them%2C%20when%20each%20is%20right%20at%20least%20half%20the%20time">Practise a vote of three independent classifiers is at least as good as one of them, when each is right at least half the time</a></p>
+</section>
+<section>
+<h2>The Bayes decision picks the larger posterior</h2>
+<p>Theorem: the Bayes decision picks the larger posterior.</p>
+<p>choose ω₁(P, V, B) ⇔ posterior(P, V, B) &gt; 1 / 2</p>
+<p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20Bayes%20decision%20picks%20the%20larger%20posterior">Practise the Bayes decision picks the larger posterior</a></p>
+</section>
+<section>
+<h2>Classification by the three nearest neighbours</h2>
+<p>Here is an algorithm for “classification by the three nearest neighbours”:</p>
+<p>Let X be a list of 5 whole numbers from 1 to 9.
+Let Y be a list of 5 whole numbers from 0 to 1.
+Let Q be a whole number from 1 to 9.
+Let Used be the list [0, 0, 0, 0, 0].
+Let Votes be 0.
+For each Round from 1 to 3:
+  Let Best be minus 1.
+  For each I from 0 to 4:
+    If item I of Used is 0:
+      If Best is minus 1 or the absolute value of (item I of X minus Q) is less than the absolute value of (item Best of X minus Q):
+        Set Best to I.
+  Set item Best of Used to 1.
+  Add item Best of Y to Votes.
+Give whether Votes is at least 2 as the answer.</p>
+<p>X lists one feature of 5 known points, and Y lists their classes, 0 or 1. The three points nearest to Q are found one by one, and each gives a vote. The result is true when most of them vote for class 1.</p>
+<p>It takes X, Y and Q as its inputs, given in the first lines.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>Its answer is true when Votes is at least 2, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20classification%20by%20the%20three%20nearest%20neighbours">Practise classification by the three nearest neighbours</a></p>
+</section>
+<section>
+<h2>k-means clustering with two centres</h2>
+<p>Here is an algorithm for “k-means clustering with two centres”:</p>
+<p>Let X be a list of 4 to 6 whole numbers from 1 to 9.
+Assume item 0 of X is not item 1 of X.
+Let C1 be item 0 of X.
+Let C2 be item 1 of X.
+For each Round from 1 to 3:
+  Let S1 be 0.
+  Let N1 be 0.
+  Let S2 be 0.
+  Let N2 be 0.
+  For each I from 0 to the length of X minus 1:
+    If the absolute value of (item I of X minus C1) is at most the absolute value of (item I of X minus C2):
+      Add item I of X to S1.
+      Add 1 to N1.
+    Otherwise:
+      Add item I of X to S2.
+      Add 1 to N2.
+  If N1 is greater than 0:
+    Set C1 to S1 over N1.
+  If N2 is greater than 0:
+    Set C2 to S2 over N2.
+Give the list [C1, C2] as the answer.</p>
+<p>The first two points are the starting centres. In each round, every point joins the nearer centre, and each centre moves to the mean of its points. This lesson runs three rounds. The full algorithm repeats until no centre moves.</p>
+<p>It takes X as its input, given in the first line.</p>
+<p>Its answer is the list [C1, C2].</p>
+<p><a href="/?ask=quiz%20me%20on%20k-means%20clustering%20with%20two%20centres">Practise k-means clustering with two centres</a></p>
+</section>
+<section>
+<h2>Training a perceptron</h2>
+<p>Here is an algorithm for “training a perceptron”:</p>
+<p>Let X be a list of 3 to 4 integers from minus 2 to 2.
+Let Y be a list of 3 to 4 integers from minus 1 to 1.
+Assume the length of X is the length of Y.
+Assume for every I from 0 to the length of Y minus 1, item I of Y is not 0.
+Let W be 0.
+Let B be 0.
+For each Epoch from 1 to 3:
+  For each I from 0 to the length of X minus 1:
+    If item I of Y times (W times item I of X plus B) is at most 0:
+      Add item I of Y times item I of X to W.
+      Add item I of Y to B.
+Give the list [W, B] as the answer.</p>
+<p>X lists one feature of the samples, and Y lists their classes, 1 or −1. A sample on the wrong side or on the boundary moves the weight W and the bias B towards its class. This lesson makes three passes. If a boundary exists, enough passes find one.</p>
+<p>It takes X and Y as its inputs, given in the first lines.</p>
+<p>Its answer is the list [W, B].</p>
+<p><a href="/?ask=quiz%20me%20on%20training%20a%20perceptron">Practise training a perceptron</a></p>
+</section>
+<section>
+<h2>The merge heights of single-linkage clustering</h2>
+<p>Here is an algorithm for “the merge heights of single-linkage clustering”:</p>
+<p>Let X be a list of 3 to 5 whole numbers from 1 to 20.
+For each I from 1 to the length of X minus 1:
+  Let J be I.
+  While J is greater than 0 and item (J minus 1) of X is greater than item J of X:
+    Swap items (J minus 1) and J of X.
+    Subtract 1 from J.
+Let Gaps be the empty list.
+For each I from 1 to the length of X minus 1:
+  Append item I of X minus item (I minus 1) of X to Gaps.
+For each I from 1 to the length of Gaps minus 1:
+  Set J to I.
+  While J is greater than 0 and item (J minus 1) of Gaps is greater than item J of Gaps:
+    Swap items (J minus 1) and J of Gaps.
+    Subtract 1 from J.
+Give Gaps as the answer.</p>
+<p>X lists points on a line, and each point starts as its own cluster. Single linkage joins the two clusters with the smallest gap between their nearest points. On a line, these gaps lie between neighbouring points, so the sorted gaps are the merge heights.</p>
+<p>The steps before the last line compute Gaps. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20merge%20heights%20of%20single-linkage%20clustering">Practise the merge heights of single-linkage clustering</a></p>
+</section>
+<section>
+<h2>The forward algorithm of a hidden Markov model</h2>
+<p>Here is an algorithm for “the forward algorithm of a hidden Markov model”:</p>
+<p>Let O be a list of 1 to 3 whole numbers from 0 to 1.
+Let A be the list [7 over 10, 3 over 10, 4 over 10, 6 over 10].
+Let E be the list [9 over 10, 1 over 10, 2 over 10, 8 over 10].
+Let K be item 0 of O.
+Let F0 be item K of E over 2.
+Let F1 be item (2 plus K) of E over 2.
+For each T from 1 to the length of O minus 1:
+  Set K to item T of O.
+  Let G0 be (F0 times item 0 of A plus F1 times item 2 of A) times item K of E.
+  Let G1 be (F0 times item 1 of A plus F1 times item 3 of A) times item (2 plus K) of E.
+  Set F0 to G0.
+  Set F1 to G1.
+Give F0 plus F1 as the answer.</p>
+<p>A hidden Markov model moves between states that are not seen, and each state gives a symbol. Here states 0 and 1 are equally likely at the start. The list A holds the chances of moving, and the list E holds the chances of each symbol. The result is the probability of the symbols in O.</p>
+<p>It takes O as its input, given in the first line.</p>
+<p>Its answer is F0 plus F1.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20forward%20algorithm%20of%20a%20hidden%20Markov%20model">Practise the forward algorithm of a hidden Markov model</a></p>
+</section>
+<section>
+<h2>The probability of the best path by the Viterbi algorithm</h2>
+<p>Here is an algorithm for “the probability of the best path by the Viterbi algorithm”:</p>
+<p>Let O be a list of 1 to 3 whole numbers from 0 to 1.
+Let A be the list [7 over 10, 3 over 10, 4 over 10, 6 over 10].
+Let E be the list [9 over 10, 1 over 10, 2 over 10, 8 over 10].
+Let K be item 0 of O.
+Let V0 be item K of E over 2.
+Let V1 be item (2 plus K) of E over 2.
+For each T from 1 to the length of O minus 1:
+  Set K to item T of O.
+  Let G0 be the larger of V0 times item 0 of A and V1 times item 2 of A.
+  Let G1 be the larger of V0 times item 1 of A and V1 times item 3 of A.
+  Set V0 to G0 times item K of E.
+  Set V1 to G1 times item (2 plus K) of E.
+Give the larger of V0 and V1 as the answer.</p>
+<p>A hidden Markov model moves between states that are not seen, and each state gives a symbol. Here states 0 and 1 are equally likely at the start. The list A holds the chances of moving, and the list E holds the chances of each symbol. The result is the probability of the most likely path together with the symbols in O.</p>
+<p>Its answer is the larger of V0 and V1.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20probability%20of%20the%20best%20path%20by%20the%20Viterbi%20algorithm">Practise the probability of the best path by the Viterbi algorithm</a></p>
+</section>
+<section>
+<h2>a majority vote of classifiers</h2>
+<p>Here is an algorithm for “a majority vote of classifiers”:</p>
+<p>Let P be a list of 3 to 7 whole numbers from 0 to 1.
+Let Ones be 0.
+For each I from 0 to the length of P minus 1:
+  Add item I of P to Ones.
+Give whether Ones times 2 is greater than the length of P as the answer.</p>
+<p>Each item of P is the class, 0 or 1, that one classifier gives. The result is true when more than half of them give class 1. A tie gives false.</p>
+<p>It takes P as its input, given in the first line.</p>
+<p>Its answer is true when Ones times 2 is greater than the length of P, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20majority%20vote%20of%20classifiers">Practise a majority vote of classifiers</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/ktu-btech-cse-programme-electives/">KTU B.Tech Computer Science and Engineering Programme electives</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

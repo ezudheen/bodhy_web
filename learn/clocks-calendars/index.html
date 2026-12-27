@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clocks and days of the week: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A full turn is 360 degrees. The hour hand makes a full turn in 12 hours, and the minute hand makes one in 60 minutes.">
+<link rel="canonical" href="https://www.bodhy.io/learn/clocks-calendars/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Clocks and days of the week: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A full turn is 360 degrees. The hour hand makes a full turn in 12 hours, and the minute hand makes one in 60 minutes.">
+<meta property="og:url" content="https://www.bodhy.io/learn/clocks-calendars/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Clocks and days of the week</h1>
+<p><a class="go" href="/?ask=teach%20me%20Clocks%20and%20days%20of%20the%20week">Learn Clocks and days of the week with the tutor</a></p>
+<section>
+<h2>Angle of the hour hand</h2>
+<p>A full turn is 360 degrees. The hour hand makes a full turn in 12 hours, and the minute hand makes one in 60 minutes.</p>
+<p>So the hour hand turns 30 degrees in an hour, or half a degree in a minute. The minute hand turns 6 degrees in a minute.</p>
+<p>The angle of a hand is measured clockwise from the 12.</p>
+<p>Angle of the hour hand means the angle in degrees that the hour hand has turned from 12 at H hours and M minutes. We write it as hour hand(H, M).</p>
+<p>Here H is a clock hour and M is a minute, and the result is a number in degrees.</p>
+<p>The formula is hour hand(H, M) = 30H + M / 2.</p>
+<h3>A worked example</h3>
+<p>Let H = 5 and M = 50.</p>
+<p>hour hand(H, M) = 175.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20angle%20of%20the%20hour%20hand">Practise angle of the hour hand</a></p>
+</section>
+<section>
+<h2>Angle of the minute hand</h2>
+<p>Angle of the minute hand means the angle in degrees that the minute hand has turned from 12 at M minutes past the hour. We write it as minute hand(M).</p>
+<p>Here M is a minute, and the result is a number in degrees.</p>
+<p>The formula is minute hand(M) = 6M.</p>
+<h3>A worked example</h3>
+<p>Let M = 40.</p>
+<p>minute hand(M) = 240.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20angle%20of%20the%20minute%20hand">Practise angle of the minute hand</a></p>
+</section>
+<section>
+<h2>Angle between the hands</h2>
+<p>Angle between the hands means the smaller angle in degrees between the hour hand and the minute hand at H hours and M minutes. We write it as angle between the hands(H, M).</p>
+<p>The formula is angle between the hands(H, M) = min(|30H − 11M / 2|, 360 − |30H − 11M / 2|).</p>
+<p>min(X, Y) is the smaller of X and Y.</p>
+<p>|X| is X without its sign: its distance from 0.</p>
+<h3>A worked example</h3>
+<p>Let H = 5 and M = 50.</p>
+<p>angle between the hands(H, M) = 125.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20angle%20between%20the%20hands">Practise angle between the hands</a></p>
+</section>
+<section>
+<h2>When the hands meet</h2>
+<p>At H o'clock the minute hand is 30 degrees behind the hour hand for each hour.</p>
+<p>The minute hand gains five and a half degrees on the hour hand in a minute, so it catches up.</p>
+<p>When the hands meet means the number of minutes after H o'clock when the two hands are next together. We write it as hands together(H).</p>
+<p>Here H is a clock hour, and the result is a number in minutes.</p>
+<p>The formula is hands together(H) = 60H / 11.</p>
+<p><a href="/?ask=quiz%20me%20on%20when%20the%20hands%20meet">Practise when the hands meet</a></p>
+</section>
+<section>
+<h2>Odd days</h2>
+<p>Odd days are the days left over when a number of days is divided into whole weeks.</p>
+<p>Only the odd days change the day of the week, because each whole week ends on the day it began.</p>
+<p>Odd days means the days left over when N days are made into whole weeks. We write it as odd days(N).</p>
+<p>Here N is a number of days, and the result is a number.</p>
+<p>The formula is odd days(N) = N mod 7.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20odd%20days">Practise odd days</a></p>
+</section>
+<section>
+<h2>Day of the week after some days</h2>
+<p>A week has seven days, and the days repeat in the same order.</p>
+<p>In this lesson the days are numbered from 0 for Sunday to 6 for Saturday. Other lessons may start the numbers at another day.</p>
+<p>Day of the week after some days means the day of the week N days after day D. We write it as day after(D, N).</p>
+<p>Here D is a day of the week and N is a number of days, and the result is a day of the week.</p>
+<p>The rule is day after(D, N) = day of a number((number of a day(D) + N) mod 7).</p>
+<p><a href="/?ask=quiz%20me%20on%20day%20of%20the%20week%20after%20some%20days">Practise day of the week after some days</a></p>
+</section>
+<section>
+<h2>Time in a mirror</h2>
+<p>A mirror swaps left and right, so the hands of a clock seem to have turned the other way from 12.</p>
+<p>The time on the clock and the time in the mirror therefore add up to 12 hours.</p>
+<p>This is for a clock with hands and a 12-hour face.</p>
+<p>Time in a mirror means the time a mirror shows when a clock shows H hours and M minutes, written as minutes past 12. We write it as mirror time(H, M).</p>
+<p>Here H is a clock hour and M is a minute, and the result is a number in minutes.</p>
+<p>The formula is mirror time(H, M) = 720 − (60H + M).</p>
+<p><a href="/?ask=quiz%20me%20on%20time%20in%20a%20mirror">Practise time in a mirror</a></p>
+</section>
+<section>
+<h2>The days repeat every week</h2>
+<p>Theorem: the days repeat every week.</p>
+<p>day after(D, N + 7) = day after(D, N)</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20days%20repeat%20every%20week">Practise the days repeat every week</a></p>
+</section>
+<section>
+<h2>The angle between the hands is at most 180 degrees</h2>
+<p>Theorem: the angle between the hands is at most 180 degrees.</p>
+<p>angle between the hands(H, M) ≤ 180</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20angle%20between%20the%20hands%20is%20at%20most%20180%20degrees">Practise the angle between the hands is at most 180 degrees</a></p>
+</section>
+<section>
+<h2>The minute hand gains 11/2 degrees a minute</h2>
+<p>Theorem: the minute hand gains 11/2 degrees a minute.</p>
+<p>minute hand(M) − (hour hand(H, M) − 30H) = 11M / 2</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20minute%20hand%20gains%2011%2F2%20degrees%20a%20minute">Practise the minute hand gains 11/2 degrees a minute</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/placement-quant/">Campus placement (company tests) Quantitative aptitude</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

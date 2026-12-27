@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combinatorics: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Combinatorics counts the ways to choose or arrange things, without listing every way. Let a first choice have X ways, and let a second choice then have Y…">
+<link rel="canonical" href="https://www.bodhy.io/learn/combinatorics/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Combinatorics: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Combinatorics counts the ways to choose or arrange things, without listing every way. Let a first choice have X ways, and let a second choice then have Y…">
+<meta property="og:url" content="https://www.bodhy.io/learn/combinatorics/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Combinatorics</h1>
+<p><a class="go" href="/?ask=teach%20me%20Combinatorics">Learn Combinatorics with the tutor</a></p>
+<section>
+<h2>Factorial</h2>
+<p>Combinatorics counts the ways to choose or arrange things, without listing every way.</p>
+<p>Let a first choice have X ways, and let a second choice then have Y ways. The two choices together have X × Y ways.</p>
+<p>This is the fundamental principle of counting.</p>
+<p>There are n! ways to put n different things in order. The first place has n ways, the next has n − 1, and so on down to 1.</p>
+<p>There is exactly one way to order nothing, so 0! is 1.</p>
+<p>Factorial means the product of the whole numbers from 1 to n, which is the number of ways to order n things. We write it as n!.</p>
+<p>Here n is a count, and the result is a count.</p>
+<p>fact(n) is n factorial: the product 1 × 2 × … × n.</p>
+<h3>A worked example</h3>
+<p>Let n = 4.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 292.0" width="680" height="292.0" role="img" aria-label="filling places one by one">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="292.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M106.0 215.0 L196.0 215.0 L196.0 125.0 L106.0 125.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M232.0 215.0 L322.0 215.0 L322.0 125.0 L232.0 125.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M358.0 215.0 L448.0 215.0 L448.0 125.0 L358.0 125.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M484.0 215.0 L574.0 215.0 L574.0 125.0 L484.0 125.0 Z"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="151.0" y="176.3" font-size="18.0" text-anchor="middle">4</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="277.0" y="176.3" font-size="18.0" text-anchor="middle">3</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="403.0" y="176.3" font-size="18.0" text-anchor="middle">2</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="529.0" y="176.3" font-size="18.0" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="214.0" y="176.3" font-size="18.0" text-anchor="middle">×</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="176.3" font-size="18.0" text-anchor="middle">×</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="466.0" y="176.3" font-size="18.0" text-anchor="middle">×</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="358.0" y="239.0" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows the places of an ordered choice, with the number of ways to fill each place. The shape is one place to fill. n is a count.</p>
+<p>n! = 24.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20factorial">Practise factorial</a></p>
+</section>
+<section>
+<h2>Arrangements</h2>
+<p>An arrangement takes r different things from n and puts them in order. It is also called a permutation.</p>
+<p>No thing is taken twice, and a different order is a different arrangement.</p>
+<p>The formula is P(n, r) = n! / (n − r)!.</p>
+<p>Arrangements means the number of ordered choices of r different things from n things. We write it as P(n, r).</p>
+<p>Here n and r are counts, and the result is a count.</p>
+<p>perm(n, r) is the number of ordered arrangements of r things chosen from n.</p>
+<h3>A worked example</h3>
+<p>Let n = 6 and r = 5.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 271.9" width="680" height="271.9" role="img" aria-label="filling places one by one">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="271.9"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M76.2 199.9 L156.1 199.9 L156.1 120.0 L76.2 120.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M188.1 199.9 L268.1 199.9 L268.1 120.0 L188.1 120.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M300.0 199.9 L380.0 199.9 L380.0 120.0 L300.0 120.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M411.9 199.9 L491.9 199.9 L491.9 120.0 L411.9 120.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M523.9 199.9 L603.8 199.9 L603.8 120.0 L523.9 120.0 Z"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="116.2" y="166.2" font-size="18.0" text-anchor="middle">6</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="228.1" y="166.2" font-size="18.0" text-anchor="middle">5</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="166.2" font-size="18.0" text-anchor="middle">4</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="451.9" y="166.2" font-size="18.0" text-anchor="middle">3</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="563.8" y="166.2" font-size="18.0" text-anchor="middle">2</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="172.1" y="166.2" font-size="18.0" text-anchor="middle">×</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="284.0" y="166.2" font-size="18.0" text-anchor="middle">×</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="396.0" y="166.2" font-size="18.0" text-anchor="middle">×</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="507.9" y="166.2" font-size="18.0" text-anchor="middle">×</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="356.0" y="223.9" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows the places of an ordered choice, with the number of ways to fill each place. The shape is one place to fill. n is a count.</p>
+<p>P(n, r) = 720.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20arrangements">Practise arrangements</a></p>
+</section>
+<section>
+<h2>Combinations</h2>
+<p>A combination takes r different things from n, and their order does not matter.</p>
+<p>The formula is C(n, r) = n! / (r! × (n − r)!).</p>
+<p>Combinations means the number of unordered choices of r different things from n things. We write it as C(n, r).</p>
+<p>comb(n, r) is the number of ways to choose r things from n, in any order.</p>
+<h3>A worked example</h3>
+<p>Let n = 6 and r = 5.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 432.0" width="680" height="432.0" role="img" aria-label="choices in Pascal's triangle">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="432.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="108.4" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="320.3" y="147.8" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="359.7" y="147.8" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="300.6" y="187.2" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="187.2" font-size="18.0" text-anchor="middle" font-weight="700">2</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="379.4" y="187.2" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="280.9" y="226.6" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="320.3" y="226.6" font-size="18.0" text-anchor="middle" font-weight="700">3</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="359.7" y="226.6" font-size="18.0" text-anchor="middle" font-weight="700">3</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="399.1" y="226.6" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="261.2" y="266.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="300.6" y="266.0" font-size="18.0" text-anchor="middle" font-weight="700">4</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="266.0" font-size="18.0" text-anchor="middle" font-weight="700">6</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="379.4" y="266.0" font-size="18.0" text-anchor="middle" font-weight="700">4</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="418.8" y="266.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="241.5" y="305.4" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="280.9" y="305.4" font-size="18.0" text-anchor="middle" font-weight="700">5</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="320.3" y="305.4" font-size="18.0" text-anchor="middle" font-weight="700">10</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="359.7" y="305.4" font-size="18.0" text-anchor="middle" font-weight="700">10</text>
+<text class="t1 halo" fill="#6d28d9" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="399.1" y="305.4" font-size="18.0" text-anchor="middle" font-weight="700">5</text>
+<text class="t1 halo" fill="#6d28d9" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="438.5" y="305.4" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="221.8" y="344.8" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="300.6" y="344.8" font-size="18.0" text-anchor="middle" font-weight="700">15</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="344.8" font-size="18.0" text-anchor="middle" font-weight="700">20</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="379.4" y="344.8" font-size="18.0" text-anchor="middle" font-weight="700">15</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="458.2" y="344.8" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="261.2" y="344.8" font-size="18.0" text-anchor="middle" font-weight="700">?</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="418.8" y="344.8" font-size="18.0" text-anchor="middle" font-weight="700">?</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="384.2" font-size="18.0" text-anchor="middle">C(6, 5) = ?</text>
+</svg>
+</figure>
+<p>The picture shows Pascal's triangle, in which entry 5 of row 6, both counted from 0, is the number of ways to choose 5 things from 6. The label shows an entry of the triangle. The label shows the entry asked for, and its equal on the other side. n is a count.</p>
+<p>C(n, r) = 6.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20combinations">Practise combinations</a></p>
+</section>
+<section>
+<h2>Number of subsets</h2>
+<p>To make a subset, decide for each element whether it is in or out. That gives 2 ways for each element.</p>
+<p>The empty set and the whole set are both counted.</p>
+<p>Number of subsets means how many subsets the set X has. We write it as subsets(X).</p>
+<p>Here X is a set, and the result is a count.</p>
+<p>The formula is subsets(X) = 2^|X|.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20subsets">Practise number of subsets</a></p>
+</section>
+<section>
+<h2>Choosing some things is the same as leaving out the rest</h2>
+<p>Theorem: choosing some things is the same as leaving out the rest.</p>
+<p>r ≤ n ⇒ C(n, r) = C(n, n − r)</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20choosing%20some%20things%20is%20the%20same%20as%20leaving%20out%20the%20rest">Practise choosing some things is the same as leaving out the rest</a></p>
+</section>
+<section>
+<h2>Pascal's rule</h2>
+<p>Pascal's triangle is a table of the numbers of combinations. Each row begins and ends with 1.</p>
+<p>Every other entry is the sum of the two entries just above it.</p>
+<p>Theorem: Pascal's rule.</p>
+<p>n ≥ 1 ∧ r ≥ 1 ∧ r ≤ n ⇒ C(n, r) = C(n − 1, r − 1) + C(n − 1, r)</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p>≥ means “is greater than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20Pascal%27s%20rule">Practise Pascal's rule</a></p>
+</section>
+<section>
+<h2>Arrangements are ordered choices</h2>
+<p>Theorem: arrangements are ordered choices.</p>
+<p>r ≤ n ⇒ P(n, r) = C(n, r) × r!</p>
+<p><a href="/?ask=quiz%20me%20on%20arrangements%20are%20ordered%20choices">Practise arrangements are ordered choices</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cbse-class-11/">CBSE Class 11</a></li>
+<li><a href="/course/icse-class-11/">ICSE / ISC Class 11 (ISC)</a></li>
+<li><a href="/course/cambridge-grade-11/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 11 (AS Level)</a></li>
+<li><a href="/course/ib-grade-11/">IB (PYP, MYP, DP) Grade 11 (DP 1)</a></li>
+<li><a href="/course/ib-grade-12/">IB (PYP, MYP, DP) Grade 12 (DP 2)</a></li>
+<li><a href="/course/kerala-class-11/">Kerala State (SCERT) Plus One (Class 11)</a></li>
+<li><a href="/course/jee-main-class-11-portion/">JEE Main Class 11 portion</a></li>
+<li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
+<li><a href="/course/cat-quant/">CAT Quantitative Ability</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

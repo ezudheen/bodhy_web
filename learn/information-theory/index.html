@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Information theory: first ideas: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Information theory measures how much is learned when an event happens. A rare event gives more information than a likely one.">
+<link rel="canonical" href="https://www.bodhy.io/learn/information-theory/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Information theory: first ideas: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Information theory measures how much is learned when an event happens. A rare event gives more information than a likely one.">
+<meta property="og:url" content="https://www.bodhy.io/learn/information-theory/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Information theory: first ideas</h1>
+<p><a class="go" href="/?ask=teach%20me%20Information%20theory%3A%20first%20ideas">Learn Information theory: first ideas with the tutor</a></p>
+<section>
+<h2>Self-information</h2>
+<p>Information theory measures how much is learned when an event happens. A rare event gives more information than a likely one.</p>
+<p>Its unit is the bit. One bit is the information in the toss of a fair coin.</p>
+<p>The self-information of an event with probability p is −log₂ p bits. Here log₂ is the logarithm to base 2.</p>
+<p>Each halving of the probability adds one bit.</p>
+<p>Self-information means the bits of information carried by an event whose probability is 1 halved K times. We write it as information(K).</p>
+<p>Here K is a number of halvings, and the result is a number.</p>
+<p>For an event with probability 1/2ᴷ, information(K) = K.</p>
+<h3>A worked example</h3>
+<p>Let K = 4.</p>
+<p>information(K) = 4.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20self-information">Practise self-information</a></p>
+</section>
+<section>
+<h2>Entropy of equally likely outcomes</h2>
+<p>The entropy of a source is the average self-information of its outcomes.</p>
+<p>For a given number of outcomes, the entropy is greatest when all are equally likely. It is then log₂ of their number.</p>
+<p>Entropy of equally likely outcomes means the average information in bits of one outcome, when all outcomes of the source are equally likely. We write it as entropy(K).</p>
+<p>For a source with 2ᴷ equally likely outcomes, entropy(K) = K.</p>
+<h3>A worked example</h3>
+<p>Let K = 4.</p>
+<p>entropy(K) = 4.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20entropy%20of%20equally%20likely%20outcomes">Practise entropy of equally likely outcomes</a></p>
+</section>
+<section>
+<h2>Length of a fixed-length code</h2>
+<p>A binary code gives each symbol its own word of bits, called a codeword.</p>
+<p>In a fixed-length code all codewords have the same number of bits. K bits make 2ᴷ different codewords.</p>
+<p>So the length needed is log₂ of the number of symbols, rounded up.</p>
+<p>Length of a fixed-length code means the fewest bits a fixed-length code needs for each of N symbols. We write it as code bits(N).</p>
+<p>Here N is a number of symbols, and the result is a number.</p>
+<p>For an alphabet of at most 64 symbols, code bits(N) = if N ≤ 1 then 0 else if N ≤ 2 then 1 else if N ≤ 4 then 2 else if N ≤ 8 then 3 else if N ≤ 16 then 4 else if N ≤ 32 then 5 else 6.</p>
+<p>if P then X else Y gives X when P is true, and Y when it is false.</p>
+<p>≤ means “is less than or equal to”.</p>
+<h3>A worked example</h3>
+<p>Let N = 43.</p>
+<p>code bits(N) = 6.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20length%20of%20a%20fixed-length%20code">Practise length of a fixed-length code</a></p>
+</section>
+<section>
+<h2>Kraft sum</h2>
+<p>In a prefix code, no codeword is the beginning of another codeword.</p>
+<p>A message can then be read from left to right without marks between the codewords.</p>
+<p>Each codeword of L bits adds one half to the power L to the Kraft sum.</p>
+<p>A binary prefix code with given codeword lengths exists exactly when the Kraft sum is at most 1.</p>
+<p>Kraft sum means the total of one half to the powers X, Y and Z, for codewords of X, Y and Z bits. We write it as Kraft sum(X, Y, Z).</p>
+<p>Here X, Y and Z are code lengths, and the result is a number.</p>
+<p>For a binary code with three codewords, Kraft sum(X, Y, Z) = 1 / 2^X + 1 / 2^Y + 1 / 2^Z.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20Kraft%20sum">Practise Kraft sum</a></p>
+</section>
+<section>
+<h2>Existence of a prefix code</h2>
+<p>Existence of a prefix code means whether a prefix code with codewords of X, Y and Z bits exists. We write it as prefix code(X, Y, Z).</p>
+<p>Here X, Y and Z are code lengths. The answer is true or false.</p>
+<p>For a binary code with three codewords, prefix code(X, Y, Z) ⇔ 1 / 2^X + 1 / 2^Y + 1 / 2^Z ≤ 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20existence%20of%20a%20prefix%20code">Practise existence of a prefix code</a></p>
+</section>
+<section>
+<h2>Errors detected</h2>
+<p>The Hamming distance between two words of equal length is the number of places where they differ.</p>
+<p>The minimum distance of a code is the least Hamming distance between two different codewords.</p>
+<p>Fewer bit errors than the minimum distance cannot change one codeword into another. The received word is then not a codeword, and the error is noticed.</p>
+<p>Errors detected means the largest number of bit errors that a code with minimum distance D always detects. We write it as detects(D).</p>
+<p>Here D is a minimum distance, and the result is a number.</p>
+<p>The formula is detects(D) = D − 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20errors%20detected">Practise errors detected</a></p>
+</section>
+<section>
+<h2>Errors corrected</h2>
+<p>A received word is corrected to the nearest codeword.</p>
+<p>This is right when the number of errors is less than half the minimum distance.</p>
+<p>Errors corrected means the largest number of bit errors that a code with minimum distance D always corrects. We write it as corrects(D).</p>
+<p>The formula is corrects(D) = idiv(D − 1, 2).</p>
+<p>idiv(X, Y) is the whole number of times Y goes into X: X divided by Y, with the remainder dropped.</p>
+<p><a href="/?ask=quiz%20me%20on%20errors%20corrected">Practise errors corrected</a></p>
+</section>
+<section>
+<h2>a code corrects at most as many errors as it detects</h2>
+<p>Theorem: a code corrects at most as many errors as it detects.</p>
+<p>corrects(D) ≤ detects(D)</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20code%20corrects%20at%20most%20as%20many%20errors%20as%20it%20detects">Practise a code corrects at most as many errors as it detects</a></p>
+</section>
+<section>
+<h2>The total bits of a Huffman code for symbol counts F</h2>
+<p>Here is an algorithm for “the total bits of a Huffman code for symbol counts F”:</p>
+<p>Let F be a list of 2 to 5 whole numbers from 1 to 9.
+Picture F as a queue.
+Let Cost be 0.
+While the length of F is greater than 1:
+  For each I from 1 to the length of F minus 1:
+    Let J be I.
+    While J is greater than 0 and item (J minus 1) of F is greater than item J of F:
+      Swap items (J minus 1) and J of F.
+      Subtract 1 from J.
+  Let S be item 0 of F plus item 1 of F.
+  Remove the first item of F.
+  Remove the first item of F.
+  Append S to F.
+  Add S to Cost.
+Give Cost as the answer.</p>
+<p>F lists how many times each symbol occurs. The list is sorted and the two smallest counts are joined into their sum, until one count is left. Each joining adds one bit to every symbol below it. The result is the number of bits of the whole coded message.</p>
+<p>It takes F as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute Cost. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20total%20bits%20of%20a%20Huffman%20code%20for%20symbol%20counts%20F">Practise the total bits of a Huffman code for symbol counts F</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/ktu-btech-cse-programme-electives/">KTU B.Tech Computer Science and Engineering Programme electives</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

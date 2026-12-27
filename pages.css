@@ -1,0 +1,16 @@
+[data-theme="ubuntu"] { --bg: #300a24; --panel: #3a0d2c; --text: #ffffff; --muted: #d3d7cf; --accent: #8ae234; --chip: #4b1a3d; --line: #6a2f5a; --right: #8ae234; --wrong: #ff7b7b; --link: #8ab4e0; --mark: #5c3566; --font: "Ubuntu Mono", "DejaVu Sans Mono", "Liberation Mono", monospace;
+  --p-blue: #729fcf; --p-red: #ff7b7b; --p-green: #8ae234; --p-violet: #c9a0dc; --p-amber: #fce94f; --p-orange: #fcaf3e; --p-grey: #babdb6; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: var(--fs, 17px)/1.55 var(--font); }
+/* The pages a search engine reads and a visitor may land on (v11 design 13): the tutor's theme, one column of text. */
+main, nav.trail, footer { max-width: 46em; margin: 0 auto; padding: 0 16px; }
+nav.trail { padding-top: 16px; color: var(--muted); }
+a { color: var(--link); }
+h1 { color: var(--accent); font-size: 1.7em; line-height: 1.25; }
+h2 { font-size: 1.25em; margin: 1.8em 0 .4em; }
+h3 { font-size: 1em; color: var(--muted); margin: 1.2em 0 .3em; }
+p { margin: .5em 0; }
+figure { margin: .8em 0; }
+figure svg { max-width: 100%; height: auto; display: block; background: #ffffff; border-radius: 8px; padding: 8px; }   /* a picture stands alone here, in its own light colours */
+.go { display: inline-block; color: var(--accent); border: 2px solid var(--accent); border-radius: 999px; padding: 6px 18px; text-decoration: none; }
+footer { margin-top: 3em; padding-bottom: 2em; color: var(--muted); font-size: .9em; }

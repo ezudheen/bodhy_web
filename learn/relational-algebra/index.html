@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relational algebra: sizes of products and unions: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Relational algebra is a set of operations on tables. Each operation takes one or two tables and gives a new table.">
+<link rel="canonical" href="https://www.bodhy.io/learn/relational-algebra/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Relational algebra: sizes of products and unions: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Relational algebra is a set of operations on tables. Each operation takes one or two tables and gives a new table.">
+<meta property="og:url" content="https://www.bodhy.io/learn/relational-algebra/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Relational algebra: sizes of products and unions</h1>
+<p><a class="go" href="/?ask=teach%20me%20Relational%20algebra%3A%20sizes%20of%20products%20and%20unions">Learn Relational algebra: sizes of products and unions with the tutor</a></p>
+<section>
+<h2>Number of rows of a Cartesian product</h2>
+<p>Relational algebra is a set of operations on tables. Each operation takes one or two tables and gives a new table.</p>
+<p>A table is also called a relation. Its rows are called tuples, and its columns are called attributes.</p>
+<p>The Cartesian product of two tables pairs every row of the first table with every row of the second.</p>
+<p>Each row of the result has all the columns of the first table and all the columns of the second table.</p>
+<p>Number of rows of a Cartesian product means the number of rows of the Cartesian product of tables with X and Y rows. We write it as product rows(X, Y).</p>
+<p>Here X and Y are numbers of rows of a table, and the result is a number.</p>
+<p>The formula is product rows(X, Y) = XY.</p>
+<h3>A worked example</h3>
+<p>Let X = 5 and Y = 7.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372.0" width="680" height="372.0" role="img" aria-label="the product of two relations">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="372.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M153.9 133.2 L213.0 133.2 L213.0 109.5 L153.9 109.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M153.9 162.7 L213.0 162.7 L213.0 139.1 L153.9 139.1 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M153.9 192.3 L213.0 192.3 L213.0 168.6 L153.9 168.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M153.9 221.8 L213.0 221.8 L213.0 198.2 L153.9 198.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M153.9 251.4 L213.0 251.4 L213.0 227.7 L153.9 227.7 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M272.0 133.2 L331.1 133.2 L331.1 109.5 L272.0 109.5 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M272.0 162.7 L331.1 162.7 L331.1 139.1 L272.0 139.1 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M272.0 192.3 L331.1 192.3 L331.1 168.6 L272.0 168.6 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M272.0 221.8 L331.1 221.8 L331.1 198.2 L272.0 198.2 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M272.0 251.4 L331.1 251.4 L331.1 227.7 L272.0 227.7 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M272.0 280.9 L331.1 280.9 L331.1 257.3 L272.0 257.3 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M272.0 310.5 L331.1 310.5 L331.1 286.8 L272.0 286.8 Z"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="183.4" y="99.5" font-size="18.0" text-anchor="middle">X</text>
+<text class="t7 halo" fill="#b91c1c" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="301.6" y="99.5" font-size="18.0" text-anchor="middle">Y</text>
+<circle class="t4" fill="#9a3412" cx="419.8" cy="133.2" r="4.0"/><circle class="t4" fill="#9a3412" cx="437.5" cy="133.2" r="4.0"/><circle class="t4" fill="#9a3412" cx="455.2" cy="133.2" r="4.0"/><circle class="t4" fill="#9a3412" cx="473.0" cy="133.2" r="4.0"/><circle class="t4" fill="#9a3412" cx="490.7" cy="133.2" r="4.0"/><circle class="t4" fill="#9a3412" cx="508.4" cy="133.2" r="4.0"/><circle class="t4" fill="#9a3412" cx="526.1" cy="133.2" r="4.0"/><circle class="t4" fill="#9a3412" cx="419.8" cy="150.9" r="4.0"/><circle class="t4" fill="#9a3412" cx="437.5" cy="150.9" r="4.0"/><circle class="t4" fill="#9a3412" cx="455.2" cy="150.9" r="4.0"/><circle class="t4" fill="#9a3412" cx="473.0" cy="150.9" r="4.0"/><circle class="t4" fill="#9a3412" cx="490.7" cy="150.9" r="4.0"/><circle class="t4" fill="#9a3412" cx="508.4" cy="150.9" r="4.0"/><circle class="t4" fill="#9a3412" cx="526.1" cy="150.9" r="4.0"/><circle class="t4" fill="#9a3412" cx="419.8" cy="168.6" r="4.0"/><circle class="t4" fill="#9a3412" cx="437.5" cy="168.6" r="4.0"/><circle class="t4" fill="#9a3412" cx="455.2" cy="168.6" r="4.0"/><circle class="t4" fill="#9a3412" cx="473.0" cy="168.6" r="4.0"/><circle class="t4" fill="#9a3412" cx="490.7" cy="168.6" r="4.0"/><circle class="t4" fill="#9a3412" cx="508.4" cy="168.6" r="4.0"/><circle class="t4" fill="#9a3412" cx="526.1" cy="168.6" r="4.0"/><circle class="t4" fill="#9a3412" cx="419.8" cy="186.4" r="4.0"/><circle class="t4" fill="#9a3412" cx="437.5" cy="186.4" r="4.0"/><circle class="t4" fill="#9a3412" cx="455.2" cy="186.4" r="4.0"/><circle class="t4" fill="#9a3412" cx="473.0" cy="186.4" r="4.0"/><circle class="t4" fill="#9a3412" cx="490.7" cy="186.4" r="4.0"/><circle class="t4" fill="#9a3412" cx="508.4" cy="186.4" r="4.0"/><circle class="t4" fill="#9a3412" cx="526.1" cy="186.4" r="4.0"/><circle class="t4" fill="#9a3412" cx="419.8" cy="204.1" r="4.0"/><circle class="t4" fill="#9a3412" cx="437.5" cy="204.1" r="4.0"/><circle class="t4" fill="#9a3412" cx="455.2" cy="204.1" r="4.0"/><circle class="t4" fill="#9a3412" cx="473.0" cy="204.1" r="4.0"/><circle class="t4" fill="#9a3412" cx="490.7" cy="204.1" r="4.0"/><circle class="t4" fill="#9a3412" cx="508.4" cy="204.1" r="4.0"/><circle class="t4" fill="#9a3412" cx="526.1" cy="204.1" r="4.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="449.3" y="99.5" font-size="18.0" text-anchor="middle">X × Y: 5 × 7 = ?</text>
+</svg>
+</figure>
+<p>The picture shows each row of the first table paired with each row of the second, with the columns of both. One shape is a row of the first table. Another shape is a row of the second table. The mark is a row of the product. X is a number of rows of a table.</p>
+<p>product rows(X, Y) = 35.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20rows%20of%20a%20Cartesian%20product">Practise number of rows of a Cartesian product</a></p>
+</section>
+<section>
+<h2>Number of columns of a Cartesian product</h2>
+<p>Number of columns of a Cartesian product means the number of columns of the Cartesian product of tables with X and Y columns. We write it as columns(X, Y).</p>
+<p>Here X and Y are numbers of columns of a table, and the result is a number.</p>
+<p>The formula is columns(X, Y) = X + Y.</p>
+<h3>A worked example</h3>
+<p>Let X = 5 and Y = 2.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 262.7" width="680" height="262.7" role="img" aria-label="the columns of a product">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="262.7"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M76.2 193.1 L151.6 193.1 L151.6 117.7 L76.2 117.7 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M151.6 193.1 L226.9 193.1 L226.9 117.7 L151.6 117.7 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M226.9 193.1 L302.3 193.1 L302.3 117.7 L226.9 117.7 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M302.3 193.1 L377.7 193.1 L377.7 117.7 L302.3 117.7 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M377.7 193.1 L453.1 193.1 L453.1 117.7 L377.7 117.7 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M453.1 193.1 L528.4 193.1 L528.4 117.7 L453.1 117.7 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M528.4 193.1 L603.8 193.1 L603.8 117.7 L528.4 117.7 Z"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="217.1" font-size="18.0" text-anchor="middle">5 + 2 = ?</text>
+</svg>
+</figure>
+<p>The picture shows a row of the product, with the attributes of the first table and then those of the second. One shape is an attribute of the first table. Another shape is an attribute of the second table. X is a number of columns of a table.</p>
+<p>columns(X, Y) = 7.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20columns%20of%20a%20Cartesian%20product">Practise number of columns of a Cartesian product</a></p>
+</section>
+<section>
+<h2>Largest number of rows of a union</h2>
+<p>The union of two tables holds every row that is in the first table, in the second table, or in both.</p>
+<p>The two tables must have the same columns. A row that is in both tables is kept only once.</p>
+<p>So the union has the most rows when no row is in both tables.</p>
+<p>Largest number of rows of a union means the number of rows of the union of tables with R and S rows when no row is in both tables. We write it as most union rows(R, S).</p>
+<p>Here R and S are numbers of rows of a table, and the result is a number.</p>
+<p>The formula is most union rows(R, S) = R + S.</p>
+<h3>A worked example</h3>
+<p>Let R = 5 and S = 7.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 312.0" width="680" height="312.0" role="img" aria-label="the size of a union">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="312.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M305.2 106.1 L363.2 106.1 L363.2 94.5 L305.2 94.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M305.2 120.6 L363.2 120.6 L363.2 109.0 L305.2 109.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M305.2 135.1 L363.2 135.1 L363.2 123.5 L305.2 123.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M305.2 149.6 L363.2 149.6 L363.2 138.0 L305.2 138.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M305.2 164.1 L363.2 164.1 L363.2 152.5 L305.2 152.5 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M305.2 178.6 L363.2 178.6 L363.2 167.0 L305.2 167.0 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M305.2 193.0 L363.2 193.0 L363.2 181.4 L305.2 181.4 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M305.2 207.5 L363.2 207.5 L363.2 195.9 L305.2 195.9 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M305.2 222.0 L363.2 222.0 L363.2 210.4 L305.2 210.4 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M305.2 236.5 L363.2 236.5 L363.2 224.9 L305.2 224.9 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M305.2 251.0 L363.2 251.0 L363.2 239.4 L305.2 239.4 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M305.2 265.5 L363.2 265.5 L363.2 253.9 L305.2 253.9 Z"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="384.8" y="112.4" font-size="18.0" text-anchor="start">at most 5 + 7 = ?</text>
+</svg>
+</figure>
+<p>The picture shows the rows of both tables together, at most the two counts added. One shape is a row of the first table. Another shape is a row of the second table. R is a number of rows of a table.</p>
+<p>most union rows(R, S) = 12.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20largest%20number%20of%20rows%20of%20a%20union">Practise largest number of rows of a union</a></p>
+</section>
+<section>
+<h2>a product has as many rows in either order</h2>
+<p>Theorem: a product has as many rows in either order.</p>
+<p>product rows(X, Y) = product rows(Y, X)</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20product%20has%20as%20many%20rows%20in%20either%20order">Practise a product has as many rows in either order</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
+<li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
+<li><a href="/course/gate-cs-databases/">GATE Computer Science Databases</a></li>
+<li><a href="/course/ktu-btech-cse-systems/">KTU B.Tech Computer Science and Engineering Digital logic and databases</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

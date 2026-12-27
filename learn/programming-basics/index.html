@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programming basics: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Here is an algorithm for “the factorial of a number”: Let N be a whole number from 0 to 10.
+Let F be 1.
+For each i from 1 to N:
+  Multiply F by i.
+Give F…">
+<link rel="canonical" href="https://www.bodhy.io/learn/programming-basics/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Programming basics: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Here is an algorithm for “the factorial of a number”: Let N be a whole number from 0 to 10.
+Let F be 1.
+For each i from 1 to N:
+  Multiply F by i.
+Give F…">
+<meta property="og:url" content="https://www.bodhy.io/learn/programming-basics/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Programming basics</h1>
+<p><a class="go" href="/?ask=teach%20me%20Programming%20basics">Learn Programming basics with the tutor</a></p>
+<section>
+<h2>The factorial of a number</h2>
+<p>Here is an algorithm for “the factorial of a number”:</p>
+<p>Let N be a whole number from 0 to 10.
+Let F be 1.
+For each i from 1 to N:
+  Multiply F by i.
+Give F as the answer.</p>
+<p>The factorial of N is the product of the whole numbers from 1 to N. The factorial of 0 is 1.</p>
+<p>It takes N as its input, given in the first line.</p>
+<p>The steps before the last line compute F. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20factorial%20of%20a%20number">Practise the factorial of a number</a></p>
+</section>
+<section>
+<h2>a Fibonacci number</h2>
+<p>Here is an algorithm for “a Fibonacci number”:</p>
+<p>Let N be a whole number from 0 to 20.
+Let X be 0.
+Let Y be 1.
+For each i from 1 to N:
+  Let T be X plus Y.
+  Set X to Y.
+  Set Y to T.
+Give X as the answer.</p>
+<p>The sequence starts 0, 1, 1, 2, 3, and each number is the sum of the two before it. For N = 0 give 0.</p>
+<p>The steps before the last line compute X. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20Fibonacci%20number">Practise a Fibonacci number</a></p>
+</section>
+<section>
+<h2>The greatest common divisor</h2>
+<p>Here is an algorithm for “the greatest common divisor”:</p>
+<p>Let N be a whole number from 1 to 30.
+Let M be a whole number from 1 to 30.
+While M is greater than 0:
+  Let R be N modulo M.
+  Set N to M.
+  Set M to R.
+Give N as the answer.</p>
+<p>The greatest common divisor is the largest whole number that divides both N and M. This is Euclid's algorithm. The divisor stays the same when N and M are replaced by M and the remainder of N divided by M.</p>
+<p>It takes N and M as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute N. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20greatest%20common%20divisor">Practise the greatest common divisor</a></p>
+</section>
+<section>
+<h2>Checking whether a number is prime</h2>
+<p>Here is an algorithm for “checking whether a number is prime”:</p>
+<p>Let N be a whole number from 2 to 60.
+Let Prime be true.
+For each D from 2 to N minus 1:
+  If N modulo D is 0:
+    Set Prime to false.
+Give Prime as the answer.</p>
+<p>A prime number is greater than 1 and has no divisors except 1 and itself. The algorithm tries each number from 2 to N − 1 as a divisor.</p>
+<p>Its answer is true when Prime is true, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20whether%20a%20number%20is%20prime">Practise checking whether a number is prime</a></p>
+</section>
+<section>
+<h2>The sum of the digits of a number</h2>
+<p>Here is an algorithm for “the sum of the digits of a number”:</p>
+<p>Let N be a whole number from 0 to 999.
+Let S be 0.
+While N is greater than 0:
+  Add N modulo 10 to S.
+  Divide N by 10.
+Give S as the answer.</p>
+<p>N modulo 10 is the last digit of N. Dividing N by 10 and keeping the whole part removes that digit.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p>The steps before the last line compute S. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20sum%20of%20the%20digits%20of%20a%20number">Practise the sum of the digits of a number</a></p>
+</section>
+<section>
+<h2>Multiplication table</h2>
+<p>Here is an algorithm for “multiplication table”:</p>
+<p>Let N be a whole number from 1 to 12.
+For each i from 1 to 10:
+  Print N times i.</p>
+<p>The multiplication table of N lists N times 1, N times 2, and so on up to N times 10.</p>
+<p>Its answer is the list of the printed values, in order.</p>
+<p><a href="/?ask=quiz%20me%20on%20multiplication%20table">Practise multiplication table</a></p>
+</section>
+<section>
+<h2>The number of steps in the Collatz sequence</h2>
+<p>Here is an algorithm for “the number of steps in the Collatz sequence”:</p>
+<p>Let N be a whole number from 1 to 30.
+Let Steps be 0.
+While N is greater than 1:
+  Print N.
+  If N is even:
+    Halve N.
+  Otherwise:
+    Multiply N by 3.
+    Add 1 to N.
+  Add 1 to Steps.
+Give Steps as the answer.</p>
+<p>Halve N when it is even. When N is odd, multiply it by 3 and add 1. Go on until N is 1. Each change is one step.</p>
+<p>The steps before the last line compute Steps. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20number%20of%20steps%20in%20the%20Collatz%20sequence">Practise the number of steps in the Collatz sequence</a></p>
+</section>
+<section>
+<h2>The least common multiple</h2>
+<p>Here is an algorithm for “the least common multiple”:</p>
+<p>Let N be a whole number from 1 to 20.
+Let M be a whole number from 1 to 20.
+Let P be N.
+Let Q be M.
+While Q is greater than 0:
+  Let R be P modulo Q.
+  Set P to Q.
+  Set Q to R.
+Give N times M divided by P as the answer.</p>
+<p>The least common multiple is the smallest positive number that both N and M divide. It is N times M divided by their greatest common divisor. The loop finds this divisor by Euclid's algorithm.</p>
+<p>Its answer is N times M divided by P.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20least%20common%20multiple">Practise the least common multiple</a></p>
+</section>
+<section>
+<h2>a power of a number</h2>
+<p>Here is an algorithm for “a power of a number”:</p>
+<p>Let N be a whole number from 0 to 5.
+Let M be a whole number from 0 to 5.
+Let P be 1.
+For each i from 1 to M:
+  Multiply P by N.
+Give P as the answer.</p>
+<p>N to the power M is the product of M factors, each equal to N. With no factors the product is 1.</p>
+<p>The steps before the last line compute P. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20power%20of%20a%20number">Practise a power of a number</a></p>
+</section>
+<section>
+<h2>Reversing the digits of a number</h2>
+<p>Here is an algorithm for “reversing the digits of a number”:</p>
+<p>Let N be a whole number from 0 to 999.
+Let R be 0.
+While N is greater than 0:
+  Set R to R times 10 plus N modulo 10.
+  Divide N by 10.
+Give R as the answer.</p>
+<p>Take the last digit of N each time and put it at the end of R. Zeros at the end of N are lost, so 120 gives 21.</p>
+<p>The steps before the last line compute R. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20reversing%20the%20digits%20of%20a%20number">Practise reversing the digits of a number</a></p>
+</section>
+<section>
+<h2>Checking whether a number is a palindrome</h2>
+<p>Here is an algorithm for “checking whether a number is a palindrome”:</p>
+<p>Let N be a whole number from 0 to 999.
+Let M be N.
+Let R be 0.
+While M is greater than 0:
+  Set R to R times 10 plus M modulo 10.
+  Divide M by 10.
+Give whether R is N as the answer.</p>
+<p>A palindrome number stays the same when its digits are reversed. R is the number with the digits of N in reverse order.</p>
+<p>Its answer is true when R is N, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20whether%20a%20number%20is%20a%20palindrome">Practise checking whether a number is a palindrome</a></p>
+</section>
+<section>
+<h2>Checking whether a number is an Armstrong number</h2>
+<p>Here is an algorithm for “checking whether a number is an Armstrong number”:</p>
+<p>Let N be a whole number from 0 to 999.
+Let D be 0.
+Let M be N.
+While M is greater than 0:
+  Add 1 to D.
+  Divide M by 10.
+Let S be 0.
+Set M to N.
+While M is greater than 0:
+  Let G be M modulo 10.
+  Let P be 1.
+  For each k from 1 to D:
+    Multiply P by G.
+  Add P to S.
+  Divide M by 10.
+Give whether S is N as the answer.</p>
+<p>Raise each digit of N to the power of the number of digits. N is an Armstrong number when the sum of these powers is N.</p>
+<p>Its answer is true when S is N, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20whether%20a%20number%20is%20an%20Armstrong%20number">Practise checking whether a number is an Armstrong number</a></p>
+</section>
+<section>
+<h2>Checking whether a number is perfect</h2>
+<p>Here is an algorithm for “checking whether a number is perfect”:</p>
+<p>Let N be a whole number from 1 to 100.
+Let S be 0.
+For each D from 1 to N minus 1:
+  If N modulo D is 0:
+    Add D to S.
+Give whether S is N as the answer.</p>
+<p>A number is perfect when it equals the sum of its divisors smaller than itself.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20whether%20a%20number%20is%20perfect">Practise checking whether a number is perfect</a></p>
+</section>
+<section>
+<h2>Counting the digits of a number</h2>
+<p>Here is an algorithm for “counting the digits of a number”:</p>
+<p>Let N be a whole number from 0 to 9999.
+Let C be 1.
+While N is at least 10:
+  Add 1 to C.
+  Divide N by 10.
+Give C as the answer.</p>
+<p>Dividing N by 10 and keeping the whole part removes one digit. A number below 10 has one digit, and so has 0.</p>
+<p>The steps before the last line compute C. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20counting%20the%20digits%20of%20a%20number">Practise counting the digits of a number</a></p>
+</section>
+<section>
+<h2>The binary form of a number</h2>
+<p>Here is an algorithm for “the binary form of a number”:</p>
+<p>Let N be a whole number from 0 to 64.
+Let Bits be the empty list.
+If N is 0:
+  Append 0 to Bits.
+While N is greater than 0:
+  Append N modulo 2 to Bits.
+  Halve N.
+Let Out be the empty list.
+For each k from 1 to the length of Bits:
+  Append item (the length of Bits minus k) of Bits to Out.
+Give Out as the answer.</p>
+<p>Halve N, keep the whole part, and note the remainder each time, until N is 0. The remainders are the binary digits, the last digit first. So they are put in reverse order at the end.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute Out. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20binary%20form%20of%20a%20number">Practise the binary form of a number</a></p>
+</section>
+<section>
+<h2>The primes up to a number</h2>
+<p>Here is an algorithm for “the primes up to a number”:</p>
+<p>Let N be a whole number from 2 to 40.
+Let Marks be the empty list.
+For each i from 0 to N:
+  Append 1 to Marks.
+For each i from 2 to N:
+  If item i of Marks is 1:
+    Print i.
+    For each j from 2 to N divided by i:
+      Set item i times j of Marks to 0.</p>
+<p>This is the sieve of Eratosthenes. Every number is marked 1 at first. A number that still has the mark 1 is prime, and its larger multiples then get the mark 0.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20primes%20up%20to%20a%20number">Practise the primes up to a number</a></p>
+</section>
+<section>
+<h2>The first Fibonacci numbers</h2>
+<p>Here is an algorithm for “the first Fibonacci numbers”:</p>
+<p>Let N be a whole number from 0 to 20.
+Let X be 0.
+Let Y be 1.
+For each i from 1 to N:
+  Print X.
+  Let T be X plus Y.
+  Set X to Y.
+  Set Y to T.</p>
+<p>The sequence starts 0, 1, 1, 2, 3, and each number is the sum of the two before it. The first N numbers are printed.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20first%20Fibonacci%20numbers">Practise the first Fibonacci numbers</a></p>
+</section>
+<section>
+<h2>Checking whether a year is a leap year</h2>
+<p>Here is an algorithm for “checking whether a year is a leap year”:</p>
+<p>Let N be a whole number from 1 to 2400.
+Give whether (N modulo 4 is 0 and N modulo 100 is not 0) or N modulo 400 is 0 as the answer.</p>
+<p>This is the rule of the Gregorian calendar. A leap year is a multiple of 4. A multiple of 100 is a leap year only when it is also a multiple of 400.</p>
+<p>Its answer is true when (N modulo 4 is 0 and N modulo 100 is not 0) or N modulo 400 is 0, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20whether%20a%20year%20is%20a%20leap%20year">Practise checking whether a year is a leap year</a></p>
+</section>
+<section>
+<h2>Checking whether a number is even</h2>
+<p>Here is an algorithm for “checking whether a number is even”:</p>
+<p>Let N be a whole number from 0 to 99.
+Give whether N is even as the answer.</p>
+<p>A whole number is even when 2 divides it with no remainder. Otherwise it is odd.</p>
+<p>Its answer is true when N is even, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20whether%20a%20number%20is%20even">Practise checking whether a number is even</a></p>
+</section>
+<section>
+<h2>The largest of three numbers</h2>
+<p>Here is an algorithm for “the largest of three numbers”:</p>
+<p>Let X be a whole number from 0 to 9.
+Let Y be a whole number from 0 to 9.
+Let Z be a whole number from 0 to 9.
+Let B be the larger of X and Y.
+Set B to the larger of B and Z.
+Give B as the answer.</p>
+<p>B is first the larger of X and Y. The larger of B and Z is then the largest of the three.</p>
+<p>It takes X, Y and Z as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute B. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20largest%20of%20three%20numbers">Practise the largest of three numbers</a></p>
+</section>
+<section>
+<h2>Swapping two numbers</h2>
+<p>Here is an algorithm for “swapping two numbers”:</p>
+<p>Let X be a whole number from 0 to 9.
+Let Y be a whole number from 0 to 9.
+Let T be X.
+Set X to Y.
+Set Y to T.
+Print X.
+Print Y.</p>
+<p>T keeps the old value of X, which is lost when X is set to Y. After the swap, print X and then Y.</p>
+<p>It takes X and Y as its inputs, given in the first lines.</p>
+<p><a href="/?ask=quiz%20me%20on%20swapping%20two%20numbers">Practise swapping two numbers</a></p>
+</section>
+<section>
+<h2>The whole part of a square root</h2>
+<p>Here is an algorithm for “the whole part of a square root”:</p>
+<p>Let N be a whole number from 0 to 100.
+Let R be 0.
+While (R plus 1) times (R plus 1) is at most N:
+  Add 1 to R.
+Give R as the answer.</p>
+<p>The result is the largest whole number whose square is at most N. For N = 10 it is 3.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20whole%20part%20of%20a%20square%20root">Practise the whole part of a square root</a></p>
+</section>
+<section>
+<h2>Swapping two numbers without a temporary variable</h2>
+<p>Here is an algorithm for “swapping two numbers without a temporary variable”:</p>
+<p>Let X be a whole number from 0 to 9.
+Let Y be a whole number from 0 to 9.
+Set X to X plus Y.
+Set Y to X minus Y.
+Set X to X minus Y.
+Print X.
+Print Y.</p>
+<p>X first holds the sum of the two numbers. The sum less the old Y is the new Y. The sum less the new Y is the new X. After the swap, print X and then Y.</p>
+<p><a href="/?ask=quiz%20me%20on%20swapping%20two%20numbers%20without%20a%20temporary%20variable">Practise swapping two numbers without a temporary variable</a></p>
+</section>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

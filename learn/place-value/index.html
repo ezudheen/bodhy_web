@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Place value and rounding: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Every whole number is written with the ten digits from 0 to 9. The value of a digit depends on its place. From the right, the places are ones, tens and…">
+<link rel="canonical" href="https://www.bodhy.io/learn/place-value/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Place value and rounding: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Every whole number is written with the ten digits from 0 to 9. The value of a digit depends on its place. From the right, the places are ones, tens and…">
+<meta property="og:url" content="https://www.bodhy.io/learn/place-value/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Place value and rounding</h1>
+<p><a class="go" href="/?ask=teach%20me%20Place%20value%20and%20rounding">Learn Place value and rounding with the tutor</a></p>
+<section>
+<h2>Digit at a place</h2>
+<p>Every whole number is written with the ten digits from 0 to 9. The value of a digit depends on its place.</p>
+<p>From the right, the places are ones, tens and hundreds. Each place is worth ten times the place to its right.</p>
+<p>Digit at a place means the digit in the ones, tens or hundreds place, counted 0, 1 and 2. We write it as digit(n, k).</p>
+<p>Here n is a three-digit number and k is a place, and the result is a number.</p>
+<p>The formula is digit(n, k) = idiv(n, 10^k) mod 10.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<p>idiv(X, Y) is the whole number of times Y goes into X: X divided by Y, with the remainder dropped.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let n = 141 and k = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 352.0" width="680" height="352.0" role="img" aria-label="a number in hundreds, tens and ones">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="352.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M178.9 263.2 L305.3 263.2 L305.3 136.8 L178.9 136.8 Z"/>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" d="M330.5 263.2 L349.5 263.2 L349.5 136.8 L330.5 136.8 Z"/>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" d="M362.1 263.2 L381.1 263.2 L381.1 136.8 L362.1 136.8 Z"/>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" d="M393.7 263.2 L412.6 263.2 L412.6 136.8 L393.7 136.8 Z"/>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" d="M425.3 263.2 L444.2 263.2 L444.2 136.8 L425.3 136.8 Z"/>
+<path class="s8" fill="none" stroke="#15803d" stroke-width="3.5" stroke-linejoin="round" d="M482.1 263.2 L501.1 263.2 L501.1 244.2 L482.1 244.2 Z"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="400.0" y="312.4" font-size="18.0" text-anchor="middle">141 = ?</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="400.0" y="101.6" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows the number as hundred squares, ten rods and ones, each place worth ten of the place to its right. A shape is a hundred square. A shape is a ten rod. A shape is a unit block. n is a three-digit number.</p>
+<p>digit(n, k) = 4.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20digit%20at%20a%20place">Practise digit at a place</a></p>
+</section>
+<section>
+<h2>Place value of a digit</h2>
+<p>Place value of a digit means the digit multiplied by the worth of its place. We write it as place value(n, k).</p>
+<p>The formula is place value(n, k) = 10^k × (idiv(n, 10^k) mod 10).</p>
+<h3>A worked example</h3>
+<p>Let n = 141 and k = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 352.0" width="680" height="352.0" role="img" aria-label="a number in hundreds, tens and ones">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="352.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M178.9 263.2 L305.3 263.2 L305.3 136.8 L178.9 136.8 Z"/>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" d="M330.5 263.2 L349.5 263.2 L349.5 136.8 L330.5 136.8 Z"/>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" d="M362.1 263.2 L381.1 263.2 L381.1 136.8 L362.1 136.8 Z"/>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" d="M393.7 263.2 L412.6 263.2 L412.6 136.8 L393.7 136.8 Z"/>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" d="M425.3 263.2 L444.2 263.2 L444.2 136.8 L425.3 136.8 Z"/>
+<path class="s8" fill="none" stroke="#15803d" stroke-width="3.5" stroke-linejoin="round" d="M482.1 263.2 L501.1 263.2 L501.1 244.2 L482.1 244.2 Z"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="400.0" y="312.4" font-size="18.0" text-anchor="middle">141 = ?</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="400.0" y="101.6" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows the number as hundred squares, ten rods and ones, each place worth ten of the place to its right. A shape is a hundred square. A shape is a ten rod. A shape is a unit block. n is a three-digit number.</p>
+<p>place value(n, k) = 40.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20place%20value%20of%20a%20digit">Practise place value of a digit</a></p>
+</section>
+<section>
+<h2>Rounding to the nearest ten</h2>
+<p>Rounding replaces a number by a near number that is simpler.</p>
+<p>A number halfway between two choices is rounded up here. This is the usual school rule, but other rules exist.</p>
+<p>Rounding to the nearest ten means the closest multiple of 10, where a last digit of 5 rounds up. We write it as nearest ten(n).</p>
+<p>Here n is a three-digit number, and the result is a number.</p>
+<p>The formula is nearest ten(n) = 10 × idiv(n + 5, 10).</p>
+<h3>A worked example</h3>
+<p>Let n = 141.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 202.0" width="680" height="202.0" role="img" aria-label="rounding to the nearest ten">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="202.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="34.0" y1="138.0" x2="646.0" y2="138.0" marker-end="url(#fa-ink)" marker-start="url(#fa-ink)"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="34.0" y1="132.0" x2="34.0" y2="144.0"/><text class="muted" fill="#374151" x="34.0" y="164.0" font-size="15" text-anchor="middle">138</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="121.4" y1="132.0" x2="121.4" y2="144.0"/><text class="muted" fill="#374151" x="121.4" y="164.0" font-size="15" text-anchor="middle">140</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="208.9" y1="132.0" x2="208.9" y2="144.0"/><text class="muted" fill="#374151" x="208.9" y="164.0" font-size="15" text-anchor="middle">142</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="296.3" y1="132.0" x2="296.3" y2="144.0"/><text class="muted" fill="#374151" x="296.3" y="164.0" font-size="15" text-anchor="middle">144</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="383.7" y1="132.0" x2="383.7" y2="144.0"/><text class="muted" fill="#374151" x="383.7" y="164.0" font-size="15" text-anchor="middle">146</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="471.1" y1="132.0" x2="471.1" y2="144.0"/><text class="muted" fill="#374151" x="471.1" y="164.0" font-size="15" text-anchor="middle">148</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="558.6" y1="132.0" x2="558.6" y2="144.0"/><text class="muted" fill="#374151" x="558.6" y="164.0" font-size="15" text-anchor="middle">150</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="646.0" y1="132.0" x2="646.0" y2="144.0"/><text class="muted" fill="#374151" x="646.0" y="164.0" font-size="15" text-anchor="middle">152</text>
+<circle class="t6" fill="#1d4ed8" cx="165.1" cy="138.0" r="6.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="173.1" y="130.0" font-size="18.0" text-anchor="start">141</text>
+</svg>
+</figure>
+<p>The picture shows the number on the number line, and the ten it rounds to. The point marked n is a three-digit number.</p>
+<p>nearest ten(n) = 140.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20rounding%20to%20the%20nearest%20ten">Practise rounding to the nearest ten</a></p>
+</section>
+<section>
+<h2>Rounding to the nearest hundred</h2>
+<p>Rounding to the nearest hundred means the closest multiple of 100, where last digits of 50 round up. We write it as nearest hundred(n).</p>
+<p>The formula is nearest hundred(n) = 100 × idiv(n + 50, 100).</p>
+<p><a href="/?ask=quiz%20me%20on%20rounding%20to%20the%20nearest%20hundred">Practise rounding to the nearest hundred</a></p>
+</section>
+<section>
+<h2>a number is the sum of its place values</h2>
+<p>The expanded form writes a number as the sum of the values of its digits.</p>
+<p>Theorem: a number is the sum of its place values.</p>
+<p>n = place value(n, 2) + place value(n, 1) + place value(n, 0)</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20number%20is%20the%20sum%20of%20its%20place%20values">Practise a number is the sum of its place values</a></p>
+</section>
+<section>
+<h2>Rounding to the nearest ten moves a number by at most 5</h2>
+<p>Theorem: rounding to the nearest ten moves a number by at most 5.</p>
+<p>|nearest ten(n) − n| ≤ 5</p>
+<p>≤ means “is less than or equal to”.</p>
+<p>|X| is X without its sign: its distance from 0.</p>
+<p><a href="/?ask=quiz%20me%20on%20rounding%20to%20the%20nearest%20ten%20moves%20a%20number%20by%20at%20most%205">Practise rounding to the nearest ten moves a number by at most 5</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cbse-class-5/">CBSE Class 5</a></li>
+<li><a href="/course/cbse-class-6/">CBSE Class 6</a></li>
+<li><a href="/course/icse-class-5/">ICSE / ISC Class 5</a></li>
+<li><a href="/course/icse-class-6/">ICSE / ISC Class 6</a></li>
+<li><a href="/course/cambridge-grade-5/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Stage 5 (Primary)</a></li>
+<li><a href="/course/cambridge-grade-6/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Stage 6 (Primary)</a></li>
+<li><a href="/course/ib-grade-5/">IB (PYP, MYP, DP) Grade 5 (PYP)</a></li>
+<li><a href="/course/kerala-class-5/">Kerala State (SCERT) Class 5</a></li>
+<li><a href="/course/kerala-class-6/">Kerala State (SCERT) Class 6</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

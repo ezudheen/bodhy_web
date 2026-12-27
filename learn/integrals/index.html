@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integrals: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Integration has two uses. It reverses differentiation, and it finds the area under a curve. The fundamental theorem of calculus says that these two uses…">
+<link rel="canonical" href="https://www.bodhy.io/learn/integrals/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Integrals: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Integration has two uses. It reverses differentiation, and it finds the area under a curve. The fundamental theorem of calculus says that these two uses…">
+<meta property="og:url" content="https://www.bodhy.io/learn/integrals/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Integrals</h1>
+<p><a class="go" href="/?ask=teach%20me%20Integrals">Learn Integrals with the tutor</a></p>
+<section>
+<h2>Coefficient of the antiderivative</h2>
+<p>Integration has two uses. It reverses differentiation, and it finds the area under a curve.</p>
+<p>The fundamental theorem of calculus says that these two uses belong together.</p>
+<p>An antiderivative of a function is a second function whose derivative is the first one.</p>
+<p>The derivative of x² is 2x, so x² is an antiderivative of 2x.</p>
+<p>Adding a constant does not change the derivative, so x² + C is an antiderivative of 2x for every constant C.</p>
+<p>For a power of x, add 1 to the power and divide by the new power. This works for every power except −1.</p>
+<p>Coefficient of the antiderivative means the number that multiplies the new power of x in the antiderivative. We write it as new coefficient(Z, n).</p>
+<p>Here Z is a coefficient and n is a power, and the result is a number.</p>
+<p>For the term Zxⁿ, new coefficient(Z, n) = Z / (n + 1).</p>
+<h3>A worked example</h3>
+<p>Let Z = 5 and n = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="a curve and its antiderivative">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="360.0" x2="646.0" y2="360.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="360.0" x2="56.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="56.0" y="380.0" font-size="14" text-anchor="middle">0</text><text class="muted" fill="#374151" x="140.3" y="380.0" font-size="14" text-anchor="middle">0.5</text><text class="muted" fill="#374151" x="224.6" y="380.0" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="308.9" y="380.0" font-size="14" text-anchor="middle">1.5</text><text class="muted" fill="#374151" x="393.1" y="380.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="477.4" y="380.0" font-size="14" text-anchor="middle">2.5</text><text class="muted" fill="#374151" x="561.7" y="380.0" font-size="14" text-anchor="middle">3</text><text class="muted" fill="#374151" x="48.0" y="307.4" font-size="14" text-anchor="end">5</text><text class="muted" fill="#374151" x="48.0" y="249.8" font-size="14" text-anchor="end">10</text><text class="muted" fill="#374151" x="48.0" y="192.2" font-size="14" text-anchor="end">15</text><text class="muted" fill="#374151" x="48.0" y="134.5" font-size="14" text-anchor="end">20</text>
+<text class="ink" fill="#111827" x="642.0" y="350.0" font-size="16" text-anchor="end">x</text>
+<text class="ink" fill="#111827" x="66.0" y="94.0" font-size="16" text-anchor="start">y</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" d="M56.0 360.0 L64.4 357.1 L72.9 354.2 L81.3 351.4 L89.7 348.5 L98.1 345.6 L106.6 342.7 L115.0 339.8 L123.4 337.0 L131.9 334.1 L140.3 331.2 L148.7 328.3 L157.1 325.4 L165.6 322.6 L174.0 319.7 L182.4 316.8 L190.9 313.9 L199.3 311.0 L207.7 308.1 L216.1 305.3 L224.6 302.4 L233.0 299.5 L241.4 296.6 L249.9 293.7 L258.3 290.9 L266.7 288.0 L275.1 285.1 L283.6 282.2 L292.0 279.3 L300.4 276.5 L308.9 273.6 L317.3 270.7 L325.7 267.8 L334.1 264.9 L342.6 262.1 L351.0 259.2 L359.4 256.3 L367.9 253.4 L376.3 250.5 L384.7 247.7 L393.1 244.8 L401.6 241.9 L410.0 239.0 L418.4 236.1 L426.9 233.3 L435.3 230.4 L443.7 227.5 L452.1 224.6 L460.6 221.7 L469.0 218.8 L477.4 216.0 L485.9 213.1 L494.3 210.2 L502.7 207.3 L511.1 204.4 L519.6 201.6 L528.0 198.7 L536.4 195.8 L544.9 192.9 L553.3 190.0 L561.7 187.2"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="571.7" y="193.5" font-size="18.0" text-anchor="start">y = 5x</text>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-dasharray="8 6" d="M56.0 360.0 L64.4 359.9 L72.9 359.7 L81.3 359.4 L89.7 358.8 L98.1 358.2 L106.6 357.4 L115.0 356.5 L123.4 355.4 L131.9 354.2 L140.3 352.8 L148.7 351.3 L157.1 349.6 L165.6 347.8 L174.0 345.9 L182.4 343.8 L190.9 341.6 L199.3 339.2 L207.7 336.7 L216.1 334.0 L224.6 331.2 L233.0 328.2 L241.4 325.1 L249.9 321.9 L258.3 318.5 L266.7 315.0 L275.1 311.3 L283.6 307.5 L292.0 303.5 L300.4 299.4 L308.9 295.2 L317.3 290.8 L325.7 286.3 L334.1 281.6 L342.6 276.7 L351.0 271.8 L359.4 266.7 L367.9 261.4 L376.3 256.0 L384.7 250.5 L393.1 244.8 L401.6 238.9 L410.0 233.0 L418.4 226.8 L426.9 220.6 L435.3 214.2 L443.7 207.6 L452.1 200.9 L460.6 194.1 L469.0 187.1 L477.4 180.0 L485.9 172.7 L494.3 165.3 L502.7 157.7 L511.1 150.0 L519.6 142.2 L528.0 134.2 L536.4 126.0 L544.9 117.7 L553.3 109.3 L561.7 100.7"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="571.7" y="107.0" font-size="18.0" text-anchor="start">y = ?</text>
+</svg>
+</figure>
+<p>The picture shows the antiderivative, whose slope at each x is the value of the given term there. The curve is the curve of the given term. The dashed line is the curve of the antiderivative that passes through the origin.</p>
+<p>new coefficient(Z, n) = 5/2.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20coefficient%20of%20the%20antiderivative">Practise coefficient of the antiderivative</a></p>
+</section>
+<section>
+<h2>Definite integral</h2>
+<p>The definite integral of a function runs from a lower bound to an upper bound.</p>
+<p>It is the area between the curve and the x-axis, and any part below the axis counts as negative.</p>
+<p>In this lesson, no curve goes below the x-axis, so the integral is the area.</p>
+<p>Let F be an antiderivative of a continuous function f.</p>
+<p>The definite integral of f from l to u is F(u) − F(l). This is part of the fundamental theorem of calculus.</p>
+<p>Definite integral means the area under the curve of Z times a power of x, from the lower bound to the upper bound. We write it as ∫(Z, n, l, u).</p>
+<p>Here Z is a coefficient, n is a power and l and u are bounds, and the result is a number.</p>
+<p>For the function y = Zxⁿ, ∫(Z, n, l, u) = Z × (u^(n + 1) − l^(n + 1)) / (n + 1).</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let Z = 5, n = 1, l = 1 and u = 4.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="the area under a curve">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="380.0" x2="646.0" y2="380.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="380.0" x2="56.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="56.0" y="400.0" font-size="14" text-anchor="middle">0</text><text class="muted" fill="#374151" x="154.3" y="400.0" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="252.7" y="400.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="351.0" y="400.0" font-size="14" text-anchor="middle">3</text><text class="muted" fill="#374151" x="449.3" y="400.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="547.7" y="400.0" font-size="14" text-anchor="middle">5</text><text class="muted" fill="#374151" x="48.0" y="329.4" font-size="14" text-anchor="end">5</text><text class="muted" fill="#374151" x="48.0" y="273.9" font-size="14" text-anchor="end">10</text><text class="muted" fill="#374151" x="48.0" y="218.3" font-size="14" text-anchor="end">15</text><text class="muted" fill="#374151" x="48.0" y="162.8" font-size="14" text-anchor="end">20</text>
+<text class="ink" fill="#111827" x="642.0" y="370.0" font-size="16" text-anchor="end">x</text>
+<text class="ink" fill="#111827" x="66.0" y="94.0" font-size="16" text-anchor="start">y</text>
+<path fill="#15803d" fill-opacity="0.16" stroke="none" d="M154.3 380.0 L154.3 324.4 L161.7 320.3 L169.1 316.1 L176.5 311.9 L183.8 307.8 L191.2 303.6 L198.6 299.4 L206.0 295.3 L213.3 291.1 L220.7 286.9 L228.1 282.8 L235.5 278.6 L242.8 274.4 L250.2 270.3 L257.6 266.1 L265.0 261.9 L272.3 257.8 L279.7 253.6 L287.1 249.4 L294.5 245.3 L301.8 241.1 L309.2 236.9 L316.6 232.8 L324.0 228.6 L331.3 224.4 L338.7 220.3 L346.1 216.1 L353.5 211.9 L360.8 207.8 L368.2 203.6 L375.6 199.4 L383.0 195.3 L390.3 191.1 L397.7 186.9 L405.1 182.8 L412.5 178.6 L419.8 174.4 L427.2 170.3 L434.6 166.1 L442.0 161.9 L449.3 157.8 L449.3 380.0 Z"/>
+<path class="s8" fill="none" stroke="#15803d" stroke-width="3.5" stroke-linejoin="round" d="M154.3 380.0 L154.3 324.4 L161.7 320.3 L169.1 316.1 L176.5 311.9 L183.8 307.8 L191.2 303.6 L198.6 299.4 L206.0 295.3 L213.3 291.1 L220.7 286.9 L228.1 282.8 L235.5 278.6 L242.8 274.4 L250.2 270.3 L257.6 266.1 L265.0 261.9 L272.3 257.8 L279.7 253.6 L287.1 249.4 L294.5 245.3 L301.8 241.1 L309.2 236.9 L316.6 232.8 L324.0 228.6 L331.3 224.4 L338.7 220.3 L346.1 216.1 L353.5 211.9 L360.8 207.8 L368.2 203.6 L375.6 199.4 L383.0 195.3 L390.3 191.1 L397.7 186.9 L405.1 182.8 L412.5 178.6 L419.8 174.4 L427.2 170.3 L434.6 166.1 L442.0 161.9 L449.3 157.8 L449.3 380.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" d="M56.0 380.0 L65.8 374.4 L75.7 368.9 L85.5 363.3 L95.3 357.8 L105.2 352.2 L115.0 346.7 L124.8 341.1 L134.7 335.6 L144.5 330.0 L154.3 324.4 L164.2 318.9 L174.0 313.3 L183.8 307.8 L193.7 302.2 L203.5 296.7 L213.3 291.1 L223.2 285.6 L233.0 280.0 L242.8 274.4 L252.7 268.9 L262.5 263.3 L272.3 257.8 L282.2 252.2 L292.0 246.7 L301.8 241.1 L311.7 235.6 L321.5 230.0 L331.3 224.4 L341.2 218.9 L351.0 213.3 L360.8 207.8 L370.7 202.2 L380.5 196.7 L390.3 191.1 L400.2 185.6 L410.0 180.0 L419.8 174.4 L429.7 168.9 L439.5 163.3 L449.3 157.8 L459.2 152.2 L469.0 146.7 L478.8 141.1 L488.7 135.6 L498.5 130.0 L508.3 124.4 L518.2 118.9 L528.0 113.3 L537.8 107.8 L547.7 102.2"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="557.7" y="108.5" font-size="18.0" text-anchor="start">y = 5x</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="301.8" y="319.6" font-size="18.0" text-anchor="middle">area = ?</text>
+</svg>
+</figure>
+<p>The picture shows the area between the curve and the x-axis from 1 to 4, which the definite integral gives. The shaded area is the area under the curve. The curve is the curve. The label shows the definite integral.</p>
+<p>∫(Z, n, l, u) = 75/2.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20definite%20integral">Practise definite integral</a></p>
+</section>
+<section>
+<h2>Differentiating the antiderivative gives the term back</h2>
+<p>Theorem: differentiating the antiderivative gives the term back.</p>
+<p>(n + 1) × new coefficient(Z, n) = Z</p>
+<h3>A worked example</h3>
+<p>Let Z = 5 and n = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="a curve and its antiderivative">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="360.0" x2="646.0" y2="360.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="360.0" x2="56.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="56.0" y="380.0" font-size="14" text-anchor="middle">0</text><text class="muted" fill="#374151" x="140.3" y="380.0" font-size="14" text-anchor="middle">0.5</text><text class="muted" fill="#374151" x="224.6" y="380.0" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="308.9" y="380.0" font-size="14" text-anchor="middle">1.5</text><text class="muted" fill="#374151" x="393.1" y="380.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="477.4" y="380.0" font-size="14" text-anchor="middle">2.5</text><text class="muted" fill="#374151" x="561.7" y="380.0" font-size="14" text-anchor="middle">3</text><text class="muted" fill="#374151" x="48.0" y="307.4" font-size="14" text-anchor="end">5</text><text class="muted" fill="#374151" x="48.0" y="249.8" font-size="14" text-anchor="end">10</text><text class="muted" fill="#374151" x="48.0" y="192.2" font-size="14" text-anchor="end">15</text><text class="muted" fill="#374151" x="48.0" y="134.5" font-size="14" text-anchor="end">20</text>
+<text class="ink" fill="#111827" x="642.0" y="350.0" font-size="16" text-anchor="end">x</text>
+<text class="ink" fill="#111827" x="66.0" y="94.0" font-size="16" text-anchor="start">y</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" d="M56.0 360.0 L64.4 357.1 L72.9 354.2 L81.3 351.4 L89.7 348.5 L98.1 345.6 L106.6 342.7 L115.0 339.8 L123.4 337.0 L131.9 334.1 L140.3 331.2 L148.7 328.3 L157.1 325.4 L165.6 322.6 L174.0 319.7 L182.4 316.8 L190.9 313.9 L199.3 311.0 L207.7 308.1 L216.1 305.3 L224.6 302.4 L233.0 299.5 L241.4 296.6 L249.9 293.7 L258.3 290.9 L266.7 288.0 L275.1 285.1 L283.6 282.2 L292.0 279.3 L300.4 276.5 L308.9 273.6 L317.3 270.7 L325.7 267.8 L334.1 264.9 L342.6 262.1 L351.0 259.2 L359.4 256.3 L367.9 253.4 L376.3 250.5 L384.7 247.7 L393.1 244.8 L401.6 241.9 L410.0 239.0 L418.4 236.1 L426.9 233.3 L435.3 230.4 L443.7 227.5 L452.1 224.6 L460.6 221.7 L469.0 218.8 L477.4 216.0 L485.9 213.1 L494.3 210.2 L502.7 207.3 L511.1 204.4 L519.6 201.6 L528.0 198.7 L536.4 195.8 L544.9 192.9 L553.3 190.0 L561.7 187.2"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="571.7" y="193.5" font-size="18.0" text-anchor="start">y = 5x</text>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-dasharray="8 6" d="M56.0 360.0 L64.4 359.9 L72.9 359.7 L81.3 359.4 L89.7 358.8 L98.1 358.2 L106.6 357.4 L115.0 356.5 L123.4 355.4 L131.9 354.2 L140.3 352.8 L148.7 351.3 L157.1 349.6 L165.6 347.8 L174.0 345.9 L182.4 343.8 L190.9 341.6 L199.3 339.2 L207.7 336.7 L216.1 334.0 L224.6 331.2 L233.0 328.2 L241.4 325.1 L249.9 321.9 L258.3 318.5 L266.7 315.0 L275.1 311.3 L283.6 307.5 L292.0 303.5 L300.4 299.4 L308.9 295.2 L317.3 290.8 L325.7 286.3 L334.1 281.6 L342.6 276.7 L351.0 271.8 L359.4 266.7 L367.9 261.4 L376.3 256.0 L384.7 250.5 L393.1 244.8 L401.6 238.9 L410.0 233.0 L418.4 226.8 L426.9 220.6 L435.3 214.2 L443.7 207.6 L452.1 200.9 L460.6 194.1 L469.0 187.1 L477.4 180.0 L485.9 172.7 L494.3 165.3 L502.7 157.7 L511.1 150.0 L519.6 142.2 L528.0 134.2 L536.4 126.0 L544.9 117.7 L553.3 109.3 L561.7 100.7"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="571.7" y="107.0" font-size="18.0" text-anchor="start">y = ?</text>
+</svg>
+</figure>
+<p>The picture shows the antiderivative, whose slope at each x is the value of the given term there. The curve is the curve of the given term. The dashed line is the curve of the antiderivative that passes through the origin.</p>
+<p>(n + 1) × new coefficient(Z, n) = 5.</p>
+<p>Z = 5.</p>
+<p>(n + 1) × new coefficient(Z, n) = Z is true.</p>
+<p>So (n + 1) × new coefficient(Z, n) = Z. This holds in every example.</p>
+<p><a href="/?ask=quiz%20me%20on%20differentiating%20the%20antiderivative%20gives%20the%20term%20back">Practise differentiating the antiderivative gives the term back</a></p>
+</section>
+<section>
+<h2>Integrals over neighbouring intervals add</h2>
+<p>Theorem: integrals over neighbouring intervals add.</p>
+<p>∫(Y, n, l, m) + ∫(Y, n, m, u) = ∫(Y, n, l, u)</p>
+<p><a href="/?ask=quiz%20me%20on%20integrals%20over%20neighbouring%20intervals%20add">Practise integrals over neighbouring intervals add</a></p>
+</section>
+<section>
+<h2>The integral of a constant is the area of a rectangle</h2>
+<p>Theorem: the integral of a constant is the area of a rectangle.</p>
+<p>∫(Y, 0, l, u) = Y × (u − l)</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20integral%20of%20a%20constant%20is%20the%20area%20of%20a%20rectangle">Practise the integral of a constant is the area of a rectangle</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
+<li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
+<li><a href="/course/cambridge-grade-11/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 11 (AS Level)</a></li>
+<li><a href="/course/cambridge-grade-12/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 12 (A Level)</a></li>
+<li><a href="/course/ib-grade-11/">IB (PYP, MYP, DP) Grade 11 (DP 1)</a></li>
+<li><a href="/course/ib-grade-12/">IB (PYP, MYP, DP) Grade 12 (DP 2)</a></li>
+<li><a href="/course/kerala-class-12/">Kerala State (SCERT) Plus Two (Class 12)</a></li>
+<li><a href="/course/jee-main-class-12-portion/">JEE Main Class 12 portion</a></li>
+<li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

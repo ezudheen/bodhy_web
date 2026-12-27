@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predicate logic and quantifiers: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A predicate is a statement about a variable, such as x is below 5. It becomes true or false when x gets a value.">
+<link rel="canonical" href="https://www.bodhy.io/learn/predicate-logic/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Predicate logic and quantifiers: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A predicate is a statement about a variable, such as x is below 5. It becomes true or false when x gets a value.">
+<meta property="og:url" content="https://www.bodhy.io/learn/predicate-logic/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Predicate logic and quantifiers</h1>
+<p><a class="go" href="/?ask=teach%20me%20Predicate%20logic%20and%20quantifiers">Learn Predicate logic and quantifiers with the tutor</a></p>
+<section>
+<h2>Negation of a quantified statement</h2>
+<p>A predicate is a statement about a variable, such as x is below 5. It becomes true or false when x gets a value.</p>
+<p>The domain is the set of values that the variable can take.</p>
+<p>A statement that begins with ∀ is true when the predicate is true for every value in the domain. One false case makes it false.</p>
+<p>A statement that begins with ∃ is true when the predicate is true for at least one value in the domain.</p>
+<p>To negate a quantified statement, change ∀ to ∃ or ∃ to ∀, and negate the predicate.</p>
+<p>If not every value has a property, then some value does not have it. If no value has it, then every value lacks it.</p>
+<p>Negation of a quantified statement means the statement equivalent to ¬S, with the negation moved inside the quantifier. We write it as negation(S).</p>
+<p>Here S is a quantified statement, and the result is a quantified statement.</p>
+<h3>A worked example</h3>
+<p>Let S = ∀x P(x).</p>
+<p>negation(S) = ∃x ¬P(x).</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20negation%20of%20a%20quantified%20statement">Practise negation of a quantified statement</a></p>
+</section>
+<section>
+<h2>Every x is below K</h2>
+<p>Here the domain is the whole numbers from 1 to N, and the largest of them is N.</p>
+<p>Every x is below K exactly when the largest x is below K. Some x reaches K exactly when the largest x reaches K.</p>
+<p>Every x is below K means whether ∀x ∈ {1, …, N} (x &lt; K) is true. We write it as ∀x ∈ {1, …, N} (x &lt; K).</p>
+<p>Here N is a domain size and K is a bound. The answer is true or false.</p>
+<p>For a variable x that takes the whole numbers from 1 to N, ∀x ∈ {1, …, N} (x &lt; K) ⇔ N &lt; K.</p>
+<h3>A worked example</h3>
+<p>Let N = 5 and K = 5.</p>
+<p>∀x ∈ {1, …, N} (x &lt; K) is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20every%20x%20is%20below%20K">Practise every x is below K</a></p>
+</section>
+<section>
+<h2>Some x reaches K</h2>
+<p>Some x reaches K means whether ∃x ∈ {1, …, N} (x ≥ K) is true. We write it as ∃x ∈ {1, …, N} (x ≥ K).</p>
+<p>For a variable x that takes the whole numbers from 1 to N, ∃x ∈ {1, …, N} (x ≥ K) ⇔ N ≥ K.</p>
+<p>≥ means “is greater than or equal to”.</p>
+<h3>A worked example</h3>
+<p>Let N = 5 and K = 5.</p>
+<p>∃x ∈ {1, …, N} (x ≥ K) is true.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20some%20x%20reaches%20K">Practise some x reaches K</a></p>
+</section>
+<section>
+<h2>Some x is a multiple of K</h2>
+<p>The positive multiples of K are K, 2 times K, 3 times K and so on. The smallest of them is K itself.</p>
+<p>So a multiple of K lies between 1 and N exactly when N is at least K.</p>
+<p>The number of multiples from 1 to N is N divided by K, with the remainder dropped.</p>
+<p>Some x is a multiple of K means whether some x in {1, …, N} is a multiple of K. We write it as ∃x ∈ {1, …, N} (K divides x).</p>
+<p>For a variable x that takes the whole numbers from 1 to N, ∃x ∈ {1, …, N} (K divides x) ⇔ N ≥ K.</p>
+<p><a href="/?ask=quiz%20me%20on%20some%20x%20is%20a%20multiple%20of%20K">Practise some x is a multiple of K</a></p>
+</section>
+<section>
+<h2>Number of multiples of K</h2>
+<p>Number of multiples of K means how many x in {1, …, N} are multiples of K. We write it as multiples(N, K).</p>
+<p>Here N is a domain size and K is a bound, and the result is a number.</p>
+<p>idiv(X, Y) is the whole number of times Y goes into X: X divided by Y, with the remainder dropped.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20multiples%20of%20K">Practise number of multiples of K</a></p>
+</section>
+<section>
+<h2>Number of x with x ≥ 1</h2>
+<p>A statement with ∀ is true when the number of values that satisfy the predicate is the size of the domain.</p>
+<p>Every whole number from 1 to N is at least 1, so here this number is N.</p>
+<p>Number of x with x ≥ 1 means how many x in {1, …, N} make x ≥ 1 true, which is all of them. We write it as positive count(N).</p>
+<p>Here N is a domain size, and the result is a number.</p>
+<p>The formula is positive count(N) = N.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20x%20with%20x%20%E2%89%A5%201">Practise number of x with x ≥ 1</a></p>
+</section>
+<section>
+<h2>Not every x is below K exactly when some x is at least K</h2>
+<p>Theorem: not every x is below K exactly when some x is at least K.</p>
+<p>¬∀x ∈ {1, …, N} (x &lt; K) ⇔ ∃x ∈ {1, …, N} (x ≥ K)</p>
+<p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
+<p>¬ means “not”: ¬X is true when X is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20not%20every%20x%20is%20below%20K%20exactly%20when%20some%20x%20is%20at%20least%20K">Practise not every x is below K exactly when some x is at least K</a></p>
+</section>
+<section>
+<h2>Negating twice gives the statement back</h2>
+<p>Theorem: negating twice gives the statement back.</p>
+<p>negation(negation(S)) = S</p>
+<p><a href="/?ask=quiz%20me%20on%20negating%20twice%20gives%20the%20statement%20back">Practise negating twice gives the statement back</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/gate-cs-engineering-mathematics/">GATE Computer Science Engineering mathematics</a></li>
+<li><a href="/course/ktu-btech-cse-mathematics/">KTU B.Tech Computer Science and Engineering Mathematics for computing</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

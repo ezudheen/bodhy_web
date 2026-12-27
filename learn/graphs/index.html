@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph theory: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A graph is a set of points called vertices, with lines called edges. Each edge joins two vertices. This lesson uses simple graphs. No edge joins a vertex to…">
+<link rel="canonical" href="https://www.bodhy.io/learn/graphs/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Graph theory: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A graph is a set of points called vertices, with lines called edges. Each edge joins two vertices. This lesson uses simple graphs. No edge joins a vertex to…">
+<meta property="og:url" content="https://www.bodhy.io/learn/graphs/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Graph theory</h1>
+<p><a class="go" href="/?ask=teach%20me%20Graph%20theory">Learn Graph theory with the tutor</a></p>
+<section>
+<h2>Degree</h2>
+<p>A graph is a set of points called vertices, with lines called edges. Each edge joins two vertices.</p>
+<p>This lesson uses simple graphs. No edge joins a vertex to itself, and two vertices share at most one edge.</p>
+<p>An edge has no direction. In the formulas each edge is listed as two ordered pairs, one in each direction.</p>
+<p>So the number of pairs is twice the number of edges.</p>
+<p>Degree means the number of edges that end at the vertex X. We write it as deg(G, X).</p>
+<p>Here G is a graph and X is an element, and the result is a small whole number.</p>
+<p>The formula is deg(G, X) = |{y ∈ U : (X, y) ∈ G}|.</p>
+<p>|{x ∈ S : P}| is the number of elements x of S for which P holds.</p>
+<p>(x, y) is an ordered pair: first x, then y. (x, y) and (y, x) are different pairs unless x = y.</p>
+<h3>A worked example</h3>
+<p>Let U = {1, 2, 3}, G = {(1,2), (1,3), (2,1), (3,1)} and X = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 593.0" width="680" height="593.0" role="img" aria-label="">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="593.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<defs><marker id="garrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="ink" d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker></defs>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M351.0 127.1 Q405.0 220.5 457.9 312.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M329.0 127.1 Q275.0 220.5 222.1 312.2"/>
+<circle class="f4 swatch" fill="none" stroke="#c2410c" stroke-width="4" cx="340.0" cy="108.0" r="22"/><text class="ink" fill="#111827" x="340.0" y="115.0" font-size="20" text-anchor="middle">1</text>
+<circle class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" cx="469.9" cy="333.0" r="22"/><text class="ink" fill="#111827" x="469.9" y="340.0" font-size="20" text-anchor="middle">2</text>
+<circle class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" cx="210.1" cy="333.0" r="22"/><text class="ink" fill="#111827" x="210.1" y="340.0" font-size="20" text-anchor="middle">3</text>
+<rect class="f4 swatch" fill="none" stroke="#c2410c" stroke-width="4" x="20" y="503.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="519.0" font-size="17">X = 1</text>
+<rect class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" x="20" y="531.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="547.0" font-size="17">G = {(1,2), (1,3), (2,1), (3,1)}</text>
+<rect class="f1 swatch" fill="none" stroke="#7c3aed" stroke-width="4" x="20" y="559.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="575.0" font-size="17">deg(G, 1) = ?</text>
+</svg>
+</figure>
+<p>Each dot is an element, and a line or an arrow joins two related elements. The key under the picture names each colour.</p>
+<p>deg(G, 1) = 2.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20degree">Practise degree</a></p>
+</section>
+<section>
+<h2>Number of edges</h2>
+<p>Number of edges means how many edges the graph has, where the two directions of an edge are listed as two pairs. We write it as edges(G).</p>
+<p>Here G is a graph, and the result is a small whole number.</p>
+<p>The formula is edges(G) = |{p ∈ U × U : p ∈ G}| / 2.</p>
+<h3>A worked example</h3>
+<p>Let U = {1, 2, 3} and G = {(2,3), (3,2)}.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 570.0" width="680" height="570.0" role="img" aria-label="">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="570.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<defs><marker id="garrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="ink" d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker></defs>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M447.9 333.0 Q340.0 333.0 234.1 333.0"/>
+<circle class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" cx="340.0" cy="108.0" r="22"/><text class="ink" fill="#111827" x="340.0" y="115.0" font-size="20" text-anchor="middle">1</text>
+<circle class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" cx="469.9" cy="333.0" r="22"/><text class="ink" fill="#111827" x="469.9" y="340.0" font-size="20" text-anchor="middle">2</text>
+<circle class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" cx="210.1" cy="333.0" r="22"/><text class="ink" fill="#111827" x="210.1" y="340.0" font-size="20" text-anchor="middle">3</text>
+<rect class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" x="20" y="503.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="519.0" font-size="17">G = {(2,3), (3,2)}</text>
+<rect class="f1 swatch" fill="none" stroke="#7c3aed" stroke-width="4" x="20" y="531.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="547.0" font-size="17">edges(G) = ?</text>
+</svg>
+</figure>
+<p>Each dot is an element, and a line or an arrow joins two related elements. The key under the picture names each colour.</p>
+<p>edges(G) = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20edges">Practise number of edges</a></p>
+</section>
+<section>
+<h2>Connected graph</h2>
+<p>A path goes from one vertex to another along edges of the graph.</p>
+<p>A graph is connected when a path joins every two vertices.</p>
+<p>Connected graph means a graph in which a path joins every two vertices. We write it as connected(G).</p>
+<p>Here G is a graph. The answer is true or false.</p>
+<p>By definition, connected(G) ⇔ ∀x ∈ U: ∀y ∈ U: x = y ∨ (x, y) ∈ G⁺.</p>
+<p>∀ means “for every”: ∀x ∈ S: P says that P holds for every element x of S.</p>
+<p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
+<p>R⁺ is the transitive closure of R: the pairs joined by a chain of one or more steps of R.</p>
+<h3>A worked example</h3>
+<p>Let U = {1, 2, 3} and G = {(2,3), (3,2)}.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 570.0" width="680" height="570.0" role="img" aria-label="">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="570.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<defs><marker id="garrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="ink" d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker></defs>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M447.9 333.0 Q340.0 333.0 234.1 333.0"/>
+<circle class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" cx="340.0" cy="108.0" r="22"/><text class="ink" fill="#111827" x="340.0" y="115.0" font-size="20" text-anchor="middle">1</text>
+<circle class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" cx="469.9" cy="333.0" r="22"/><text class="ink" fill="#111827" x="469.9" y="340.0" font-size="20" text-anchor="middle">2</text>
+<circle class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" cx="210.1" cy="333.0" r="22"/><text class="ink" fill="#111827" x="210.1" y="340.0" font-size="20" text-anchor="middle">3</text>
+<rect class="f0 swatch" fill="none" stroke="#9ca3af" stroke-width="2" x="20" y="503.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="519.0" font-size="17">G = {(2,3), (3,2)}</text>
+<rect class="f1 swatch" fill="none" stroke="#7c3aed" stroke-width="4" x="20" y="531.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="547.0" font-size="17">connected(G) = ?</text>
+</svg>
+</figure>
+<p>Each dot is an element, and a line or an arrow joins two related elements. The key under the picture names each colour.</p>
+<p>connected(G) is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20connected%20graph">Practise connected graph</a></p>
+</section>
+<section>
+<h2>Complete graph</h2>
+<p>Complete graph means a graph in which every two different vertices are joined by an edge. We write it as complete(G).</p>
+<p>By definition, complete(G) ⇔ ∀x ∈ U: ∀y ∈ U: x = y ∨ (x, y) ∈ G.</p>
+<p><a href="/?ask=quiz%20me%20on%20complete%20graph">Practise complete graph</a></p>
+</section>
+<section>
+<h2>The handshake lemma</h2>
+<p>The degree of a vertex is the number of edges that end at it.</p>
+<p>Theorem: the handshake lemma.</p>
+<p>Σ_{x ∈ U} deg(G, x) = 2 × edges(G)</p>
+<p>Σ means “add up”: Σ_{x ∈ S} f adds the value of f for every element x of S.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20handshake%20lemma">Practise the handshake lemma</a></p>
+</section>
+<section>
+<h2>a complete graph is connected</h2>
+<p>A graph is complete when an edge joins every two different vertices.</p>
+<p>Theorem: a complete graph is connected.</p>
+<p>complete(G) ⇒ connected(G)</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20complete%20graph%20is%20connected">Practise a complete graph is connected</a></p>
+</section>
+<section>
+<h2>a connected graph with two or more vertices has no isolated vertex</h2>
+<p>An isolated vertex is a vertex with no edges. Its degree is 0.</p>
+<p>Theorem: a connected graph with two or more vertices has no isolated vertex.</p>
+<p>connected(G) ∧ |U| ≥ 2 ⇒ (∀x ∈ U: ∃y ∈ U: (x, y) ∈ G)</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p>≥ means “is greater than or equal to”.</p>
+<p>∃ means “there is”: ∃x ∈ S: P says that P holds for at least one element x of S.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20connected%20graph%20with%20two%20or%20more%20vertices%20has%20no%20isolated%20vertex">Practise a connected graph with two or more vertices has no isolated vertex</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/gate-cs-programming-data-structures/">GATE Computer Science Programming and data structures</a></li>
+<li><a href="/course/programming-dsa-data-structures/">Programming, algorithms and data structures Data structures</a></li>
+<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

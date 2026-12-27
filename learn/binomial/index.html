@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms and coefficients of a binomial expansion: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A binomial is a sum of two terms, such as X + Y. To expand a power of X + Y is to multiply it out. For example, (X + Y)² = X² + 2XY + Y².">
+<link rel="canonical" href="https://www.bodhy.io/learn/binomial/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Terms and coefficients of a binomial expansion: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A binomial is a sum of two terms, such as X + Y. To expand a power of X + Y is to multiply it out. For example, (X + Y)² = X² + 2XY + Y².">
+<meta property="og:url" content="https://www.bodhy.io/learn/binomial/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Terms and coefficients of a binomial expansion</h1>
+<p><a class="go" href="/?ask=teach%20me%20Terms%20and%20coefficients%20of%20a%20binomial%20expansion">Learn Terms and coefficients of a binomial expansion with the tutor</a></p>
+<section>
+<h2>General term</h2>
+<p>A binomial is a sum of two terms, such as X + Y.</p>
+<p>To expand a power of X + Y is to multiply it out. For example, (X + Y)² = X² + 2XY + Y².</p>
+<p>The binomial theorem gives every term of such an expansion without multiplying it out.</p>
+<p>The expansion of (X + Y)ⁿ has one term for each index r from 0 to n.</p>
+<p>In the term with index r, X has the power n − r and Y has the power r.</p>
+<p>The index starts at 0, so the term with index r stands in place r + 1.</p>
+<p>The power (X + Y)ⁿ is a product of n equal factors. Each part of the product takes X or Y from every factor.</p>
+<p>The coefficient of the term with index r counts the ways to choose the r factors that give Y.</p>
+<p>It equals n! / (r! × (n − r)!).</p>
+<p>Here n! is the product of the whole numbers from 1 to n, and 0! is 1.</p>
+<p>General term means the term in place r plus 1 in the expansion of the n-th power of the sum of X and Y. We write it as general term(n, r, X, Y).</p>
+<p>Here n is a power, r is an index and X and Y are values, and the result is a number.</p>
+<p>The formula is general term(n, r, X, Y) = comb(n, r) × X^(n − r) × Y^r.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let n = 3, r = 2, X = 1 and Y = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 432.0" width="680" height="432.0" role="img" aria-label="Pascal's triangle">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="432.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="113.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="286.7" y="166.3" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="166.3" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="260.0" y="219.6" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="219.6" font-size="18.0" text-anchor="middle" font-weight="700">2</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="366.7" y="219.6" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="233.3" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="286.7" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">3</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="393.3" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">?</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="456.7" y="273.0" font-size="18.0" text-anchor="start">?</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="379.6" font-size="18.0" text-anchor="middle">the term in place 3 = ?</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="326.3" font-size="18.0" text-anchor="middle">C(3, 2) = ?</text>
+</svg>
+</figure>
+<p>The picture shows Pascal's triangle, in which row 3 holds the coefficients of a sum raised to the power 3. The label shows an entry of the triangle. The label shows the entry asked for. n is a power. The label shows the term asked for.</p>
+<p>general term(n, r, X, Y) = 27.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20general%20term">Practise general term</a></p>
+</section>
+<section>
+<h2>Number of terms</h2>
+<p>Number of terms means the number of terms in the expansion of the n-th power of a sum of two terms, after like terms are added. We write it as terms(n).</p>
+<p>Here n is a power, and the result is a number.</p>
+<p>The formula is terms(n) = n + 1.</p>
+<h3>A worked example</h3>
+<p>Let n = 5.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 432.0" width="680" height="432.0" role="img" aria-label="Pascal's triangle">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="432.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="113.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="286.7" y="166.3" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="166.3" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="260.0" y="219.6" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="219.6" font-size="18.0" text-anchor="middle" font-weight="700">2</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="366.7" y="219.6" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="233.3" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="286.7" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">3</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">3</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="393.3" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="206.7" y="326.3" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="260.0" y="326.3" font-size="18.0" text-anchor="middle" font-weight="700">4</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="326.3" font-size="18.0" text-anchor="middle" font-weight="700">6</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="366.7" y="326.3" font-size="18.0" text-anchor="middle" font-weight="700">4</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="420.0" y="326.3" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="180.0" y="379.6" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="233.3" y="379.6" font-size="18.0" text-anchor="middle" font-weight="700">5</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="286.7" y="379.6" font-size="18.0" text-anchor="middle" font-weight="700">10</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="379.6" font-size="18.0" text-anchor="middle" font-weight="700">10</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="393.3" y="379.6" font-size="18.0" text-anchor="middle" font-weight="700">5</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="446.7" y="379.6" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="510.0" y="379.6" font-size="18.0" text-anchor="start">?</text>
+</svg>
+</figure>
+<p>The picture shows Pascal's triangle, in which row 5 holds the coefficients of a sum raised to the power 5. The label shows an entry of the triangle. n is a power.</p>
+<p>terms(n) = 6.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20terms">Practise number of terms</a></p>
+</section>
+<section>
+<h2>Binomial coefficient</h2>
+<p>Pascal's triangle lists the binomial coefficients. Its rows are numbered from 0, and row 0 is the number 1.</p>
+<p>Each row begins and ends with 1. Every other entry is the sum of the two entries just above it.</p>
+<p>Binomial coefficient means the number that multiplies the term with index r in the expansion of the n-th power of a sum of two terms. We write it as C(n, r).</p>
+<p>Here n is a power and r is an index, and the result is a number.</p>
+<p>comb(n, r) is the number of ways to choose r things from n, in any order.</p>
+<h3>A worked example</h3>
+<p>Let n = 4 and r = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 432.0" width="680" height="432.0" role="img" aria-label="Pascal's triangle">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="432.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="113.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="286.7" y="166.3" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="166.3" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="260.0" y="219.6" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="219.6" font-size="18.0" text-anchor="middle" font-weight="700">2</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="366.7" y="219.6" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="233.3" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="286.7" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">3</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">3</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="393.3" y="273.0" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="206.7" y="326.3" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="260.0" y="326.3" font-size="18.0" text-anchor="middle" font-weight="700">4</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="326.3" font-size="18.0" text-anchor="middle" font-weight="700">6</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="420.0" y="326.3" font-size="18.0" text-anchor="middle" font-weight="700">1</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="366.7" y="326.3" font-size="18.0" text-anchor="middle" font-weight="700">?</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="483.3" y="326.3" font-size="18.0" text-anchor="start">?</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="313.3" y="379.6" font-size="18.0" text-anchor="middle">C(4, 3) = ?</text>
+</svg>
+</figure>
+<p>The picture shows Pascal's triangle, in which row 4 holds the coefficients of a sum raised to the power 4. The label shows an entry of the triangle. The label shows the entry asked for. n is a power.</p>
+<p>C(n, r) = 4.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20binomial%20coefficient">Practise binomial coefficient</a></p>
+</section>
+<section>
+<h2>Coefficients read the same from both ends</h2>
+<p>Theorem: coefficients read the same from both ends.</p>
+<p>r ≤ n ⇒ C(n, r) = comb(n, n − r)</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20coefficients%20read%20the%20same%20from%20both%20ends">Practise coefficients read the same from both ends</a></p>
+</section>
+<section>
+<h2>With X and Y equal to 1, the term is the coefficient</h2>
+<p>Theorem: with X and Y equal to 1, the term is the coefficient.</p>
+<p>r ≤ n ⇒ general term(n, r, 1, 1) = C(n, r)</p>
+<p><a href="/?ask=quiz%20me%20on%20with%20X%20and%20Y%20equal%20to%201%2C%20the%20term%20is%20the%20coefficient">Practise with X and Y equal to 1, the term is the coefficient</a></p>
+</section>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

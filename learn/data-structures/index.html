@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data structures: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A data structure is a way to organise data in memory, so that it can be used efficiently. A stack is a collection with one open end, called the top. To push…">
+<link rel="canonical" href="https://www.bodhy.io/learn/data-structures/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Data structures: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A data structure is a way to organise data in memory, so that it can be used efficiently. A stack is a collection with one open end, called the top. To push…">
+<meta property="og:url" content="https://www.bodhy.io/learn/data-structures/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Data structures</h1>
+<p><a class="go" href="/?ask=teach%20me%20Data%20structures">Learn Data structures with the tutor</a></p>
+<section>
+<h2>Size of a stack</h2>
+<p>A data structure is a way to organise data in memory, so that it can be used efficiently.</p>
+<p>A stack is a collection with one open end, called the top. To push is to put an item on the top.</p>
+<p>To pop is to take the top item off. So the last item put on is the first taken off.</p>
+<p>Size of a stack means the number of pushes less the number of pops, for a stack that was empty at first. We write it as size(X, Y).</p>
+<p>Here X is a number of pushes and Y is a number of pops, and the result is a number.</p>
+<p>The formula is size(X, Y) = X − Y.</p>
+<h3>A worked example</h3>
+<p>Let X = 8 and Y = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="a stack after pushes and pops">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M298.8 96.5 L298.8 327.1 L381.2 327.1 L381.2 96.5"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M302.9 327.1 L377.1 327.1 L377.1 308.5 L302.9 308.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M302.9 327.1 L377.1 327.1 L377.1 308.5 L302.9 308.5 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M302.9 306.5 L377.1 306.5 L377.1 287.9 L302.9 287.9 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M302.9 306.5 L377.1 306.5 L377.1 287.9 L302.9 287.9 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M302.9 285.9 L377.1 285.9 L377.1 267.4 L302.9 267.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M302.9 285.9 L377.1 285.9 L377.1 267.4 L302.9 267.4 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M302.9 265.3 L377.1 265.3 L377.1 246.8 L302.9 246.8 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M302.9 265.3 L377.1 265.3 L377.1 246.8 L302.9 246.8 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M302.9 244.7 L377.1 244.7 L377.1 226.2 L302.9 226.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M302.9 244.7 L377.1 244.7 L377.1 226.2 L302.9 226.2 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M302.9 224.1 L377.1 224.1 L377.1 205.6 L302.9 205.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M302.9 224.1 L377.1 224.1 L377.1 205.6 L302.9 205.6 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M302.9 203.5 L377.1 203.5 L377.1 185.0 L302.9 185.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M302.9 203.5 L377.1 203.5 L377.1 185.0 L302.9 185.0 Z"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="399.4" y="189.2" font-size="18.0" text-anchor="start">?</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="280.6" y="127.5" font-size="18.0" text-anchor="end">8 pushed, 1 popped</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="351.1" font-size="18.0" text-anchor="middle">bottom</text>
+</svg>
+</figure>
+<p>The picture shows a stack, with 8 items pushed on and 1 taken off the top. The line is the stack. The shaded area is an item left on the stack. The label shows the size of a stack. X is a number of pushes.</p>
+<p>size(X, Y) = 7.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20size%20of%20a%20stack">Practise size of a stack</a></p>
+</section>
+<section>
+<h2>Address of an array element</h2>
+<p>An array keeps elements of equal size one after another in memory. The index gives the position of an element, counted here from 0.</p>
+<p>So the address of any element is found by one multiplication and one addition.</p>
+<p>Address of an array element means the base address plus the index times the size of one element. We write it as address(X, i, Y).</p>
+<p>Here X is a base address, i is an index and Y is an element size in bytes, and the result is a number.</p>
+<p>The formula is address(X, i, Y) = X + iY.</p>
+<h3>A worked example</h3>
+<p>Let X = 500, i = 6 and Y = 8.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 282.0" width="680" height="282.0" role="img" aria-label="an array in memory">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="282.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M95.0 170.0 L145.0 170.0 L145.0 120.0 L95.0 120.0 Z"/>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M145.0 170.0 L195.0 170.0 L195.0 120.0 L145.0 120.0 Z"/>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M195.0 170.0 L245.0 170.0 L245.0 120.0 L195.0 120.0 Z"/>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M245.0 170.0 L295.0 170.0 L295.0 120.0 L245.0 120.0 Z"/>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M295.0 170.0 L345.0 170.0 L345.0 120.0 L295.0 120.0 Z"/>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M345.0 170.0 L395.0 170.0 L395.0 120.0 L345.0 120.0 Z"/>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" d="M395.0 170.0 L445.0 170.0 L445.0 120.0 L395.0 120.0 Z"/>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M445.0 170.0 L495.0 170.0 L495.0 120.0 L445.0 120.0 Z"/>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M495.0 170.0 L545.0 170.0 L545.0 120.0 L495.0 120.0 Z"/>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M545.0 170.0 L595.0 170.0 L595.0 120.0 L545.0 120.0 Z"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="120.0" y="110.0" font-size="14.0" text-anchor="middle">0</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="170.0" y="110.0" font-size="14.0" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="220.0" y="110.0" font-size="14.0" text-anchor="middle">2</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="270.0" y="110.0" font-size="14.0" text-anchor="middle">3</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="320.0" y="110.0" font-size="14.0" text-anchor="middle">4</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="370.0" y="110.0" font-size="14.0" text-anchor="middle">5</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="420.0" y="110.0" font-size="14.0" text-anchor="middle">6</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="470.0" y="110.0" font-size="14.0" text-anchor="middle">7</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="520.0" y="110.0" font-size="14.0" text-anchor="middle">8</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="570.0" y="110.0" font-size="14.0" text-anchor="middle">9</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="95.0" y="190.0" font-size="14.0" text-anchor="middle">500</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="420.0" y="224.0" font-size="18.0" text-anchor="middle">element 6: 500 + 6 × 8 = ?</text>
+</svg>
+</figure>
+<p>The picture shows the elements of an array one after another in memory, each taking 8 bytes. The shape is one element of the array, the element asked for in colour. X is a base address. i is an index.</p>
+<p>address(X, i, Y) = 548.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20address%20of%20an%20array%20element">Practise address of an array element</a></p>
+</section>
+<section>
+<h2>Nodes of a perfect binary tree</h2>
+<p>A tree is made of nodes joined by links, beginning at one node called the root.</p>
+<p>In a binary tree each node has at most two children. A node without children is a leaf.</p>
+<p>A binary tree is perfect when every level is full. Each level has twice as many nodes as the level above it.</p>
+<p>The height is the number of levels below the root, so a tree of one node has height 0.</p>
+<p>Some books call this tree a complete binary tree.</p>
+<p>Nodes of a perfect binary tree means the number of nodes of a binary tree of height X whose levels are all full. We write it as nodes(X).</p>
+<p>Here X is a tree height, and the result is a number.</p>
+<p>The formula is nodes(X) = 2^(X + 1) − 1.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let X = 4.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 381.3" width="680" height="381.3" role="img" aria-label="a perfect binary tree">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="381.3"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="340.0" cy="98.6" r="9.0"/><text class="ink" fill="#111827" x="340.0" y="104.6" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="199.3" cy="147.8" r="9.0"/><text class="ink" fill="#111827" x="199.3" y="153.8" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="480.7" cy="147.8" r="9.0"/><text class="ink" fill="#111827" x="480.7" y="153.8" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="129.0" cy="197.1" r="9.0"/><text class="ink" fill="#111827" x="129.0" y="203.1" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="269.7" cy="197.1" r="9.0"/><text class="ink" fill="#111827" x="269.7" y="203.1" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="410.3" cy="197.1" r="9.0"/><text class="ink" fill="#111827" x="410.3" y="203.1" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="551.0" cy="197.1" r="9.0"/><text class="ink" fill="#111827" x="551.0" y="203.1" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="93.8" cy="246.3" r="9.0"/><text class="ink" fill="#111827" x="93.8" y="252.3" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="164.1" cy="246.3" r="9.0"/><text class="ink" fill="#111827" x="164.1" y="252.3" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="234.5" cy="246.3" r="9.0"/><text class="ink" fill="#111827" x="234.5" y="252.3" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="304.8" cy="246.3" r="9.0"/><text class="ink" fill="#111827" x="304.8" y="252.3" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="375.2" cy="246.3" r="9.0"/><text class="ink" fill="#111827" x="375.2" y="252.3" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="445.5" cy="246.3" r="9.0"/><text class="ink" fill="#111827" x="445.5" y="252.3" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="515.9" cy="246.3" r="9.0"/><text class="ink" fill="#111827" x="515.9" y="252.3" font-size="17" text-anchor="middle">·</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="586.2" cy="246.3" r="9.0"/><text class="ink" fill="#111827" x="586.2" y="252.3" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="76.2" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="76.2" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="111.4" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="111.4" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="146.6" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="146.6" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="181.7" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="181.7" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="216.9" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="216.9" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="252.1" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="252.1" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="287.2" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="287.2" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="322.4" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="322.4" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="357.6" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="357.6" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="392.8" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="392.8" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="427.9" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="427.9" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="463.1" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="463.1" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="498.3" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="498.3" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="533.4" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="533.4" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="568.6" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="568.6" y="301.5" font-size="17" text-anchor="middle">·</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="603.8" cy="295.5" r="9.0"/><text class="t4" fill="#9a3412" x="603.8" y="301.5" font-size="17" text-anchor="middle">·</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M331.5 101.5 Q270.6 122.9 209.7 144.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M348.5 101.5 Q409.4 122.9 470.3 144.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M191.9 153.0 Q165.0 171.9 138.0 190.7"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M206.7 153.0 Q233.7 171.9 260.6 190.7"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M473.3 153.0 Q446.3 171.9 419.4 190.7"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M488.1 153.0 Q515.0 171.9 542.0 190.7"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M123.7 204.4 Q112.0 220.9 100.2 237.3"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M134.2 204.4 Q146.0 220.9 157.7 237.3"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M264.4 204.4 Q252.7 220.9 240.9 237.3"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M274.9 204.4 Q286.7 220.9 298.4 237.3"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M405.1 204.4 Q393.3 220.9 381.6 237.3"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M415.6 204.4 Q427.3 220.9 439.1 237.3"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M545.8 204.4 Q534.0 220.9 522.3 237.3"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M556.3 204.4 Q568.0 220.9 579.8 237.3"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M90.8 254.8 Q85.3 270.0 79.9 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M96.8 254.8 Q102.2 270.0 107.7 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M161.1 254.8 Q155.7 270.0 150.3 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M167.2 254.8 Q172.6 270.0 178.0 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M231.5 254.8 Q226.0 270.0 220.6 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M237.5 254.8 Q242.9 270.0 248.4 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M301.8 254.8 Q296.4 270.0 290.9 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M307.9 254.8 Q313.3 270.0 318.7 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M372.1 254.8 Q366.7 270.0 361.3 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M378.2 254.8 Q383.6 270.0 389.1 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M442.5 254.8 Q437.1 270.0 431.6 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M448.5 254.8 Q454.0 270.0 459.4 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M512.8 254.8 Q507.4 270.0 502.0 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M518.9 254.8 Q524.3 270.0 529.7 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M583.2 254.8 Q577.8 270.0 572.3 285.2"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M589.2 254.8 Q594.7 270.0 600.1 285.2"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="354.7" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows a perfect binary tree, whose levels are all full and double from the root down. X is a tree height.</p>
+<p>nodes(X) = 31.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20nodes%20of%20a%20perfect%20binary%20tree">Practise nodes of a perfect binary tree</a></p>
+</section>
+<section>
+<h2>Leaves of a perfect binary tree</h2>
+<p>Leaves of a perfect binary tree means the number of leaves of a binary tree of height X whose levels are all full. We write it as leaves(X).</p>
+<p>The formula is leaves(X) = 2^X.</p>
+<p><a href="/?ask=quiz%20me%20on%20leaves%20of%20a%20perfect%20binary%20tree">Practise leaves of a perfect binary tree</a></p>
+</section>
+<section>
+<h2>a perfect binary tree has one node fewer than twice its leaves</h2>
+<p>Theorem: a perfect binary tree has one node fewer than twice its leaves.</p>
+<p>nodes(X) = 2 × leaves(X) − 1</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20perfect%20binary%20tree%20has%20one%20node%20fewer%20than%20twice%20its%20leaves">Practise a perfect binary tree has one node fewer than twice its leaves</a></p>
+</section>
+<section>
+<h2>Pushing to a stack and popping from it</h2>
+<p>Here is an algorithm for “pushing to a stack and popping from it”:</p>
+<p>Let A be a list of 0 to 4 whole numbers from 1 to 9.
+Picture Stack as a stack.
+Let Stack be the empty list.
+For each i from 0 to the length of A minus 1:
+  Append item i of A to Stack.
+  Print item (the length of Stack minus 1) of Stack.
+While the length of Stack is greater than 0:
+  Print item (the length of Stack minus 1) of Stack.
+  Remove the last item of Stack.</p>
+<p>The last item put on a stack is the first taken off. Push the items of A in order, and print each item when it is pushed. Then pop all the items, and print each item when it is popped.</p>
+<p>It takes A as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>Its answer is the list of the printed values, in order.</p>
+<p><a href="/?ask=quiz%20me%20on%20pushing%20to%20a%20stack%20and%20popping%20from%20it">Practise pushing to a stack and popping from it</a></p>
+</section>
+<section>
+<h2>Adding to a queue and removing from it</h2>
+<p>Here is an algorithm for “adding to a queue and removing from it”:</p>
+<p>Let A be a list of 0 to 4 whole numbers from 1 to 9.
+Picture Queue as a queue.
+Let Queue be the empty list.
+For each i from 0 to the length of A minus 1:
+  Append item i of A to Queue.
+  Print item (the length of Queue minus 1) of Queue.
+While the length of Queue is greater than 0:
+  Print item 0 of Queue.
+  Remove the first item of Queue.</p>
+<p>The first item added to a queue is the first removed. Add the items of A in order, and print each item when it is added. Then remove all the items, and print each item when it is removed.</p>
+<p><a href="/?ask=quiz%20me%20on%20adding%20to%20a%20queue%20and%20removing%20from%20it">Practise adding to a queue and removing from it</a></p>
+</section>
+<section>
+<h2>Reversing a list</h2>
+<p>Here is an algorithm for “reversing a list”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let R be the empty list.
+Let N be the length of A.
+For each k from 1 to N:
+  Append item (N minus k) of A to R.
+Give R as the answer.</p>
+<p>Take the items of A from the last to the first, and append each one to R.</p>
+<p>The steps before the last line compute R. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20reversing%20a%20list">Practise reversing a list</a></p>
+</section>
+<section>
+<h2>Joining two lists</h2>
+<p>Here is an algorithm for “joining two lists”:</p>
+<p>Let A be a list of 0 to 3 whole numbers from 1 to 5.
+Let B be a list of 0 to 3 whole numbers from 1 to 5.
+Let Out be the empty list.
+For each i from 0 to the length of A minus 1:
+  Append item i of A to Out.
+For each j from 0 to the length of B minus 1:
+  Append item j of B to Out.
+Give Out as the answer.</p>
+<p>The result holds the items of A in order, and then the items of B in order.</p>
+<p>It takes A and B as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute Out. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20joining%20two%20lists">Practise joining two lists</a></p>
+</section>
+<section>
+<h2>The union of two lists</h2>
+<p>Here is an algorithm for “the union of two lists”:</p>
+<p>Let A be a list of 0 to 3 whole numbers from 1 to 5.
+Let B be a list of 0 to 3 whole numbers from 1 to 5.
+Let Out be the empty list.
+For each i from 0 to the length of A plus the length of B minus 1:
+  Let V be 0.
+  If i is less than the length of A:
+    Set V to item i of A.
+  Otherwise:
+    Set V to item (i minus the length of A) of B.
+  Let Seen be false.
+  For each k from 0 to the length of Out minus 1:
+    If item k of Out is V:
+      Set Seen to true.
+  If not Seen:
+    Append V to Out.
+Give Out as the answer.</p>
+<p>Give each value once: first the values of A in order, then the new values of B in order.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20union%20of%20two%20lists">Practise the union of two lists</a></p>
+</section>
+<section>
+<h2>The intersection of two lists</h2>
+<p>Here is an algorithm for “the intersection of two lists”:</p>
+<p>Let A be a list of 0 to 3 whole numbers from 1 to 5.
+Let B be a list of 0 to 3 whole numbers from 1 to 5.
+Let Out be the empty list.
+For each i from 0 to the length of A minus 1:
+  Let Found be false.
+  For each j from 0 to the length of B minus 1:
+    If item j of B is item i of A:
+      Set Found to true.
+  Let Seen be false.
+  For each k from 0 to the length of Out minus 1:
+    If item k of Out is item i of A:
+      Set Seen to true.
+  If Found and not Seen:
+    Append item i of A to Out.
+Give Out as the answer.</p>
+<p>Give each common value once, in the order of A.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20intersection%20of%20two%20lists">Practise the intersection of two lists</a></p>
+</section>
+<section>
+<h2>Building a max-heap</h2>
+<p>Here is an algorithm for “building a max-heap”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Picture A as a binary tree.
+Let N be the length of A.
+For each T from 0 to N divided by 2 minus 1:
+  Let R be N divided by 2 minus 1 minus T.
+  Let Done be false.
+  While not Done:
+    Let Big be R.
+    If 2 times R plus 1 is less than N and item (2 times R plus 1) of A is greater than item Big of A:
+      Set Big to 2 times R plus 1.
+    If 2 times R plus 2 is less than N and item (2 times R plus 2) of A is greater than item Big of A:
+      Set Big to 2 times R plus 2.
+    If Big is R:
+      Set Done to true.
+    Otherwise:
+      Swap items R and Big of A.
+      Set R to Big.
+Give A as the answer.</p>
+<p>In a max-heap no item is greater than its parent. The children of item R are items 2 times R plus 1 and 2 times R plus 2. Sift down each parent, from the last parent to the root. To sift down is to swap an item with its greatest child until no child is greater.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p>The steps before the last line compute A. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20building%20a%20max-heap">Practise building a max-heap</a></p>
+</section>
+<section>
+<h2>The second largest item, repeats counted</h2>
+<p>Here is an algorithm for “the second largest item, repeats counted”:</p>
+<p>Let A be a list of 2 to 5 whole numbers from 1 to 5.
+Let Best be the larger of item 0 of A and item 1 of A.
+Let Second be the smaller of item 0 of A and item 1 of A.
+For each i from 2 to the length of A minus 1:
+  If item i of A is greater than Best:
+    Set Second to Best.
+    Set Best to item i of A.
+  Otherwise:
+    If item i of A is greater than Second:
+      Set Second to item i of A.
+Give Second as the answer.</p>
+<p>Best is the largest item so far, and Second is the next largest. When the largest item occurs twice, it is also the second largest.</p>
+<p>The steps before the last line compute Second. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20second%20largest%20item%2C%20repeats%20counted">Practise the second largest item, repeats counted</a></p>
+</section>
+<section>
+<h2>Counting the occurrences of a value</h2>
+<p>Here is an algorithm for “counting the occurrences of a value”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let X be a whole number from 1 to 5.
+Let C be 0.
+For each i from 0 to the length of A minus 1:
+  If item i of A is X:
+    Add 1 to C.
+Give C as the answer.</p>
+<p>Look at each item of A once, and add 1 to C when the item is X.</p>
+<p>It takes A and X as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute C. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20counting%20the%20occurrences%20of%20a%20value">Practise counting the occurrences of a value</a></p>
+</section>
+<section>
+<h2>Removing duplicates from a list</h2>
+<p>Here is an algorithm for “removing duplicates from a list”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let Out be the empty list.
+For each i from 0 to the length of A minus 1:
+  Let Seen be false.
+  For each k from 0 to the length of Out minus 1:
+    If item k of Out is item i of A:
+      Set Seen to true.
+  If not Seen:
+    Append item i of A to Out.
+Give Out as the answer.</p>
+<p>Keep the first of equal items, and keep the order of A.</p>
+<p><a href="/?ask=quiz%20me%20on%20removing%20duplicates%20from%20a%20list">Practise removing duplicates from a list</a></p>
+</section>
+<section>
+<h2>Checking whether a list is a palindrome</h2>
+<p>Here is an algorithm for “checking whether a list is a palindrome”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 3.
+Let Ok be true.
+Let N be the length of A.
+For each i from 0 to N minus 1:
+  If item i of A is not item (N minus 1 minus i) of A:
+    Set Ok to false.
+Give Ok as the answer.</p>
+<p>A palindrome reads the same forwards and backwards. Each item is compared with the item at the same distance from the other end.</p>
+<p>Its answer is true when Ok is true, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20whether%20a%20list%20is%20a%20palindrome">Practise checking whether a list is a palindrome</a></p>
+</section>
+<section>
+<h2>Rotating a list by one place to the left</h2>
+<p>Here is an algorithm for “rotating a list by one place to the left”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let Out be the empty list.
+For each i from 1 to the length of A minus 1:
+  Append item i of A to Out.
+If the length of A is greater than 0:
+  Append item 0 of A to Out.
+Give Out as the answer.</p>
+<p>Every item moves one place towards the start. The first item moves to the end.</p>
+<p><a href="/?ask=quiz%20me%20on%20rotating%20a%20list%20by%20one%20place%20to%20the%20left">Practise rotating a list by one place to the left</a></p>
+</section>
+<section>
+<h2>Inserting a value at a position</h2>
+<p>Here is an algorithm for “inserting a value at a position”:</p>
+<p>Let A be a list of 0 to 4 whole numbers from 1 to 5.
+Let X be a whole number from 1 to 9.
+Let N be a whole number from 0 to 5.
+Let Out be the empty list.
+For each i from 0 to the length of A minus 1:
+  If i is N:
+    Append X to Out.
+  Append item i of A to Out.
+If N is at least the length of A:
+  Append X to Out.
+Give Out as the answer.</p>
+<p>Positions are counted from 0. When N is past the end of A, add X at the end.</p>
+<p>It takes A, X and N as its inputs, given in the first lines.</p>
+<p><a href="/?ask=quiz%20me%20on%20inserting%20a%20value%20at%20a%20position">Practise inserting a value at a position</a></p>
+</section>
+<section>
+<h2>Deleting the first occurrence of a value</h2>
+<p>Here is an algorithm for “deleting the first occurrence of a value”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 1 to 5.
+Let X be a whole number from 1 to 5.
+Let Out be the empty list.
+Let Gone be false.
+For each i from 0 to the length of A minus 1:
+  If not Gone and item i of A is X:
+    Set Gone to true.
+  Otherwise:
+    Append item i of A to Out.
+Give Out as the answer.</p>
+<p>Only the first X is left out, and the other items keep their order. When X is not in A, the list stays the same.</p>
+<p><a href="/?ask=quiz%20me%20on%20deleting%20the%20first%20occurrence%20of%20a%20value">Practise deleting the first occurrence of a value</a></p>
+</section>
+<section>
+<h2>Building and printing a linked list</h2>
+<p>Here is an algorithm for “building and printing a linked list”:</p>
+<p>Let A be a list of 0 to 4 whole numbers from 1 to 9.
+Let Head be null.
+Let Tail be null.
+For each i from 0 to the length of A minus 1:
+  Let Fresh be a new node with value item i of A.
+  If Head is null:
+    Set Head to Fresh.
+  Otherwise:
+    Set the next of Tail to Fresh.
+  Set Tail to Fresh.
+Let Cur be Head.
+While Cur is not null:
+  Print the value of Cur.
+  Set Cur to the next of Cur.
+While Head is not null:
+  Let Old be Head.
+  Set Head to the next of Head.
+  Free the node Old.
+Set Tail to null.</p>
+<p>In a linked list each node holds a value and a link to the next node. The link of the last node is null, which means no node. Each new node is linked after the last one. The values are then printed, and the nodes are freed.</p>
+<p><a href="/?ask=quiz%20me%20on%20building%20and%20printing%20a%20linked%20list">Practise building and printing a linked list</a></p>
+</section>
+<section>
+<h2>Printing a doubly linked list in both directions</h2>
+<p>Here is an algorithm for “printing a doubly linked list in both directions”:</p>
+<p>Let A be a list of 0 to 4 whole numbers from 1 to 9.
+Let Head be null.
+Let Tail be null.
+For each i from 0 to the length of A minus 1:
+  Let Fresh be a new node with value item i of A.
+  If Head is null:
+    Set Head to Fresh.
+  Otherwise:
+    Set the next of Tail to Fresh.
+    Set the previous of Fresh to Tail.
+  Set Tail to Fresh.
+Let Cur be Head.
+While Cur is not null:
+  Print the value of Cur.
+  Set Cur to the next of Cur.
+Set Cur to Tail.
+While Cur is not null:
+  Print the value of Cur.
+  Set Cur to the previous of Cur.
+While Head is not null:
+  Let Old be Head.
+  Set Head to the next of Head.
+  Free the node Old.
+Set Tail to null.</p>
+<p>Each node has a link to the next node and a link to the previous node. Print the items from the first to the last. Then print them from the last to the first.</p>
+<p><a href="/?ask=quiz%20me%20on%20printing%20a%20doubly%20linked%20list%20in%20both%20directions">Practise printing a doubly linked list in both directions</a></p>
+</section>
+<section>
+<h2>a stack made of linked nodes</h2>
+<p>Here is an algorithm for “a stack made of linked nodes”:</p>
+<p>Let A be a list of 0 to 4 whole numbers from 1 to 9.
+Let Top be null.
+For each i from 0 to the length of A minus 1:
+  Let Fresh be a new node with value item i of A.
+  Set the next of Fresh to Top.
+  Set Top to Fresh.
+  Print the value of Top.
+While Top is not null:
+  Print the value of Top.
+  Let Old be Top.
+  Set Top to the next of Top.
+  Free the node Old.</p>
+<p>Each node has a link to the node below it, and Top is the node at the top. Push the items of A in order, and print each item when it is pushed. Then pop all the items, and print each item when it is popped.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20stack%20made%20of%20linked%20nodes">Practise a stack made of linked nodes</a></p>
+</section>
+<section>
+<h2>a queue made of linked nodes</h2>
+<p>Here is an algorithm for “a queue made of linked nodes”:</p>
+<p>Let A be a list of 0 to 4 whole numbers from 1 to 9.
+Let Front be null.
+Let Rear be null.
+For each i from 0 to the length of A minus 1:
+  Let Fresh be a new node with value item i of A.
+  If Rear is null:
+    Set Front to Fresh.
+  Otherwise:
+    Set the next of Rear to Fresh.
+  Set Rear to Fresh.
+  Print the value of Rear.
+While Front is not null:
+  Print the value of Front.
+  Let Old be Front.
+  Set Front to the next of Front.
+  Free the node Old.
+Set Rear to null.</p>
+<p>Each node has a link to the node behind it. New nodes join at Rear, and nodes leave at Front. Add the items of A in order, and print each item when it is added. Then remove all the items, and print each item when it is removed.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20queue%20made%20of%20linked%20nodes">Practise a queue made of linked nodes</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cbse-class-11/">CBSE Class 11</a></li>
+<li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
+<li><a href="/course/icse-class-11/">ICSE / ISC Class 11 (ISC)</a></li>
+<li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
+<li><a href="/course/gate-cs-programming-data-structures/">GATE Computer Science Programming and data structures</a></li>
+<li><a href="/course/programming-dsa-data-structures/">Programming, algorithms and data structures Data structures</a></li>
+<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

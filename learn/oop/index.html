@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Object-oriented programming: access modifiers and the four pillars: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Object-oriented programming builds a program from objects. An object holds data in fields and acts through methods.">
+<link rel="canonical" href="https://www.bodhy.io/learn/oop/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Object-oriented programming: access modifiers and the four pillars: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Object-oriented programming builds a program from objects. An object holds data in fields and acts through methods.">
+<meta property="og:url" content="https://www.bodhy.io/learn/oop/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Object-oriented programming: access modifiers and the four pillars</h1>
+<p><a class="go" href="/?ask=teach%20me%20Object-oriented%20programming%3A%20access%20modifiers%20and%20the%20four%20pillars">Learn Object-oriented programming: access modifiers and the four pillars with the tutor</a></p>
+<section>
+<h2>Visibility of a member</h2>
+<p>Object-oriented programming builds a program from objects. An object holds data in fields and acts through methods.</p>
+<p>A class is the plan from which objects are made. Its fields and methods are called its members.</p>
+<p>In Java an access modifier sets which code can use a member. A package is a named group of classes.</p>
+<p>A private member is for its own class only. A member without a modifier is for its package.</p>
+<p>A protected member is also for subclasses in other packages, on objects of their own kind. A public member is for all code.</p>
+<p>This lesson takes the class itself to be public.</p>
+<p>Visibility of a member means whether a member with modifier M can be used from place P. We write it as visible(M, P).</p>
+<p>Here M is an access modifier and P is a place. The answer is true or false.</p>
+<p>For Java, visible(M, P) ⇔ openness of a modifier(M) ≥ openness needed(P).</p>
+<p>≥ means “is greater than or equal to”.</p>
+<h3>A worked example</h3>
+<p>Let M = private and P = the same class.</p>
+<p>visible(M, P) is true.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20visibility%20of%20a%20member">Practise visibility of a member</a></p>
+</section>
+<section>
+<h2>Meaning of a pillar</h2>
+<p>Four main ideas of object-oriented programming are often called its pillars.</p>
+<p>Encapsulation keeps data together with its methods, and limits direct access to the data.</p>
+<p>Abstraction shows what an object does and leaves out how it does it.</p>
+<p>Inheritance builds a new class, called a subclass, on an existing class.</p>
+<p>With polymorphism one method name can act differently for objects of different classes.</p>
+<p>Meaning of a pillar means the main idea of pillar X of object-oriented programming. We write it as idea(X).</p>
+<p>Here X is a pillar, and the result is an idea.</p>
+<h3>A worked example</h3>
+<p>Let X = encapsulation.</p>
+<p>idea(X) = data hidden behind methods.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20meaning%20of%20a%20pillar">Practise meaning of a pillar</a></p>
+</section>
+<section>
+<h2>a public member is visible from every place</h2>
+<p>Theorem: a public member is visible from every place.</p>
+<p>visible(public, P)</p>
+<h3>A worked example</h3>
+<p>Let P = the same class.</p>
+<p>visible(public, P) is true.</p>
+<p>So visible(public, P). This holds in every example.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20public%20member%20is%20visible%20from%20every%20place">Practise a public member is visible from every place</a></p>
+</section>
+<section>
+<h2>a private member is visible only from its own class</h2>
+<p>Theorem: a private member is visible only from its own class.</p>
+<p>visible(private, P) ⇔ P = the same class</p>
+<p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20private%20member%20is%20visible%20only%20from%20its%20own%20class">Practise a private member is visible only from its own class</a></p>
+</section>
+<section>
+<h2>a public member is visible wherever a protected member is</h2>
+<p>Theorem: a public member is visible wherever a protected member is.</p>
+<p>visible(protected, P) ⇒ visible(public, P)</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20public%20member%20is%20visible%20wherever%20a%20protected%20member%20is">Practise a public member is visible wherever a protected member is</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/placement-technical/">Campus placement (company tests) Technical: CS fundamentals</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modular arithmetic: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Modular arithmetic counts round and round, as a clock does. After n − 1 the count returns to 0. The number n is the modulus.">
+<link rel="canonical" href="https://www.bodhy.io/learn/modular/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Modular arithmetic: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Modular arithmetic counts round and round, as a clock does. After n − 1 the count returns to 0. The number n is the modulus.">
+<meta property="og:url" content="https://www.bodhy.io/learn/modular/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Modular arithmetic</h1>
+<p><a class="go" href="/?ask=teach%20me%20Modular%20arithmetic">Learn Modular arithmetic with the tutor</a></p>
+<section>
+<h2>Addition mod n</h2>
+<p>Modular arithmetic counts round and round, as a clock does. After n − 1 the count returns to 0. The number n is the modulus.</p>
+<p>The place reached is the remainder on division by n. On a clock of 12 hours, 5 hours after 9 is 2, because 14 leaves the remainder 2.</p>
+<p>To add or multiply modulo n, work as usual and then take the remainder on division by n.</p>
+<p>Taking remainders earlier does not change the result. It only drops multiples of n.</p>
+<p>Addition mod n means the remainder when the sum of X and Y is divided by n. We write it as X +ₙ Y.</p>
+<p>Here X and Y are whole numbers and n is a modulus, and the result is a whole number.</p>
+<p>The formula is X +ₙ Y = (X + Y) mod n.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let X = 2, Y = 3 and n = 4.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="adding on a clock">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<ellipse class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="340.0" cy="230.0" rx="120.0" ry="120.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 119.6 L340.0 110.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M450.4 230.0 L460.0 230.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 340.4 L340.0 350.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M229.6 230.0 L220.0 230.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="145.1" font-size="18.0" text-anchor="middle">0</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="431.2" y="236.3" font-size="18.0" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="327.5" font-size="18.0" text-anchor="middle">2</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="248.8" y="236.3" font-size="18.0" text-anchor="middle">3</text>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="350.0" r="9.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="348.0" y="320.0" font-size="18.0" text-anchor="start">start 2</text>
+<circle class="t4" fill="#9a3412" cx="460.0" cy="230.0" r="9.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="468.0" y="200.0" font-size="18.0" text-anchor="start">?</text>
+</svg>
+</figure>
+<p>The picture shows a clock of 4 hours, starting at 2 and moving 3 steps round. The circle with the numbers round it is a clock face. One point is the starting number. Another point is the sum on the clock.</p>
+<p>X +ₙ Y = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20addition%20mod%20n">Practise addition mod n</a></p>
+</section>
+<section>
+<h2>Multiplication mod n</h2>
+<p>Multiplication mod n means the remainder when the product of X and Y is divided by n. We write it as X ×ₙ Y.</p>
+<p>The formula is X ×ₙ Y = (XY) mod n.</p>
+<h3>A worked example</h3>
+<p>Let X = 2, Y = 2 and n = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="multiplying on a clock">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<ellipse class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="340.0" cy="230.0" rx="120.0" ry="120.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 119.6 L340.0 110.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M435.6 285.2 L443.9 290.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M244.4 285.2 L236.1 290.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="145.1" font-size="18.0" text-anchor="middle">0</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="419.0" y="281.9" font-size="18.0" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="261.0" y="281.9" font-size="18.0" text-anchor="middle">2</text>
+<circle class="t1" fill="#6d28d9" cx="236.1" cy="290.0" r="6.0"/>
+<circle class="t1" fill="#6d28d9" cx="443.9" cy="290.0" r="6.0"/>
+<circle class="t4" fill="#9a3412" cx="443.9" cy="290.0" r="9.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="451.9" y="260.0" font-size="18.0" text-anchor="start">?</text>
+</svg>
+</figure>
+<p>The picture shows a clock of 3 hours, starting at 0 and moving 2 steps round, 2 times. The circle with the numbers round it is a clock face. One point is a multiple of 2. Another point is the product on the clock.</p>
+<p>X ×ₙ Y = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20multiplication%20mod%20n">Practise multiplication mod n</a></p>
+</section>
+<section>
+<h2>Congruence</h2>
+<p>Two numbers are congruent modulo n when their difference is a multiple of n.</p>
+<p>This is the same as leaving the same remainder on division by n. On the clock they stand at the same hour.</p>
+<p>Congruence means the relation between two numbers that leave the same remainder on division by n. We write it as X ≡ Y (mod n).</p>
+<p>Here X and Y are whole numbers and n is a modulus. The answer is true or false.</p>
+<p>By definition, X ≡ Y (mod n) ⇔ X mod n = Y mod n.</p>
+<h3>A worked example</h3>
+<p>Let X = 6, Y = 0 and n = 5.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="congruent numbers">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<ellipse class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="340.0" cy="230.0" rx="120.0" ry="120.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 119.6 L340.0 110.0"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M445.0 195.9 L454.1 192.9"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M404.9 319.3 L410.5 327.1"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M275.1 319.3 L269.5 327.1"/>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M235.0 195.9 L225.9 192.9"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="145.1" font-size="18.0" text-anchor="middle">0</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="426.7" y="208.1" font-size="18.0" text-anchor="middle">1</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="393.6" y="310.1" font-size="18.0" text-anchor="middle">2</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="286.4" y="310.1" font-size="18.0" text-anchor="middle">3</text>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="253.3" y="208.1" font-size="18.0" text-anchor="middle">4</text>
+<circle class="t6" fill="#1d4ed8" cx="454.1" cy="192.9" r="10.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="462.1" y="162.9" font-size="18.0" text-anchor="start">X = 6</text>
+<circle class="t7" fill="#b91c1c" cx="340.0" cy="110.0" r="6.0"/>
+<text class="t7 halo" fill="#b91c1c" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="350.0" y="116.3" font-size="18.0" text-anchor="start">Y = 0</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="381.3" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows two numbers on the clock of 5 hours, which land on the same hour when they leave the same remainder. The circle with the numbers round it is a clock face. The point marked X is a whole number. The point marked Y is a whole number. The label shows whether the two numbers are congruent.</p>
+<p>X ≡ Y (mod n) is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20congruence">Practise congruence</a></p>
+</section>
+<section>
+<h2>a sum may be reduced before or after adding</h2>
+<p>Theorem: a sum may be reduced before or after adding.</p>
+<p>(X + Y) mod n = (X mod n + Y mod n) mod n</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20sum%20may%20be%20reduced%20before%20or%20after%20adding">Practise a sum may be reduced before or after adding</a></p>
+</section>
+<section>
+<h2>a product may be reduced before or after multiplying</h2>
+<p>Theorem: a product may be reduced before or after multiplying.</p>
+<p>(XY) mod n = (X mod n × (Y mod n)) mod n</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20product%20may%20be%20reduced%20before%20or%20after%20multiplying">Practise a product may be reduced before or after multiplying</a></p>
+</section>
+<section>
+<h2>Congruence is symmetric</h2>
+<p>Theorem: congruence is symmetric.</p>
+<p>X ≡ Y (mod n) ⇔ Y ≡ X (mod n)</p>
+<p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
+<p><a href="/?ask=quiz%20me%20on%20congruence%20is%20symmetric">Practise congruence is symmetric</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cat-quant/">CAT Quantitative Ability</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sum formulas and their inductive steps: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Mathematical induction is a way to prove that a statement holds for every natural number n. The base case shows that the statement holds for n = 1.">
+<link rel="canonical" href="https://www.bodhy.io/learn/induction/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Sum formulas and their inductive steps: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Mathematical induction is a way to prove that a statement holds for every natural number n. The base case shows that the statement holds for n = 1.">
+<meta property="og:url" content="https://www.bodhy.io/learn/induction/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Sum formulas and their inductive steps</h1>
+<p><a class="go" href="/?ask=teach%20me%20Sum%20formulas%20and%20their%20inductive%20steps">Learn Sum formulas and their inductive steps with the tutor</a></p>
+<section>
+<h2>Sum of the first n numbers</h2>
+<p>Mathematical induction is a way to prove that a statement holds for every natural number n.</p>
+<p>The base case shows that the statement holds for n = 1.</p>
+<p>The inductive step shows that, whenever it holds for one number n, it holds for n + 1 as well.</p>
+<p>So it passes from 1 to 2, from 2 to 3, and on to every natural number. A row of falling dominoes behaves in the same way.</p>
+<p>A sum formula gives the sum of the first n terms of a list without adding them one by one.</p>
+<p>Mathematical induction can prove such a formula.</p>
+<p>Sum of the first n numbers means the sum of the natural numbers from 1 to n. We write it as (1 + … + n).</p>
+<p>Here n is a natural number, and the result is a number.</p>
+<p>The formula is (1 + … + n) = n × (n + 1) / 2.</p>
+<h3>A worked example</h3>
+<p>Let n = 17.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372.1" width="680" height="372.1" role="img" aria-label="a triangle of dots">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="372.1"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<circle class="ink" fill="#111827" cx="233.3" cy="97.9" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="111.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="111.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="124.6" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="124.6" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="124.6" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="138.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="138.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="138.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="138.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="151.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="151.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="151.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="151.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="151.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="164.6" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="164.6" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="164.6" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="164.6" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="164.6" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="164.6" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="178.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="178.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="178.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="178.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="178.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="178.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="178.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="191.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="191.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="191.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="191.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="191.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="191.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="191.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="326.7" cy="191.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="204.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="204.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="204.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="204.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="204.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="204.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="204.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="326.7" cy="204.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="340.0" cy="204.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="218.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="218.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="218.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="218.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="218.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="218.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="218.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="326.7" cy="218.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="340.0" cy="218.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="353.3" cy="218.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="326.7" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="340.0" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="353.3" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="366.7" cy="231.3" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="326.7" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="340.0" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="353.3" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="366.7" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="380.0" cy="244.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="326.7" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="340.0" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="353.3" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="366.7" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="380.0" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="393.4" cy="258.0" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="326.7" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="340.0" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="353.3" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="366.7" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="380.0" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="393.4" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="406.7" cy="271.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="326.7" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="340.0" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="353.3" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="366.7" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="380.0" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="393.4" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="406.7" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="420.0" cy="284.7" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="326.7" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="340.0" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="353.3" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="366.7" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="380.0" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="393.4" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="406.7" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="420.0" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="433.4" cy="298.1" r="5.0"/>
+<circle class="ink" fill="#111827" cx="233.3" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="246.6" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="260.0" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="273.3" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="286.6" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="300.0" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="313.3" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="326.7" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="340.0" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="353.3" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="366.7" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="380.0" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="393.4" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="406.7" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="420.0" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="433.4" cy="311.4" r="5.0"/>
+<circle class="ink" fill="#111827" cx="446.7" cy="311.4" r="5.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="346.7" y="346.1" font-size="18.0" text-anchor="middle">1 + 2 + … + 17 = ?</text>
+</svg>
+</figure>
+<p>The picture shows rows of 1, 2 and so on up to 17 dots, which make a triangle. The point is one dot of a row. n is a natural number.</p>
+<p>(1 + … + n) = 153.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20sum%20of%20the%20first%20n%20numbers">Practise sum of the first n numbers</a></p>
+</section>
+<section>
+<h2>Sum of the first n odd numbers</h2>
+<p>Sum of the first n odd numbers means the total when the first n odd numbers are added. We write it as 1 + 3 + … + (2n − 1).</p>
+<p>The formula is 1 + 3 + … + (2n − 1) = n².</p>
+<h3>A worked example</h3>
+<p>Let n = 17.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372.1" width="680" height="372.1" role="img" aria-label="odd numbers building a square">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="372.1"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<circle class="t6" fill="#1d4ed8" cx="234.5" cy="308.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="234.5" cy="295.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="234.5" cy="282.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="234.5" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="234.5" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="234.5" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="234.5" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="234.5" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="234.5" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="234.5" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="234.5" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="234.5" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="234.5" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="234.5" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="234.5" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="234.5" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="234.5" cy="97.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="247.7" cy="308.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="247.7" cy="295.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="247.7" cy="282.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="247.7" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="247.7" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="247.7" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="247.7" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="247.7" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="247.7" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="247.7" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="247.7" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="247.7" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="247.7" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="247.7" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="247.7" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="247.7" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="247.7" cy="97.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="260.9" cy="308.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="260.9" cy="295.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="260.9" cy="282.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="260.9" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="260.9" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="260.9" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="260.9" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="260.9" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="260.9" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="260.9" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="260.9" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="260.9" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="260.9" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="260.9" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="260.9" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="260.9" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="260.9" cy="97.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="274.1" cy="308.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="274.1" cy="295.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="274.1" cy="282.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="274.1" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="274.1" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="274.1" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="274.1" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="274.1" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="274.1" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="274.1" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="274.1" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="274.1" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="274.1" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="274.1" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="274.1" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="274.1" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="274.1" cy="97.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="308.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="295.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="282.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="287.3" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="287.3" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="287.3" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="287.3" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="287.3" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="287.3" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="287.3" cy="97.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="308.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="295.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="282.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="269.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="300.4" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="300.4" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="300.4" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="300.4" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="300.4" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="300.4" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="300.4" cy="97.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="308.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="295.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="282.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="256.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="313.6" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="313.6" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="313.6" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="313.6" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="313.6" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="313.6" cy="97.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="308.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="295.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="282.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="269.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="243.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="326.8" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="326.8" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="326.8" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="326.8" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="326.8" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="326.8" cy="97.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="308.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="295.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="282.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="256.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="229.8" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="340.0" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="340.0" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="340.0" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="340.0" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="97.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="308.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="295.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="282.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="269.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="243.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="216.6" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="353.2" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="353.2" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="353.2" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="353.2" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="353.2" cy="97.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="308.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="295.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="282.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="256.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="229.8" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="203.4" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="366.4" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="366.4" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="366.4" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="366.4" cy="97.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="308.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="295.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="282.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="269.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="243.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="216.6" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="190.2" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="379.6" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="379.6" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="379.6" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="379.6" cy="97.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="308.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="295.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="282.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="256.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="229.8" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="203.4" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="177.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="392.7" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="392.7" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="392.7" cy="97.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="308.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="295.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="282.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="269.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="243.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="216.6" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="190.2" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="163.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="405.9" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="405.9" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="405.9" cy="97.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="308.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="295.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="282.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="256.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="229.8" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="203.4" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="177.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="150.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="419.1" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="419.1" cy="97.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="308.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="295.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="282.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="269.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="256.1" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="243.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="229.8" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="216.6" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="203.4" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="190.2" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="177.0" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="163.9" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="150.7" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="137.5" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="124.3" r="5.0"/>
+<circle class="t1" fill="#6d28d9" cx="432.3" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="432.3" cy="97.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="308.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="295.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="282.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="269.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="256.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="243.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="229.8" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="216.6" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="203.4" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="190.2" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="177.0" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="163.9" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="150.7" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="137.5" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="124.3" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="111.1" r="5.0"/>
+<circle class="t6" fill="#1d4ed8" cx="445.5" cy="97.9" r="5.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="346.1" font-size="18.0" text-anchor="middle">1 + 3 + … + 33 = ?</text>
+</svg>
+</figure>
+<p>The picture shows the first 17 odd numbers as dots that fill a square of side 17, each odd number a new layer. The point is one dot, coloured by the odd number it belongs to. n is a natural number.</p>
+<p>1 + 3 + … + (2n − 1) = 289.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20sum%20of%20the%20first%20n%20odd%20numbers">Practise sum of the first n odd numbers</a></p>
+</section>
+<section>
+<h2>Sum of the first n squares</h2>
+<p>Sum of the first n squares means the sum of the squares of the natural numbers from 1 to n. We write it as 1² + … + n².</p>
+<p>The formula is 1² + … + n² = n × (n + 1) × (2n + 1) / 6.</p>
+<h3>A worked example</h3>
+<p>Let n = 17.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 266.1" width="680" height="266.1" role="img" aria-label="a sum of squares">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="266.1"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M76.2 207.3 L90.9 207.3 L90.9 192.7 L76.2 192.7 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M90.9 207.3 L120.2 207.3 L120.2 178.0 L90.9 178.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M120.2 207.3 L164.1 207.3 L164.1 163.4 L120.2 163.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M164.1 207.3 L222.8 207.3 L222.8 148.7 L164.1 148.7 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M222.8 207.3 L296.0 207.3 L296.0 134.0 L222.8 134.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M296.0 207.3 L384.0 207.3 L384.0 119.4 L296.0 119.4 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M384.0 207.3 L486.6 207.3 L486.6 104.7 L384.0 104.7 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M486.6 207.3 L603.8 207.3 L603.8 90.1 L486.6 90.1 Z"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="340.0" y="240.1" font-size="18.0" text-anchor="middle">1² + … + 17² = ?</text>
+</svg>
+</figure>
+<p>The picture shows the squares of the numbers from 1 to 17 as squares of growing size, of which at most the first eight are drawn. The shape is the square of a number. n is a natural number.</p>
+<p>1² + … + n² = 1785.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20sum%20of%20the%20first%20n%20squares">Practise sum of the first n squares</a></p>
+</section>
+<section>
+<h2>The inductive step for the sum of the first n numbers</h2>
+<p>Suppose that the formula gives the right sum of the first n terms.</p>
+<p>The step adds the next term to that sum, and shows that the result is the formula for n + 1.</p>
+<p>Theorem: the inductive step for the sum of the first n numbers.</p>
+<p>(n + 1) × (n + 2) / 2 = (1 + … + n) + n + 1</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20inductive%20step%20for%20the%20sum%20of%20the%20first%20n%20numbers">Practise the inductive step for the sum of the first n numbers</a></p>
+</section>
+<section>
+<h2>The inductive step for the odd numbers</h2>
+<p>Theorem: the inductive step for the odd numbers.</p>
+<p>(n + 1) × (n + 1) = 1 + 3 + … + (2n − 1) + 2n + 1</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20inductive%20step%20for%20the%20odd%20numbers">Practise the inductive step for the odd numbers</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/ib-grade-11/">IB (PYP, MYP, DP) Grade 11 (DP 1)</a></li>
+<li><a href="/course/ib-grade-12/">IB (PYP, MYP, DP) Grade 12 (DP 2)</a></li>
+<li><a href="/course/gate-cs-engineering-mathematics/">GATE Computer Science Engineering mathematics</a></li>
+<li><a href="/course/ktu-btech-cse-mathematics/">KTU B.Tech Computer Science and Engineering Mathematics for computing</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

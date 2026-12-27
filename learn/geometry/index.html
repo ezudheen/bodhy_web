@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grid geometry: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Two numbers, its coordinates, give the place of a point in the plane. The first says how far across it is, and the second how far up. On the grid of this…">
+<link rel="canonical" href="https://www.bodhy.io/learn/geometry/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Grid geometry: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Two numbers, its coordinates, give the place of a point in the plane. The first says how far across it is, and the second how far up. On the grid of this…">
+<meta property="og:url" content="https://www.bodhy.io/learn/geometry/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Grid geometry</h1>
+<p><a class="go" href="/?ask=teach%20me%20Grid%20geometry">Learn Grid geometry with the tutor</a></p>
+<section>
+<h2>Squared distance</h2>
+<p>Two numbers, its coordinates, give the place of a point in the plane.</p>
+<p>The first says how far across it is, and the second how far up. On the grid of this lesson both are integers.</p>
+<p>For a point P we write P[0] for its first coordinate and P[1] for its second.</p>
+<p>The distance between two points is the length of the straight segment that joins them.</p>
+<p>The steps across and up from one point to the other are the two short sides of a right triangle. The segment is its longest side.</p>
+<p>So the square of the distance is the sum of the squares of the two steps.</p>
+<p>In a right triangle, the side opposite the right angle is the longest side.</p>
+<p>Its square is the sum of the squares of the other two sides.</p>
+<p>Squared distance means the square of the distance between two points. We write it as d²(P, Q).</p>
+<p>Here P and Q are points, and the result is an integer.</p>
+<p>The formula is d²(P, Q) = (P[0] − Q[0])² + (P[1] − Q[1])².</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p>D[i] is the part of D at position i, counting from 0.</p>
+<h3>A worked example</h3>
+<p>Let P = (4, −3) and Q = (−3, −4).</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="the distance between two points">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="101.0" y1="380.0" x2="101.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="201.0" y1="380.0" x2="201.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="301.0" y1="380.0" x2="301.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="401.0" y1="380.0" x2="401.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="501.0" y1="380.0" x2="501.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="601.0" y1="380.0" x2="601.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="101.0" y1="380.0" x2="601.0" y2="380.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="101.0" y1="280.0" x2="601.0" y2="280.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="101.0" y1="180.0" x2="601.0" y2="180.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="101.0" y1="80.0" x2="601.0" y2="80.0"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="101.0" y1="80.0" x2="601.0" y2="80.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="301.0" y1="380.0" x2="301.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="101.0" y="100.0" font-size="14" text-anchor="middle">-4</text><text class="muted" fill="#374151" x="201.0" y="100.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="401.0" y="100.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="501.0" y="100.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="293.0" y="385.0" font-size="14" text-anchor="end">-6</text><text class="muted" fill="#374151" x="293.0" y="285.0" font-size="14" text-anchor="end">-4</text><text class="muted" fill="#374151" x="293.0" y="185.0" font-size="14" text-anchor="end">-2</text>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-dasharray="8 6" d="M501.0 230.0 L151.0 230.0 L151.0 280.0"/>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" d="M501.0 230.0 L151.0 280.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="326.0" y="245.0" font-size="18.0" text-anchor="middle">d² = ?</text>
+<circle class="t6" fill="#1d4ed8" cx="501.0" cy="230.0" r="6.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="509.0" y="222.0" font-size="18.0" text-anchor="start">P(4, -3)</text>
+<circle class="t7" fill="#b91c1c" cx="151.0" cy="280.0" r="6.0"/>
+<text class="t7 halo" fill="#b91c1c" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="159.0" y="272.0" font-size="18.0" text-anchor="start">Q(-3, -4)</text>
+</svg>
+</figure>
+<p>The picture shows the points P and Q, with the steps across and up between them. The dashed line is the path across and up from P to Q. The line is the straight way from P to Q, labelled with the squared distance. The point marked P is a point. The point marked Q is a point.</p>
+<p>d²(P, Q) = 50.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20squared%20distance">Practise squared distance</a></p>
+</section>
+<section>
+<h2>Twice the area</h2>
+<p>The formula gives twice the area of the triangle, with a sign.</p>
+<p>It is positive when X, Y and Z follow each other anticlockwise, and negative when they go clockwise.</p>
+<p>The area itself is half of this number, without its sign.</p>
+<p>Twice the area means twice the signed area of the triangle XYZ, by the shoelace formula. We write it as 2·area(X, Y, Z).</p>
+<p>Here X, Y and Z are points, and the result is an integer.</p>
+<p>The formula is 2·area(X, Y, Z) = (Y[0] − X[0]) × (Z[1] − X[1]) − (Z[0] − X[0]) × (Y[1] − X[1]).</p>
+<h3>A worked example</h3>
+<p>Let X = (−6, −3), Y = (5, 6) and Z = (−5, −6).</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="a triangle on the grid">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="380.0" x2="163.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="238.5" y1="380.0" x2="238.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="313.5" y1="380.0" x2="313.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="388.5" y1="380.0" x2="388.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="463.5" y1="380.0" x2="463.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="538.5" y1="380.0" x2="538.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="380.0" x2="538.5" y2="380.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="305.0" x2="538.5" y2="305.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="230.0" x2="538.5" y2="230.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="155.0" x2="538.5" y2="155.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="80.0" x2="538.5" y2="80.0"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="163.5" y1="230.0" x2="538.5" y2="230.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="388.5" y1="380.0" x2="388.5" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="163.5" y="250.0" font-size="14" text-anchor="middle">-15</text><text class="muted" fill="#374151" x="238.5" y="250.0" font-size="14" text-anchor="middle">-10</text><text class="muted" fill="#374151" x="313.5" y="250.0" font-size="14" text-anchor="middle">-5</text><text class="muted" fill="#374151" x="463.5" y="250.0" font-size="14" text-anchor="middle">5</text><text class="muted" fill="#374151" x="380.5" y="385.0" font-size="14" text-anchor="end">-10</text><text class="muted" fill="#374151" x="380.5" y="310.0" font-size="14" text-anchor="end">-5</text><text class="muted" fill="#374151" x="380.5" y="160.0" font-size="14" text-anchor="end">5</text>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M298.5 275.0 L463.5 140.0 L313.5 320.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M298.5 275.0 L463.5 140.0 L313.5 320.0 Z"/>
+<circle class="ink" fill="#111827" cx="298.5" cy="275.0" r="6.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="308.5" y="281.3" font-size="18.0" text-anchor="start">X(-6, -3)</text>
+<circle class="ink" fill="#111827" cx="463.5" cy="140.0" r="6.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="471.5" y="132.0" font-size="18.0" text-anchor="start">Y(5, 6)</text>
+<circle class="ink" fill="#111827" cx="313.5" cy="320.0" r="6.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="321.5" y="340.0" font-size="18.0" text-anchor="start">Z(-5, -6)</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="296.0" y="303.8" font-size="18.0" text-anchor="end">2 × area = ?</text>
+</svg>
+</figure>
+<p>The picture shows the triangle XYZ on the grid. The shaded area is the triangle XYZ. The point marked X is a point. The point marked Y is a point. The point marked Z is a point. The label shows twice the signed area of the triangle.</p>
+<p>2·area(X, Y, Z) = −42.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20twice%20the%20area">Practise twice the area</a></p>
+</section>
+<section>
+<h2>Collinear points</h2>
+<p>Three points are collinear when one straight line passes through all of them.</p>
+<p>They then make a triangle with area 0, and no other three points do. So the area is a test.</p>
+<p>Collinear points means points that lie on one straight line. We write it as collinear(X, Y, Z).</p>
+<p>Here X, Y and Z are points. The answer is true or false.</p>
+<p>By definition, collinear(X, Y, Z) ⇔ 2·area(X, Y, Z) = 0.</p>
+<h3>A worked example</h3>
+<p>Let X = (−2, −3), Y = (−5, −4) and Z = (−5, 1).</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="a triangle on the grid">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="380.0" x2="163.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="238.5" y1="380.0" x2="238.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="313.5" y1="380.0" x2="313.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="388.5" y1="380.0" x2="388.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="463.5" y1="380.0" x2="463.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="538.5" y1="380.0" x2="538.5" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="380.0" x2="538.5" y2="380.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="305.0" x2="538.5" y2="305.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="230.0" x2="538.5" y2="230.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="155.0" x2="538.5" y2="155.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="163.5" y1="80.0" x2="538.5" y2="80.0"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="163.5" y1="155.0" x2="538.5" y2="155.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="463.5" y1="380.0" x2="463.5" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="163.5" y="175.0" font-size="14" text-anchor="middle">-8</text><text class="muted" fill="#374151" x="238.5" y="175.0" font-size="14" text-anchor="middle">-6</text><text class="muted" fill="#374151" x="313.5" y="175.0" font-size="14" text-anchor="middle">-4</text><text class="muted" fill="#374151" x="388.5" y="175.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="455.5" y="385.0" font-size="14" text-anchor="end">-6</text><text class="muted" fill="#374151" x="455.5" y="310.0" font-size="14" text-anchor="end">-4</text><text class="muted" fill="#374151" x="455.5" y="235.0" font-size="14" text-anchor="end">-2</text>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M388.5 267.5 L276.0 305.0 L276.0 117.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M388.5 267.5 L276.0 305.0 L276.0 117.5 Z"/>
+<circle class="ink" fill="#111827" cx="388.5" cy="267.5" r="6.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="396.5" y="259.5" font-size="18.0" text-anchor="start">X(-2, -3)</text>
+<circle class="ink" fill="#111827" cx="276.0" cy="305.0" r="6.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="284.0" y="297.0" font-size="18.0" text-anchor="start">Y(-5, -4)</text>
+<circle class="ink" fill="#111827" cx="276.0" cy="117.5" r="6.0"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="284.0" y="109.5" font-size="18.0" text-anchor="start">Z(-5, 1)</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="332.2" y="198.8" font-size="18.0" text-anchor="middle">2 × area = ?</text>
+</svg>
+</figure>
+<p>The picture shows the triangle XYZ on the grid. The shaded area is the triangle XYZ. The point marked X is a point. The point marked Y is a point. The point marked Z is a point. The label shows twice the signed area of the triangle.</p>
+<p>collinear(X, Y, Z) is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20collinear%20points">Practise collinear points</a></p>
+</section>
+<section>
+<h2>Right angle</h2>
+<p>A right angle is an angle of 90°. Its two sides are perpendicular.</p>
+<p>From Y, take the steps across and up to X, and the steps across and up to Z.</p>
+<p>Multiply the two steps across, multiply the two steps up, and add the products. This sum is the dot product.</p>
+<p>The angle at Y is a right angle exactly when the dot product is 0 and neither side has length 0.</p>
+<p>Right angle means an angle of 90° at Y, between the sides YX and YZ. We write it as right angle(X, Y, Z).</p>
+<p>By definition, right angle(X, Y, Z) ⇔ (X[0] − Y[0]) × (Z[0] − Y[0]) + (X[1] − Y[1]) × (Z[1] − Y[1]) = 0 ∧ X ≠ Y ∧ Z ≠ Y.</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p>≠ means “is not equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20right%20angle">Practise right angle</a></p>
+</section>
+<section>
+<h2>Distance is symmetric</h2>
+<p>Theorem: distance is symmetric.</p>
+<p>d²(P, Q) = d²(Q, P)</p>
+<p><a href="/?ask=quiz%20me%20on%20distance%20is%20symmetric">Practise distance is symmetric</a></p>
+</section>
+<section>
+<h2>Swapping the first two points keeps collinearity</h2>
+<p>Theorem: swapping the first two points keeps collinearity.</p>
+<p>collinear(X, Y, Z) ⇔ collinear(Y, X, Z)</p>
+<p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
+<p><a href="/?ask=quiz%20me%20on%20swapping%20the%20first%20two%20points%20keeps%20collinearity">Practise swapping the first two points keeps collinearity</a></p>
+</section>
+<section>
+<h2>Pythagoras' theorem holds on the grid</h2>
+<p>Theorem: Pythagoras' theorem holds on the grid.</p>
+<p>right angle(X, Y, Z) ⇒ d²(X, Z) = d²(X, Y) + d²(Y, Z)</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20Pythagoras%27%20theorem%20holds%20on%20the%20grid">Practise Pythagoras' theorem holds on the grid</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cbse-class-9/">CBSE Class 9</a></li>
+<li><a href="/course/cbse-class-10/">CBSE Class 10</a></li>
+<li><a href="/course/cbse-class-11/">CBSE Class 11</a></li>
+<li><a href="/course/icse-class-9/">ICSE / ISC Class 9</a></li>
+<li><a href="/course/icse-class-11/">ICSE / ISC Class 11 (ISC)</a></li>
+<li><a href="/course/cambridge-grade-9/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 9 (IGCSE)</a></li>
+<li><a href="/course/cambridge-grade-10/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 10 (IGCSE)</a></li>
+<li><a href="/course/ib-grade-8/">IB (PYP, MYP, DP) Grade 8 (MYP 3)</a></li>
+<li><a href="/course/ib-grade-9/">IB (PYP, MYP, DP) Grade 9 (MYP 4)</a></li>
+<li><a href="/course/ib-grade-10/">IB (PYP, MYP, DP) Grade 10 (MYP 5)</a></li>
+<li><a href="/course/ib-grade-11/">IB (PYP, MYP, DP) Grade 11 (DP 1)</a></li>
+<li><a href="/course/ib-grade-12/">IB (PYP, MYP, DP) Grade 12 (DP 2)</a></li>
+<li><a href="/course/kerala-class-9/">Kerala State (SCERT) Class 9</a></li>
+<li><a href="/course/kerala-class-10/">Kerala State (SCERT) Class 10</a></li>
+<li><a href="/course/kerala-class-11/">Kerala State (SCERT) Plus One (Class 11)</a></li>
+<li><a href="/course/jee-main-class-11-portion/">JEE Main Class 11 portion</a></li>
+<li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
+<li><a href="/course/cat-quant/">CAT Quantitative Ability</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

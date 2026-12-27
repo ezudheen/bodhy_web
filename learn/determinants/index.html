@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Determinants: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A matrix is a table of numbers in rows and columns. A square matrix has as many rows as columns. The determinant is one number worked out from the entries of…">
+<link rel="canonical" href="https://www.bodhy.io/learn/determinants/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Determinants: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A matrix is a table of numbers in rows and columns. A square matrix has as many rows as columns. The determinant is one number worked out from the entries of…">
+<meta property="og:url" content="https://www.bodhy.io/learn/determinants/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Determinants</h1>
+<p><a class="go" href="/?ask=teach%20me%20Determinants">Learn Determinants with the tutor</a></p>
+<section>
+<h2>Determinant of a three by three matrix</h2>
+<p>A matrix is a table of numbers in rows and columns. A square matrix has as many rows as columns.</p>
+<p>The determinant is one number worked out from the entries of a square matrix.</p>
+<p>The matrix has an inverse exactly when its determinant is not 0.</p>
+<p>For a two by two matrix, multiply the two entries on the main diagonal. Then subtract the product of the other two entries.</p>
+<p>The main diagonal goes from the top left to the bottom right.</p>
+<p>In this lesson the nine entries are numbered from 0 to 8, row by row. The first row is M[0], M[1] and M[2].</p>
+<p>For each entry of the first row, remove its row and its column. A two by two matrix is left.</p>
+<p>Multiply the entry by the determinant of that matrix. The three products have the signs plus, minus and plus.</p>
+<p>Determinant of a three by three matrix means the number found by expanding the matrix along its first row. We write it as det(M).</p>
+<p>Here M is a three by three matrix, and the result is a number.</p>
+<p>The formula is det(M) = M[0] × (M[4] × M[8] − M[5] × M[7]) − M[1] × (M[3] × M[8] − M[5] × M[6]) + M[2] × (M[3] × M[7] − M[4] × M[6]).</p>
+<p>D[i] is the part of D at position i, counting from 0.</p>
+<h3>A worked example</h3>
+<p>Let M = (1, 3, −1, 3, −3, 3, −2, 1, 1).</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 254.0" width="680" height="254.0" role="img" aria-label="a 3 × 3 determinant">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="254.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="274.0" y="68.0" width="44.0" height="34.0"/><text class="t4" fill="#9a3412" x="296.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">1</text><rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="318.0" y="68.0" width="44.0" height="34.0"/><text class="t4" fill="#9a3412" x="340.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">3</text><rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="362.0" y="68.0" width="44.0" height="34.0"/><text class="t4" fill="#9a3412" x="384.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">-1</text>
+<rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="274.0" y="102.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="296.0" y="125.0" font-size="17" text-anchor="middle">3</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="318.0" y="102.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="340.0" y="125.0" font-size="17" text-anchor="middle">-3</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="362.0" y="102.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="384.0" y="125.0" font-size="17" text-anchor="middle">3</text>
+<rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="274.0" y="136.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="296.0" y="159.0" font-size="17" text-anchor="middle">-2</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="318.0" y="136.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="340.0" y="159.0" font-size="17" text-anchor="middle">1</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="362.0" y="136.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="384.0" y="159.0" font-size="17" text-anchor="middle">1</text>
+<rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="320.0" y="188.0" width="40.0" height="34.0"/><text class="t4" fill="#9a3412" x="340.0" y="211.0" font-size="17" text-anchor="middle" font-weight="700">?</text>
+</svg>
+</figure>
+<p>The picture shows a three by three matrix expanded along its first row.</p>
+<p>det(M) = −30.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20determinant%20of%20a%20three%20by%20three%20matrix">Practise determinant of a three by three matrix</a></p>
+</section>
+<section>
+<h2>Solution x by Cramer's rule</h2>
+<p>Cramer's rule solves linear equations with determinants. There must be as many equations as unknowns.</p>
+<p>The divisor is the determinant of the coefficients. It must not be 0.</p>
+<p>To find an unknown, replace the column of its coefficients by the right sides. The determinant of the new matrix is the number to be divided.</p>
+<p>Solution x by Cramer's rule means the x of two equations with coefficients Z, W and V, T and right sides R and f. We write it as x(Z, W, V, T, R, f).</p>
+<p>Here Z, W, V, T, R and f are entries, and the result is a number.</p>
+<p>For the equations Zx + Wy = R and Vx + Ty = f, x(Z, W, V, T, R, f) = (RT − Wf) / (ZT − WV).</p>
+<h3>A worked example</h3>
+<p>Let Z = −3, W = −3, V = −2, T = −3, R = −3 and f = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="two equations, two lines">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="380.0" x2="126.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="201.0" y1="380.0" x2="201.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="276.0" y1="380.0" x2="276.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="351.0" y1="380.0" x2="351.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="426.0" y1="380.0" x2="426.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="501.0" y1="380.0" x2="501.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="576.0" y1="380.0" x2="576.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="380.0" x2="576.0" y2="380.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="305.0" x2="576.0" y2="305.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="230.0" x2="576.0" y2="230.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="155.0" x2="576.0" y2="155.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="80.0" x2="576.0" y2="80.0"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="126.0" y1="155.0" x2="576.0" y2="155.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="201.0" y1="380.0" x2="201.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="126.0" y="175.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="276.0" y="175.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="351.0" y="175.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="426.0" y="175.0" font-size="14" text-anchor="middle">6</text><text class="muted" fill="#374151" x="501.0" y="175.0" font-size="14" text-anchor="middle">8</text><text class="muted" fill="#374151" x="193.0" y="385.0" font-size="14" text-anchor="end">-6</text><text class="muted" fill="#374151" x="193.0" y="310.0" font-size="14" text-anchor="end">-4</text><text class="muted" fill="#374151" x="193.0" y="235.0" font-size="14" text-anchor="end">-2</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" d="M163.5 80.0 L463.5 380.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="426.5" y="327.0" font-size="18.0" text-anchor="start">−3x − 3y = −3</text>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" d="M126.0 142.5 L482.2 380.0"/>
+<text class="t7 halo" fill="#b91c1c" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="436.8" y="364.4" font-size="18.0" text-anchor="start">−2x − 3y = 3</text>
+<circle class="t4" fill="#9a3412" cx="426.0" cy="342.5" r="6.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="418.0" y="334.5" font-size="18.0" text-anchor="end">?</text>
+</svg>
+</figure>
+<p>The picture shows the two lines of the equations, which cross at the solution Cramer's rule gives. One line is the first equation. Another line is the second equation. The point is the solution of both equations.</p>
+<p>x(Z, W, V, T, R, f) = 6.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20solution%20x%20by%20Cramer%27s%20rule">Practise solution x by Cramer's rule</a></p>
+</section>
+<section>
+<h2>Solution y by Cramer's rule</h2>
+<p>Solution y by Cramer's rule means the y of two equations with coefficients Z, W and V, T and right sides R and f. We write it as y(Z, W, V, T, R, f).</p>
+<p>For the equations Zx + Wy = R and Vx + Ty = f, y(Z, W, V, T, R, f) = (Zf − RV) / (ZT − WV).</p>
+<h3>A worked example</h3>
+<p>Let Z = −3, W = −3, V = −2, T = −3, R = −3 and f = 3.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="two equations, two lines">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="380.0" x2="126.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="201.0" y1="380.0" x2="201.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="276.0" y1="380.0" x2="276.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="351.0" y1="380.0" x2="351.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="426.0" y1="380.0" x2="426.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="501.0" y1="380.0" x2="501.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="576.0" y1="380.0" x2="576.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="380.0" x2="576.0" y2="380.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="305.0" x2="576.0" y2="305.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="230.0" x2="576.0" y2="230.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="155.0" x2="576.0" y2="155.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="80.0" x2="576.0" y2="80.0"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="126.0" y1="155.0" x2="576.0" y2="155.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="201.0" y1="380.0" x2="201.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="126.0" y="175.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="276.0" y="175.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="351.0" y="175.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="426.0" y="175.0" font-size="14" text-anchor="middle">6</text><text class="muted" fill="#374151" x="501.0" y="175.0" font-size="14" text-anchor="middle">8</text><text class="muted" fill="#374151" x="193.0" y="385.0" font-size="14" text-anchor="end">-6</text><text class="muted" fill="#374151" x="193.0" y="310.0" font-size="14" text-anchor="end">-4</text><text class="muted" fill="#374151" x="193.0" y="235.0" font-size="14" text-anchor="end">-2</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" d="M163.5 80.0 L463.5 380.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="426.5" y="327.0" font-size="18.0" text-anchor="start">−3x − 3y = −3</text>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" d="M126.0 142.5 L482.2 380.0"/>
+<text class="t7 halo" fill="#b91c1c" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="436.8" y="364.4" font-size="18.0" text-anchor="start">−2x − 3y = 3</text>
+<circle class="t4" fill="#9a3412" cx="426.0" cy="342.5" r="6.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="418.0" y="334.5" font-size="18.0" text-anchor="end">?</text>
+</svg>
+</figure>
+<p>The picture shows the two lines of the equations, which cross at the solution Cramer's rule gives. One line is the first equation. Another line is the second equation. The point is the solution of both equations.</p>
+<p>y(Z, W, V, T, R, f) = −5.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20solution%20y%20by%20Cramer%27s%20rule">Practise solution y by Cramer's rule</a></p>
+</section>
+<section>
+<h2>Cramer's x and y solve the first equation</h2>
+<p>Theorem: Cramer's x and y solve the first equation.</p>
+<p>ZT − WV ≠ 0 ⇒ Z × x(Z, W, V, T, R, f) + W × y(Z, W, V, T, R, f) = R</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>≠ means “is not equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20Cramer%27s%20x%20and%20y%20solve%20the%20first%20equation">Practise Cramer's x and y solve the first equation</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
+<li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
+<li><a href="/course/kerala-class-12/">Kerala State (SCERT) Plus Two (Class 12)</a></li>
+<li><a href="/course/jee-main-class-12-portion/">JEE Main Class 12 portion</a></li>
+<li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

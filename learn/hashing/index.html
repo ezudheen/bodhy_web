@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hashing: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A hash table stores items in numbered slots, so that an item can be found quickly by its key. A hash function turns the key into the number of a slot.">
+<link rel="canonical" href="https://www.bodhy.io/learn/hashing/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Hashing: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A hash table stores items in numbered slots, so that an item can be found quickly by its key. A hash function turns the key into the number of a slot.">
+<meta property="og:url" content="https://www.bodhy.io/learn/hashing/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Hashing</h1>
+<p><a class="go" href="/?ask=teach%20me%20Hashing">Learn Hashing with the tutor</a></p>
+<section>
+<h2>Home slot</h2>
+<p>A hash table stores items in numbered slots, so that an item can be found quickly by its key.</p>
+<p>A hash function turns the key into the number of a slot.</p>
+<p>The division method is one common hash function. It takes the remainder of the key divided by the table size M.</p>
+<p>The slots are numbered from 0 to M − 1. The slot that the hash function gives is called here the home slot.</p>
+<p>Home slot means the slot that the hash function gives to key K in a table of M slots. We write it as slot(K, M).</p>
+<p>Here K is a key and M is a table size, and the result is a number.</p>
+<p>For the division method, slot(K, M) = K mod M.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let K = 51 and M = 7.</p>
+<p>slot(K, M) = 2.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20home%20slot">Practise home slot</a></p>
+</section>
+<section>
+<h2>Slot of a linear probe</h2>
+<p>A collision happens when two keys have the same home slot.</p>
+<p>Open addressing keeps all keys in the table. It tries other slots until it finds an empty one, and each try is a probe.</p>
+<p>Separate chaining keeps a list of keys at each slot.</p>
+<p>Linear probing tries the slots one after another from the home slot. After the last slot it goes on with slot 0.</p>
+<p>Slot of a linear probe means the slot that probe I tries for key K in a table of M slots, one slot further each time. We write it as linear probe(K, M, I).</p>
+<p>Here K is a key, M is a table size and I is a probe number, and the result is a number.</p>
+<p>For the division method and steps of one slot, linear probe(K, M, I) = (K mod M + I) mod M.</p>
+<h3>A worked example</h3>
+<p>Let K = 51, M = 7 and I = 0.</p>
+<p>linear probe(K, M, I) = 2.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20slot%20of%20a%20linear%20probe">Practise slot of a linear probe</a></p>
+</section>
+<section>
+<h2>Slot of a quadratic probe</h2>
+<p>Quadratic probing moves away from the home slot by a quadratic formula in the probe number.</p>
+<p>The simple form of this lesson moves by I², that is by 0, 1, 4, 9 and so on. Other forms also add a multiple of I.</p>
+<p>Slot of a quadratic probe means the slot that probe I tries for key K in a table of M slots, I² slots after the home slot. We write it as quadratic probe(K, M, I).</p>
+<p>For the division method and the distance I², quadratic probe(K, M, I) = (K mod M + I²) mod M.</p>
+<h3>A worked example</h3>
+<p>Let K = 51, M = 7 and I = 0.</p>
+<p>quadratic probe(K, M, I) = 2.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20slot%20of%20a%20quadratic%20probe">Practise slot of a quadratic probe</a></p>
+</section>
+<section>
+<h2>Load factor</h2>
+<p>The load factor tells how full a hash table is. It is the number of keys divided by the number of slots.</p>
+<p>With open addressing it is at most 1. With chaining it can be greater than 1.</p>
+<p>Load factor means the average number of keys in a slot when a hash table of M slots holds N keys. We write it as load factor(N, M).</p>
+<p>Here N is a number of keys and M is a table size, and the result is a number.</p>
+<p>The formula is load factor(N, M) = N / M.</p>
+<p><a href="/?ask=quiz%20me%20on%20load%20factor">Practise load factor</a></p>
+</section>
+<section>
+<h2>Placement of a collision method</h2>
+<p>Double hashing also keeps the keys in the table. A second hash function gives the distance between its probes.</p>
+<p>Placement of a collision method means the place where the collision method X keeps the keys whose slot is taken. We write it as placement(X).</p>
+<p>Here X is a collision method, and the result is a placement.</p>
+<p><a href="/?ask=quiz%20me%20on%20placement%20of%20a%20collision%20method">Practise placement of a collision method</a></p>
+</section>
+<section>
+<h2>The first probe is the home slot</h2>
+<p>Theorem: the first probe is the home slot.</p>
+<p>linear probe(K, M, 0) = slot(K, M)</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20first%20probe%20is%20the%20home%20slot">Practise the first probe is the home slot</a></p>
+</section>
+<section>
+<h2>Hashing with linear probing</h2>
+<p>Here is an algorithm for “hashing with linear probing”:</p>
+<p>Let Keys be a list of 2 to 5 whole numbers from 10 to 40.
+Let M be 7.
+Let Table be the list [0, 0, 0, 0, 0, 0, 0].
+For each I from 0 to the length of Keys minus 1:
+  Let H be item I of Keys modulo M.
+  While item H of Table is not 0:
+    Set H to (H plus 1) modulo M.
+  Set item H of Table to item I of Keys.
+Give Table as the answer.</p>
+<p>The table has 7 slots. Key K belongs in slot K modulo 7. When that slot is taken, try the next one, and go from slot 6 to slot 0. In the table, 0 is an empty place.</p>
+<p>It takes Keys as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute Table. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20hashing%20with%20linear%20probing">Practise hashing with linear probing</a></p>
+</section>
+<section>
+<h2>Hashing with quadratic probing</h2>
+<p>Here is an algorithm for “hashing with quadratic probing”:</p>
+<p>Let Keys be a list of 2 to 4 whole numbers from 10 to 40.
+Let M be 7.
+Let Table be the list [0, 0, 0, 0, 0, 0, 0].
+For each I from 0 to the length of Keys minus 1:
+  Let H be item I of Keys modulo M.
+  Let T be 0.
+  While item (H plus T times T) modulo M of Table is not 0 and T is less than M:
+    Add 1 to T.
+  If T is less than M:
+    Set item (H plus T times T) modulo M of Table to item I of Keys.
+Give Table as the answer.</p>
+<p>The table has 7 slots. Key K belongs in slot K modulo 7. When that slot is taken, try the slots 1, 4 and 9 places after it. After slot 6 comes slot 0. In the table, 0 is an empty place.</p>
+<p><a href="/?ask=quiz%20me%20on%20hashing%20with%20quadratic%20probing">Practise hashing with quadratic probing</a></p>
+</section>
+<section>
+<h2>The chain lengths of a hash table</h2>
+<p>Here is an algorithm for “the chain lengths of a hash table”:</p>
+<p>Let Keys be a list of 2 to 6 whole numbers from 10 to 40.
+Let M be 5.
+Let Chains be the list [0, 0, 0, 0, 0].
+For each I from 0 to the length of Keys minus 1:
+  Let H be item I of Keys modulo M.
+  Set item H of Chains to item H of Chains plus 1.
+Give Chains as the answer.</p>
+<p>With separate chaining, each slot has a list of keys, called its chain. The table has 5 slots, and key K goes to the chain of slot K modulo 5. Item H of the result is the length of the chain of slot H.</p>
+<p>The steps before the last line compute Chains. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20chain%20lengths%20of%20a%20hash%20table">Practise the chain lengths of a hash table</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/gate-cs-programming-data-structures/">GATE Computer Science Programming and data structures</a></li>
+<li><a href="/course/programming-dsa-strings-hashing/">Programming, algorithms and data structures Strings and hashing</a></li>
+<li><a href="/course/placement-coding/">Campus placement (company tests) Coding round</a></li>
+<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

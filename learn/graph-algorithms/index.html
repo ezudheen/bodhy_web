@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph algorithms: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A graph is made of nodes, also called vertices, and edges. Each edge joins two nodes. In a directed graph each edge goes from one node to another. In a…">
+<link rel="canonical" href="https://www.bodhy.io/learn/graph-algorithms/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Graph algorithms: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A graph is made of nodes, also called vertices, and edges. Each edge joins two nodes. In a directed graph each edge goes from one node to another. In a…">
+<meta property="og:url" content="https://www.bodhy.io/learn/graph-algorithms/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Graph algorithms</h1>
+<p><a class="go" href="/?ask=teach%20me%20Graph%20algorithms">Learn Graph algorithms with the tutor</a></p>
+<section>
+<h2>Task of a graph algorithm</h2>
+<p>A graph is made of nodes, also called vertices, and edges. Each edge joins two nodes.</p>
+<p>In a directed graph each edge goes from one node to another. In a weighted graph each edge has a number, its weight.</p>
+<p>A search starts at one node and visits every node that it can reach along the edges.</p>
+<p>Breadth first search visits the nearer nodes first. Depth first search follows one path as far as it can, then turns back.</p>
+<p>The weight of a path is the sum of the weights of its edges. A shortest path between two nodes has the least weight.</p>
+<p>A spanning tree of a connected graph is a tree made of edges of the graph. It contains every node of the graph.</p>
+<p>A minimum spanning tree is a spanning tree whose total weight is the least.</p>
+<p>Task of a graph algorithm means what the graph algorithm X finds. We write it as task(X).</p>
+<p>Here X is a graph algorithm, and the result is a task.</p>
+<h3>A worked example</h3>
+<p>Let X = Prim's algorithm.</p>
+<p>task(X) = a minimum spanning tree, grown from one node.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20task%20of%20a%20graph%20algorithm">Practise task of a graph algorithm</a></p>
+</section>
+<section>
+<h2>Helper structure of a graph algorithm</h2>
+<p>Helper structure of a graph algorithm means the data structure in which the usual form of graph algorithm X keeps its work. We write it as helper(X).</p>
+<p>Here X is a graph algorithm, and the result is a helper structure.</p>
+<h3>A worked example</h3>
+<p>Let X = Prim's algorithm.</p>
+<p>helper(X) = a priority queue.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20helper%20structure%20of%20a%20graph%20algorithm">Practise helper structure of a graph algorithm</a></p>
+</section>
+<section>
+<h2>Number of edges of a spanning tree</h2>
+<p>Number of edges of a spanning tree means the number of edges of a spanning tree of a connected graph with N nodes. We write it as tree edges(N).</p>
+<p>Here N is a number of nodes, and the result is a number.</p>
+<p>The formula is tree edges(N) = N − 1.</p>
+<h3>A worked example</h3>
+<p>Let N = 6.</p>
+<p>tree edges(N) = 5.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20edges%20of%20a%20spanning%20tree">Practise number of edges of a spanning tree</a></p>
+</section>
+<section>
+<h2>Largest number of edges of a simple graph</h2>
+<p>A simple graph has no edge from a node to itself, and at most one edge between two nodes.</p>
+<p>Largest number of edges of a simple graph means the largest number of edges of a simple undirected graph with N nodes, one for each pair of nodes. We write it as most edges(N).</p>
+<p>The formula is most edges(N) = N × (N − 1) / 2.</p>
+<p><a href="/?ask=quiz%20me%20on%20largest%20number%20of%20edges%20of%20a%20simple%20graph">Practise largest number of edges of a simple graph</a></p>
+</section>
+<section>
+<h2>Size of an adjacency matrix</h2>
+<p>The adjacency matrix of a graph has one row and one column for each node.</p>
+<p>The item in row U and column V is 1 when an edge goes from U to V. Otherwise it is 0.</p>
+<p>Size of an adjacency matrix means the number of items of the adjacency matrix of a graph with N nodes, which has N rows and N columns. We write it as matrix size(N).</p>
+<p>The formula is matrix size(N) = N².</p>
+<p><a href="/?ask=quiz%20me%20on%20size%20of%20an%20adjacency%20matrix">Practise size of an adjacency matrix</a></p>
+</section>
+<section>
+<h2>a spanning tree has no more edges than the largest simple graph on its nodes</h2>
+<p>Theorem: a spanning tree has no more edges than the largest simple graph on its nodes.</p>
+<p>tree edges(N) ≤ most edges(N)</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20spanning%20tree%20has%20no%20more%20edges%20than%20the%20largest%20simple%20graph%20on%20its%20nodes">Practise a spanning tree has no more edges than the largest simple graph on its nodes</a></p>
+</section>
+<section>
+<h2>Breadth first search uses a queue</h2>
+<p>Theorem: breadth first search uses a queue.</p>
+<p>X = breadth first search ⇒ helper(X) = a queue</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20breadth%20first%20search%20uses%20a%20queue">Practise breadth first search uses a queue</a></p>
+</section>
+<section>
+<h2>Breadth first search from node 0</h2>
+<p>Here is an algorithm for “breadth first search from node 0”:</p>
+<p>Let G be a list of 16 whole numbers from 0 to 1.
+Picture G as a graph.
+Let N be 4.
+Let Seen be the list [1, 0, 0, 0].
+Let Queue be the list [0].
+While the length of Queue is greater than 0:
+  Let U be item 0 of Queue.
+  Remove the first item of Queue.
+  Print U.
+  For each V from 0 to N minus 1:
+    If item (U times N plus V) of G is 1 and item V of Seen is 0:
+      Set item V of Seen to 1.
+      Append V to Queue.</p>
+<p>Breadth first search visits the start node, then its neighbours, then their new neighbours, level by level. G is a graph with the nodes 0 to 3, written as a list. Item 4 × U + V of G is 1 when there is an edge from U to V, and 0 when there is none.</p>
+<p>It takes G as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>Its answer is the list of the printed values, in order.</p>
+<p><a href="/?ask=quiz%20me%20on%20breadth%20first%20search%20from%20node%200">Practise breadth first search from node 0</a></p>
+</section>
+<section>
+<h2>Depth first search from node 0</h2>
+<p>Here is an algorithm for “depth first search from node 0”:</p>
+<p>Let G be a list of 16 whole numbers from 0 to 1.
+Picture G as a graph.
+Let N be 4.
+Let Seen be the list [0, 0, 0, 0].
+Let Stack be the list [0].
+While the length of Stack is greater than 0:
+  Let U be item (the length of Stack minus 1) of Stack.
+  Remove the last item of Stack.
+  If item U of Seen is 0:
+    Set item U of Seen to 1.
+    Print U.
+    For each I from 1 to N:
+      Let V be N minus I.
+      If item (U times N plus V) of G is 1 and item V of Seen is 0:
+        Append V to Stack.</p>
+<p>Depth first search goes on to a new neighbour as long as it can, and then turns back. G is a graph with the nodes 0 to 3, written as a list. Item 4 × U + V of G is 1 when there is an edge from U to V, and 0 when there is none.</p>
+<p><a href="/?ask=quiz%20me%20on%20depth%20first%20search%20from%20node%200">Practise depth first search from node 0</a></p>
+</section>
+<section>
+<h2>Dijkstra's algorithm for the shortest distances from node 0</h2>
+<p>Here is an algorithm for “Dijkstra's algorithm for the shortest distances from node 0”:</p>
+<p>Let G be a list of 16 whole numbers from 0 to 5.
+Picture G as a graph.
+Let N be 4.
+Let Dist be the list [0, 99, 99, 99].
+Let Done be the list [0, 0, 0, 0].
+For each Round from 1 to N:
+  Let U be minus 1.
+  For each V from 0 to N minus 1:
+    If item V of Done is 0 and item V of Dist is less than 99:
+      If U is minus 1 or item V of Dist is less than item U of Dist:
+        Set U to V.
+  If U is not minus 1:
+    Set item U of Done to 1.
+    For each V from 0 to N minus 1:
+      Let W be item (U times N plus V) of G.
+      If W is greater than 0 and item U of Dist plus W is less than item V of Dist:
+        Set item V of Dist to item U of Dist plus W.
+Give Dist as the answer.</p>
+<p>At each round the nearest node that is not done gets its final distance, and the distances of its neighbours are improved. G is a graph with the nodes 0 to 3, written as a list. Item 4 × U + V of G is the weight of the edge from U to V, and 0 means no edge. A distance of 99 means no path.</p>
+<p>The steps before the last line compute Dist. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20Dijkstra%27s%20algorithm%20for%20the%20shortest%20distances%20from%20node%200">Practise Dijkstra's algorithm for the shortest distances from node 0</a></p>
+</section>
+<section>
+<h2>Kruskal's algorithm for the total weight of a minimum spanning tree</h2>
+<p>Here is an algorithm for “Kruskal's algorithm for the total weight of a minimum spanning tree”:</p>
+<p>Let G be a list of 16 whole numbers from 0 to 5.
+Picture G as a graph.
+Let N be 4.
+For each U from 0 to N minus 1:
+  For each V from U plus 1 to N minus 1:
+    Set item V times N plus U of G to item (U times N plus V) of G.
+Let Part be the list [0, 1, 2, 3].
+Let Total be 0.
+For each Round from 1 to N minus 1:
+  Let Best be 99.
+  Let A be minus 1.
+  Let B be minus 1.
+  For each U from 0 to N minus 1:
+    For each V from U plus 1 to N minus 1:
+      Let W be item (U times N plus V) of G.
+      If W is greater than 0 and W is less than Best and item U of Part is not item V of Part:
+        Set Best to W.
+        Set A to U.
+        Set B to V.
+  If A is not minus 1:
+    Add Best to Total.
+    Let Old be item B of Part.
+    For each K from 0 to N minus 1:
+      If item K of Part is Old:
+        Set item K of Part to item A of Part.
+Give Total as the answer.</p>
+<p>At each round the cheapest edge that joins two separate parts is added, so no cycle is made. G is a graph with the nodes 0 to 3, written as a list. Item 4 × U + V of G is the weight of the edge between U and V, for U less than V, and 0 means no edge. When the graph is not connected, give the total weight of a minimum spanning forest.</p>
+<p>The steps before the last line compute Total. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20Kruskal%27s%20algorithm%20for%20the%20total%20weight%20of%20a%20minimum%20spanning%20tree">Practise Kruskal's algorithm for the total weight of a minimum spanning tree</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/gate-cs-algorithms/">GATE Computer Science Algorithms</a></li>
+<li><a href="/course/programming-dsa-trees-graphs/">Programming, algorithms and data structures Trees and graph algorithms</a></li>
+<li><a href="/course/placement-coding/">Campus placement (company tests) Coding round</a></li>
+<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

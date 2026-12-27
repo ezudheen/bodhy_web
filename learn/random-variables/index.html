@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discrete random variables: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A random variable gives a number to each outcome of an experiment. For example, X can be the number of heads when three coins are tossed.">
+<link rel="canonical" href="https://www.bodhy.io/learn/random-variables/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Discrete random variables: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A random variable gives a number to each outcome of an experiment. For example, X can be the number of heads when three coins are tossed.">
+<meta property="og:url" content="https://www.bodhy.io/learn/random-variables/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Discrete random variables</h1>
+<p><a class="go" href="/?ask=teach%20me%20Discrete%20random%20variables">Learn Discrete random variables with the tutor</a></p>
+<section>
+<h2>Expected value</h2>
+<p>A random variable gives a number to each outcome of an experiment.</p>
+<p>For example, X can be the number of heads when three coins are tossed.</p>
+<p>It is discrete when its possible values can be listed one by one.</p>
+<p>In this lesson, all outcomes of Ω are equally likely.</p>
+<p>A random variable is written as the list of its values, one for each outcome in order.</p>
+<p>The expected value is the mean of the values of X, each weighted by its probability.</p>
+<p>It is close to the average of X when the experiment is repeated many times.</p>
+<p>When all outcomes are equally likely, it is the plain average over the outcomes.</p>
+<p>The expected value need not be a value that X can take.</p>
+<p>Expected value means the average of the values of X, each weighted by its probability. We write it as E(X).</p>
+<p>Here X is a random variable, and the result is a number.</p>
+<p>For equally likely outcomes, E(X) = Σ_{i ∈ positions(X)} X[i] / len(X).</p>
+<p>Σ means “add up”: Σ_{x ∈ S} f adds the value of f for every element x of S.</p>
+<p>positions(D) is the set of positions of the values in the list D, counted from 0.</p>
+<p>D[i] is the part of D at position i, counting from 0.</p>
+<p>len(D) is the number of parts in D.</p>
+<h3>A worked example</h3>
+<p>Let Ω = {1, 2, 3, 4, 5, 6} and X = (4, 6, 2, 6, 0, 6).</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 352.0" width="680" height="352.0" role="img" aria-label="a random variable's values">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="352.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="646.0" y2="320.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="56.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="56.0" y="340.0" font-size="14" text-anchor="middle">0</text><text class="muted" fill="#374151" x="129.8" y="340.0" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="203.5" y="340.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="277.2" y="340.0" font-size="14" text-anchor="middle">3</text><text class="muted" fill="#374151" x="351.0" y="340.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="424.8" y="340.0" font-size="14" text-anchor="middle">5</text><text class="muted" fill="#374151" x="498.5" y="340.0" font-size="14" text-anchor="middle">6</text><text class="muted" fill="#374151" x="572.2" y="340.0" font-size="14" text-anchor="middle">7</text><text class="muted" fill="#374151" x="48.0" y="288.1" font-size="14" text-anchor="end">1</text><text class="muted" fill="#374151" x="48.0" y="251.2" font-size="14" text-anchor="end">2</text><text class="muted" fill="#374151" x="48.0" y="214.2" font-size="14" text-anchor="end">3</text><text class="muted" fill="#374151" x="48.0" y="177.3" font-size="14" text-anchor="end">4</text><text class="muted" fill="#374151" x="48.0" y="140.4" font-size="14" text-anchor="end">5</text><text class="muted" fill="#374151" x="48.0" y="103.5" font-size="14" text-anchor="end">6</text>
+<text class="ink" fill="#111827" x="642.0" y="310.0" font-size="16" text-anchor="end">outcome</text>
+<text class="ink" fill="#111827" x="66.0" y="94.0" font-size="16" text-anchor="start">X</text>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M100.2 320.0 L159.2 320.0 L159.2 172.3 L100.2 172.3 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M100.2 320.0 L159.2 320.0 L159.2 172.3 L100.2 172.3 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M174.0 320.0 L233.0 320.0 L233.0 98.5 L174.0 98.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M174.0 320.0 L233.0 320.0 L233.0 98.5 L174.0 98.5 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M247.8 320.0 L306.8 320.0 L306.8 246.2 L247.8 246.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M247.8 320.0 L306.8 320.0 L306.8 246.2 L247.8 246.2 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M321.5 320.0 L380.5 320.0 L380.5 98.5 L321.5 98.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M321.5 320.0 L380.5 320.0 L380.5 98.5 L321.5 98.5 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M395.2 320.0 L454.2 320.0 L454.2 320.0 L395.2 320.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M395.2 320.0 L454.2 320.0 L454.2 320.0 L395.2 320.0 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M469.0 320.0 L528.0 320.0 L528.0 98.5 L469.0 98.5 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M469.0 320.0 L528.0 320.0 L528.0 98.5 L469.0 98.5 Z"/>
+<path class="s1" fill="none" stroke="#7c3aed" stroke-width="3.5" stroke-dasharray="8 6" d="M85.5 172.3 L542.8 172.3"/>
+<text class="t1 halo" fill="#6d28d9" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="314.1" y="162.3" font-size="18.0" text-anchor="middle">E[X] = ?</text>
+</svg>
+</figure>
+<p>The picture shows the value of the random variable at each outcome, as bars. The shaded area is the value of X at an outcome. The dashed line marked E is the expected value.</p>
+<p>E(X) = 4.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20expected%20value">Practise expected value</a></p>
+</section>
+<section>
+<h2>Probability of a value</h2>
+<p>The event X = k contains the outcomes at which X has the value k.</p>
+<p>The probabilities of all the values of X form its distribution.</p>
+<p>They add up to 1.</p>
+<p>Probability of a value means the probability of the event that X takes the value k. We write it as P(X = k).</p>
+<p>Here X is a random variable and k is a score, and the result is a number.</p>
+<p>For equally likely outcomes, P(X = k) = |{i ∈ positions(X) : X[i] = k}| / len(X).</p>
+<p>|{x ∈ S : P}| is the number of elements x of S for which P holds.</p>
+<h3>A worked example</h3>
+<p>Let Ω = {1, 2, 3, 4, 5, 6}, X = (4, 6, 2, 6, 0, 6) and k = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 353.4" width="680" height="353.4" role="img" aria-label="a random variable's values">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="353.4"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="284.6" x2="646.0" y2="284.6" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="56.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="56.0" y="304.6" font-size="14" text-anchor="middle">0</text><text class="muted" fill="#374151" x="129.8" y="304.6" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="203.5" y="304.6" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="277.2" y="304.6" font-size="14" text-anchor="middle">3</text><text class="muted" fill="#374151" x="351.0" y="304.6" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="424.8" y="304.6" font-size="14" text-anchor="middle">5</text><text class="muted" fill="#374151" x="498.5" y="304.6" font-size="14" text-anchor="middle">6</text><text class="muted" fill="#374151" x="572.2" y="304.6" font-size="14" text-anchor="middle">7</text><text class="muted" fill="#374151" x="48.0" y="321.0" font-size="14" text-anchor="end">-1</text><text class="muted" fill="#374151" x="48.0" y="258.3" font-size="14" text-anchor="end">1</text><text class="muted" fill="#374151" x="48.0" y="226.9" font-size="14" text-anchor="end">2</text><text class="muted" fill="#374151" x="48.0" y="195.6" font-size="14" text-anchor="end">3</text><text class="muted" fill="#374151" x="48.0" y="164.2" font-size="14" text-anchor="end">4</text><text class="muted" fill="#374151" x="48.0" y="132.9" font-size="14" text-anchor="end">5</text><text class="muted" fill="#374151" x="48.0" y="101.6" font-size="14" text-anchor="end">6</text>
+<text class="ink" fill="#111827" x="642.0" y="274.6" font-size="16" text-anchor="end">outcome</text>
+<text class="ink" fill="#111827" x="66.0" y="94.0" font-size="16" text-anchor="start">X</text>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M100.2 284.6 L159.2 284.6 L159.2 159.2 L100.2 159.2 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M100.2 284.6 L159.2 284.6 L159.2 159.2 L100.2 159.2 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M174.0 284.6 L233.0 284.6 L233.0 96.6 L174.0 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M174.0 284.6 L233.0 284.6 L233.0 96.6 L174.0 96.6 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M247.8 284.6 L306.8 284.6 L306.8 221.9 L247.8 221.9 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M247.8 284.6 L306.8 284.6 L306.8 221.9 L247.8 221.9 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M321.5 284.6 L380.5 284.6 L380.5 96.6 L321.5 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M321.5 284.6 L380.5 284.6 L380.5 96.6 L321.5 96.6 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M395.2 284.6 L454.2 284.6 L454.2 284.6 L395.2 284.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M395.2 284.6 L454.2 284.6 L454.2 284.6 L395.2 284.6 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M469.0 284.6 L528.0 284.6 L528.0 96.6 L469.0 96.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M469.0 284.6 L528.0 284.6 L528.0 96.6 L469.0 96.6 Z"/>
+<path class="s1" fill="none" stroke="#7c3aed" stroke-width="3.5" stroke-dasharray="8 6" d="M85.5 159.2 L542.8 159.2"/>
+<text class="t1 halo" fill="#6d28d9" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="314.1" y="149.2" font-size="18.0" text-anchor="middle">E[X] = ?</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="277.2" y="327.4" font-size="18.0" text-anchor="middle">P(X = ?</text>
+</svg>
+</figure>
+<p>The picture shows the value of the random variable at each outcome, as bars. The shaded area is the value of X at an outcome. The dashed line marked E is the expected value. X is a random variable.</p>
+<p>P(X = k) = 0.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20probability%20of%20a%20value">Practise probability of a value</a></p>
+</section>
+<section>
+<h2>Sum of random variables</h2>
+<p>Sum of random variables means the sum of two random variables, taken outcome by outcome. We write it as X + Y.</p>
+<p>Here X and Y are random variables, and the result is a random variable.</p>
+<p>The rule is X + Y = (X[i] + Y[i] for i ∈ positions(X)).</p>
+<p>(f for i ∈ S) is the tuple of the values of f, one for each i in S, in order.</p>
+<h3>A worked example</h3>
+<p>Let Ω = {1, 2, 3, 4, 5, 6}, X = (4, 6, 2, 6, 0, 6) and Y = (1, 4, 4, 0, 2, 0).</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 352.0" width="680" height="352.0" role="img" aria-label="adding two random variables">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="352.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="646.0" y2="320.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="56.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="56.0" y="340.0" font-size="14" text-anchor="middle">0</text><text class="muted" fill="#374151" x="140.3" y="340.0" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="224.6" y="340.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="308.9" y="340.0" font-size="14" text-anchor="middle">3</text><text class="muted" fill="#374151" x="393.1" y="340.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="477.4" y="340.0" font-size="14" text-anchor="middle">5</text><text class="muted" fill="#374151" x="561.7" y="340.0" font-size="14" text-anchor="middle">6</text><text class="muted" fill="#374151" x="48.0" y="280.6" font-size="14" text-anchor="end">2</text><text class="muted" fill="#374151" x="48.0" y="236.1" font-size="14" text-anchor="end">4</text><text class="muted" fill="#374151" x="48.0" y="191.7" font-size="14" text-anchor="end">6</text><text class="muted" fill="#374151" x="48.0" y="147.2" font-size="14" text-anchor="end">8</text>
+<text class="ink" fill="#111827" x="642.0" y="310.0" font-size="16" text-anchor="end">outcome</text>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M106.6 320.0 L174.0 320.0 L174.0 231.1 L106.6 231.1 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M106.6 320.0 L174.0 320.0 L174.0 231.1 L106.6 231.1 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M190.9 320.0 L258.3 320.0 L258.3 186.7 L190.9 186.7 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M190.9 320.0 L258.3 320.0 L258.3 186.7 L190.9 186.7 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M275.1 320.0 L342.6 320.0 L342.6 275.6 L275.1 275.6 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M275.1 320.0 L342.6 320.0 L342.6 275.6 L275.1 275.6 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M359.4 320.0 L426.9 320.0 L426.9 186.7 L359.4 186.7 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M359.4 320.0 L426.9 320.0 L426.9 186.7 L359.4 186.7 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M443.7 320.0 L511.1 320.0 L511.1 320.0 L443.7 320.0 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M443.7 320.0 L511.1 320.0 L511.1 320.0 L443.7 320.0 Z"/>
+<path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M528.0 320.0 L595.4 320.0 L595.4 186.7 L528.0 186.7 Z"/>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M528.0 320.0 L595.4 320.0 L595.4 186.7 L528.0 186.7 Z"/>
+<path fill="#b91c1c" fill-opacity="0.16" stroke="none" d="M106.6 231.1 L174.0 231.1 L174.0 208.9 L106.6 208.9 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M106.6 231.1 L174.0 231.1 L174.0 208.9 L106.6 208.9 Z"/>
+<path fill="#b91c1c" fill-opacity="0.16" stroke="none" d="M190.9 186.7 L258.3 186.7 L258.3 97.8 L190.9 97.8 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M190.9 186.7 L258.3 186.7 L258.3 97.8 L190.9 97.8 Z"/>
+<path fill="#b91c1c" fill-opacity="0.16" stroke="none" d="M275.1 275.6 L342.6 275.6 L342.6 186.7 L275.1 186.7 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M275.1 275.6 L342.6 275.6 L342.6 186.7 L275.1 186.7 Z"/>
+<path fill="#b91c1c" fill-opacity="0.16" stroke="none" d="M359.4 186.7 L426.9 186.7 L426.9 186.7 L359.4 186.7 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M359.4 186.7 L426.9 186.7 L426.9 186.7 L359.4 186.7 Z"/>
+<path fill="#b91c1c" fill-opacity="0.16" stroke="none" d="M443.7 320.0 L511.1 320.0 L511.1 275.6 L443.7 275.6 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M443.7 320.0 L511.1 320.0 L511.1 275.6 L443.7 275.6 Z"/>
+<path fill="#b91c1c" fill-opacity="0.16" stroke="none" d="M528.0 186.7 L595.4 186.7 L595.4 186.7 L528.0 186.7 Z"/>
+<path class="s7" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linejoin="round" d="M528.0 186.7 L595.4 186.7 L595.4 186.7 L528.0 186.7 Z"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="308.9" y="87.8" font-size="18.0" text-anchor="middle">E[X + Y] = ?</text>
+</svg>
+</figure>
+<p>The picture shows two random variables and their sum, added outcome by outcome. One shaded area is the value of X at an outcome. Another shaded area is the value of Y added on top. S is the sum of random variables.</p>
+<p>X + Y = (5, 10, 6, 6, 2, 6).</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20sum%20of%20random%20variables">Practise sum of random variables</a></p>
+</section>
+<section>
+<h2>Linearity of expectation</h2>
+<p>The rule holds for any two random variables that have expected values.</p>
+<p>They need not be independent.</p>
+<p>Theorem: linearity of expectation.</p>
+<p>E(X + Y) = E(X) + E(Y)</p>
+<p><a href="/?ask=quiz%20me%20on%20linearity%20of%20expectation">Practise linearity of expectation</a></p>
+</section>
+<section>
+<h2>a variable that is never smaller has a mean that is no smaller</h2>
+<p>Theorem: a variable that is never smaller has a mean that is no smaller.</p>
+<p>(∀i ∈ positions(X): X[i] ≤ Y[i]) ⇒ E(X) ≤ E(Y)</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>∀ means “for every”: ∀x ∈ S: P says that P holds for every element x of S.</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20variable%20that%20is%20never%20smaller%20has%20a%20mean%20that%20is%20no%20smaller">Practise a variable that is never smaller has a mean that is no smaller</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
+<li><a href="/course/cambridge-grade-11/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 11 (AS Level)</a></li>
+<li><a href="/course/ib-grade-11/">IB (PYP, MYP, DP) Grade 11 (DP 1)</a></li>
+<li><a href="/course/ib-grade-12/">IB (PYP, MYP, DP) Grade 12 (DP 2)</a></li>
+<li><a href="/course/kerala-class-12/">Kerala State (SCERT) Plus Two (Class 12)</a></li>
+<li><a href="/course/jee-main-class-12-portion/">JEE Main Class 12 portion</a></li>
+<li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
+<li><a href="/course/gate-cs-engineering-mathematics/">GATE Computer Science Engineering mathematics</a></li>
+<li><a href="/course/ktu-btech-cse-mathematics/">KTU B.Tech Computer Science and Engineering Mathematics for computing</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

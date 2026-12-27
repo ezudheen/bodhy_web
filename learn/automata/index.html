@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finite automata: checking multiples of 3: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A finite automaton is a simple model of a computer. It is always in one of a fixed number of states. It begins in the start state and reads a word one symbol…">
+<link rel="canonical" href="https://www.bodhy.io/learn/automata/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Finite automata: checking multiples of 3: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A finite automaton is a simple model of a computer. It is always in one of a fixed number of states. It begins in the start state and reads a word one symbol…">
+<meta property="og:url" content="https://www.bodhy.io/learn/automata/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Finite automata: checking multiples of 3</h1>
+<p><a class="go" href="/?ask=teach%20me%20Finite%20automata%3A%20checking%20multiples%20of%203">Learn Finite automata: checking multiples of 3 with the tutor</a></p>
+<section>
+<h2>Next state of the automaton</h2>
+<p>A finite automaton is a simple model of a computer. It is always in one of a fixed number of states.</p>
+<p>It begins in the start state and reads a word one symbol at a time.</p>
+<p>Some of its states are accepting states. The automaton accepts the word when it ends in one of them.</p>
+<p>A deterministic finite automaton has five parts: states, an alphabet, a transition function, a start state and accepting states.</p>
+<p>The transition function δ gives exactly one next state for each state and each symbol.</p>
+<p>The automaton of this lesson reads a number written in binary, and accepts the multiples of 3.</p>
+<p>Its states are 0, 1 and 2. State 0 is both the start state and the accepting state.</p>
+<p>Its state is always the remainder when the number read so far is divided by 3.</p>
+<p>Next state of the automaton means the state the automaton moves to from state X when it reads the bit Y. We write it as δ(X, Y).</p>
+<p>Here X is a state and Y is a bit, and the result is a state.</p>
+<p>For the automaton for multiples of 3, δ(X, Y) = (2X + Y) mod 3.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let X = 0 and Y = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="the remainder-mod-3 automaton">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
+<defs><marker id="fa-muted" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="muted" fill="#374151" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="200.0" cy="225.2" r="22.0"/><circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="200.0" cy="225.2" r="17.0"/><text class="ink" fill="#111827" x="200.0" y="231.2" font-size="17" text-anchor="middle">0</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="381.5" cy="225.2" r="22.0"/><text class="t4" fill="#9a3412" x="381.5" y="231.2" font-size="17" text-anchor="middle">1</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="563.0" cy="225.2" r="22.0"/><text class="ink" fill="#111827" x="563.0" y="231.2" font-size="17" text-anchor="middle">2</text>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" marker-end="url(#fa-muted)" d="M75.6 225.2 L161.1 225.2"/>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="118.3" y="215.2" font-size="18.0" text-anchor="middle">start</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M189.0 206.5 C169.2 163.6 230.8 163.6 211.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="200.0" y="164.6" font-size="16.0" text-anchor="middle">0</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M222.0 225.2 Q289.7 243.2 357.5 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="289.7" y="252.8" font-size="16.0" text-anchor="middle">1</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M359.5 225.2 Q291.7 207.2 224.0 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="291.7" y="208.8" font-size="16.0" text-anchor="middle">1</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M403.5 225.2 Q471.2 243.2 539.0 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="471.2" y="252.8" font-size="16.0" text-anchor="middle">0</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M541.0 225.2 Q473.2 207.2 405.5 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="473.2" y="208.8" font-size="16.0" text-anchor="middle">0</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M552.0 206.5 C532.2 163.6 593.8 163.6 574.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="563.0" y="164.6" font-size="16.0" text-anchor="middle">1</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="381.5" y="314.4" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows the automaton, with its states as circles and its moves as arrows, and the state each bit leads to. Y is a bit.</p>
+<p>δ(X, Y) = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20next%20state%20of%20the%20automaton">Practise next state of the automaton</a></p>
+</section>
+<section>
+<h2>State after four bits</h2>
+<p>State after four bits means the state the automaton reaches from state 0 after it reads the bits Z, Y, W and V. We write it as final state(Z, Y, W, V).</p>
+<p>Here Z, Y, W and V are bits, and the result is a state.</p>
+<p>For the automaton for multiples of 3, final state(Z, Y, W, V) = δ(δ(δ(δ(0, Z), Y), W), V).</p>
+<h3>A worked example</h3>
+<p>Let Z = 0, Y = 0, W = 0 and V = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="the remainder-mod-3 automaton">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
+<defs><marker id="fa-muted" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="muted" fill="#374151" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="200.0" cy="225.2" r="22.0"/><circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="200.0" cy="225.2" r="17.0"/><text class="ink" fill="#111827" x="200.0" y="231.2" font-size="17" text-anchor="middle">0</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="381.5" cy="225.2" r="22.0"/><text class="t4" fill="#9a3412" x="381.5" y="231.2" font-size="17" text-anchor="middle">1</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="563.0" cy="225.2" r="22.0"/><text class="ink" fill="#111827" x="563.0" y="231.2" font-size="17" text-anchor="middle">2</text>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" marker-end="url(#fa-muted)" d="M75.6 225.2 L161.1 225.2"/>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="118.3" y="215.2" font-size="18.0" text-anchor="middle">start</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M189.0 206.5 C169.2 163.6 230.8 163.6 211.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="200.0" y="164.6" font-size="16.0" text-anchor="middle">0</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M222.0 225.2 Q289.7 243.2 357.5 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="289.7" y="252.8" font-size="16.0" text-anchor="middle">1</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M359.5 225.2 Q291.7 207.2 224.0 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="291.7" y="208.8" font-size="16.0" text-anchor="middle">1</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M403.5 225.2 Q471.2 243.2 539.0 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="471.2" y="252.8" font-size="16.0" text-anchor="middle">0</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M541.0 225.2 Q473.2 207.2 405.5 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="473.2" y="208.8" font-size="16.0" text-anchor="middle">0</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M552.0 206.5 C532.2 163.6 593.8 163.6 574.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="563.0" y="164.6" font-size="16.0" text-anchor="middle">1</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="381.5" y="314.4" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows the automaton, with its states as circles and its moves as arrows, and the state each bit leads to. Y is a bit.</p>
+<p>final state(Z, Y, W, V) = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20state%20after%20four%20bits">Practise state after four bits</a></p>
+</section>
+<section>
+<h2>Acceptance of four bits</h2>
+<p>Acceptance of four bits means whether the automaton ends in its accepting state, state 0, after it reads the bits Z, Y, W and V. We write it as accepts(Z, Y, W, V).</p>
+<p>Here Z, Y, W and V are bits. The answer is true or false.</p>
+<p>For the automaton for multiples of 3, accepts(Z, Y, W, V) ⇔ final state(Z, Y, W, V) = 0.</p>
+<h3>A worked example</h3>
+<p>Let Z = 0, Y = 0, W = 0 and V = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="the remainder-mod-3 automaton">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
+<defs><marker id="fa-muted" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="muted" fill="#374151" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="200.0" cy="225.2" r="22.0"/><circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="200.0" cy="225.2" r="17.0"/><text class="ink" fill="#111827" x="200.0" y="231.2" font-size="17" text-anchor="middle">0</text>
+<circle class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="#ffffff" cx="381.5" cy="225.2" r="22.0"/><text class="t4" fill="#9a3412" x="381.5" y="231.2" font-size="17" text-anchor="middle">1</text>
+<circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="563.0" cy="225.2" r="22.0"/><text class="ink" fill="#111827" x="563.0" y="231.2" font-size="17" text-anchor="middle">2</text>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" marker-end="url(#fa-muted)" d="M75.6 225.2 L161.1 225.2"/>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="118.3" y="215.2" font-size="18.0" text-anchor="middle">start</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M189.0 206.5 C169.2 163.6 230.8 163.6 211.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="200.0" y="164.6" font-size="16.0" text-anchor="middle">0</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M222.0 225.2 Q289.7 243.2 357.5 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="289.7" y="252.8" font-size="16.0" text-anchor="middle">1</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M359.5 225.2 Q291.7 207.2 224.0 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="291.7" y="208.8" font-size="16.0" text-anchor="middle">1</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M403.5 225.2 Q471.2 243.2 539.0 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="471.2" y="252.8" font-size="16.0" text-anchor="middle">0</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M541.0 225.2 Q473.2 207.2 405.5 225.2"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="473.2" y="208.8" font-size="16.0" text-anchor="middle">0</text>
+<path class="s0" fill="none" stroke="#111827" stroke-width="2.5" marker-end="url(#fa-ink)" d="M552.0 206.5 C532.2 163.6 593.8 163.6 574.0 205.4"/>
+<text class="ink halo" fill="#111827" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="563.0" y="164.6" font-size="16.0" text-anchor="middle">1</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="381.5" y="314.4" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows the automaton, with its states as circles and its moves as arrows, and the state each bit leads to. Y is a bit.</p>
+<p>accepts(Z, Y, W, V) is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20acceptance%20of%20four%20bits">Practise acceptance of four bits</a></p>
+</section>
+<section>
+<h2>The final state is the remainder on division by 3</h2>
+<p>Theorem: the final state is the remainder on division by 3.</p>
+<p>final state(Z, Y, W, V) = (8Z + 4Y + 2W + V) mod 3</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20final%20state%20is%20the%20remainder%20on%20division%20by%203">Practise the final state is the remainder on division by 3</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/gate-cs-theory-of-computation/">GATE Computer Science Theory of computation</a></li>
+<li><a href="/course/ktu-btech-cse-theory-of-computation/">KTU B.Tech Computer Science and Engineering Formal languages and automata theory</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

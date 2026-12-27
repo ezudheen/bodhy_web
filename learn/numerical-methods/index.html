@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Numerical methods: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A numerical method finds an approximate value by simple arithmetic, done step by step. It is used when the exact value is hard or impossible to find.">
+<link rel="canonical" href="https://www.bodhy.io/learn/numerical-methods/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Numerical methods: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A numerical method finds an approximate value by simple arithmetic, done step by step. It is used when the exact value is hard or impossible to find.">
+<meta property="og:url" content="https://www.bodhy.io/learn/numerical-methods/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Numerical methods</h1>
+<p><a class="go" href="/?ask=teach%20me%20Numerical%20methods">Learn Numerical methods with the tutor</a></p>
+<section>
+<h2>Width after bisection</h2>
+<p>A numerical method finds an approximate value by simple arithmetic, done step by step.</p>
+<p>It is used when the exact value is hard or impossible to find.</p>
+<p>More steps or smaller steps usually bring the value closer to the exact one.</p>
+<p>A root of a function is a value of x at which the function is 0.</p>
+<p>A continuous function that is negative at one end of an interval and positive at the other has a root inside it.</p>
+<p>Bisection takes the midpoint and keeps the half in which the sign changes. So each step halves the interval that holds the root.</p>
+<p>Width after bisection means the width of an interval of width W after N bisection steps, each of which halves it. We write it as width(W, N).</p>
+<p>Here W is an interval width and N is a number of steps, and the result is a number.</p>
+<p>The formula is width(W, N) = W / 2^N.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let W = 5 and N = 0.</p>
+<p>width(W, N) = 5.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20width%20after%20bisection">Practise width after bisection</a></p>
+</section>
+<section>
+<h2>Newton step for a square root</h2>
+<p>Newton's method finds a root of a function from a guess near it.</p>
+<p>It draws the tangent line to the curve at the guess. The next guess is the place where this line meets the x-axis.</p>
+<p>The square root of C is the positive root of x² − C. The next guess is then the mean of X and C / X.</p>
+<p>Newton step for a square root means the next guess of Newton's method for the square root of C, from the guess X. We write it as next guess(X, C).</p>
+<p>Here X is a guess and C is a number under the root, and the result is a number.</p>
+<p>For the equation x² − C = 0, next guess(X, C) = X − (X² − C) / (2X).</p>
+<h3>A worked example</h3>
+<p>Let X = 5 and C = 8.</p>
+<p>next guess(X, C) = 33/10.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20Newton%20step%20for%20a%20square%20root">Practise Newton step for a square root</a></p>
+</section>
+<section>
+<h2>Trapezoid rule for the area under a parabola</h2>
+<p>The trapezoid rule finds an approximate area under a curve.</p>
+<p>It cuts the area into strips of equal width. Straight lines join the points of the curve at the edges of the strips.</p>
+<p>Each strip is then a trapezoid. The rule adds the areas of these trapezoids.</p>
+<p>Here the curve is the parabola y = x² from 0 to 1, and its exact area is 1/3.</p>
+<p>The formula shows the exact area plus the error of the rule, which becomes smaller as N grows.</p>
+<p>Trapezoid rule for the area under a parabola means the area that the trapezoid rule with N equal strips gives under the parabola from 0 to 1. We write it as trapezoid area(N).</p>
+<p>Here N is a number of strips, and the result is a number.</p>
+<p>For the curve y = x² from 0 to 1, trapezoid area(N) = 1 / 3 + 1 / (6N²).</p>
+<h3>A worked example</h3>
+<p>Let N = 5.</p>
+<p>trapezoid area(N) = 17/50.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20trapezoid%20rule%20for%20the%20area%20under%20a%20parabola">Practise trapezoid rule for the area under a parabola</a></p>
+</section>
+<section>
+<h2>Euler step for exponential growth</h2>
+<p>A differential equation gives the slope of an unknown curve at each of its points.</p>
+<p>Euler's method starts at a known point and moves a small step along the line with that slope.</p>
+<p>The next value is the current value plus the step times the slope.</p>
+<p>Euler step for exponential growth means the next value of Euler's method from the value Y, for a curve whose slope equals its height, with K steps for one unit. We write it as next Y(Y, K).</p>
+<p>Here Y is a current value and K is a number of steps for one unit, and the result is a number.</p>
+<p>For the equation y' = y and a step of 1/K, next Y(Y, K) = Y + Y / K.</p>
+<p><a href="/?ask=quiz%20me%20on%20Euler%20step%20for%20exponential%20growth">Practise Euler step for exponential growth</a></p>
+</section>
+<section>
+<h2>Bisection never widens the interval</h2>
+<p>Theorem: bisection never widens the interval.</p>
+<p>width(W, N) ≤ W</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20bisection%20never%20widens%20the%20interval">Practise bisection never widens the interval</a></p>
+</section>
+<section>
+<h2>The trapezoid rule gives more than the true area under the graph of the square</h2>
+<p>Theorem: the trapezoid rule gives more than the true area under the graph of the square.</p>
+<p>trapezoid area(N) &gt; 1 / 3</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20trapezoid%20rule%20gives%20more%20than%20the%20true%20area%20under%20the%20graph%20of%20the%20square">Practise the trapezoid rule gives more than the true area under the graph of the square</a></p>
+</section>
+<section>
+<h2>The bisection method for the square root of C in N steps</h2>
+<p>Here is an algorithm for “the bisection method for the square root of C in N steps”:</p>
+<p>Let C be a whole number from 2 to 20.
+Let N be a whole number from 1 to 4.
+Let Lo be 0.
+Let Hi be C.
+Let Mid be 0.
+For each I from 1 to N:
+  Set Mid to (Lo plus Hi) over 2.
+  If Mid times Mid is less than C:
+    Set Lo to Mid.
+  Otherwise:
+    Set Hi to Mid.
+Give Mid as the answer.</p>
+<p>The square root of C lies between 0 and C. Each step takes the midpoint and keeps the half that holds the root. The result is the last midpoint.</p>
+<p>It takes C and N as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute Mid. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20bisection%20method%20for%20the%20square%20root%20of%20C%20in%20N%20steps">Practise the bisection method for the square root of C in N steps</a></p>
+</section>
+<section>
+<h2>Newton's method for the square root of C in N steps</h2>
+<p>Here is an algorithm for “Newton's method for the square root of C in N steps”:</p>
+<p>Let C be a whole number from 2 to 20.
+Let N be a whole number from 1 to 2.
+Let X be C.
+For each I from 1 to N:
+  Set X to (X plus C over X) over 2.
+Give X as the answer.</p>
+<p>The first guess is C. Each step replaces the guess X by the mean of X and C over X. The result is close to the square root of C.</p>
+<p>The steps before the last line compute X. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20Newton%27s%20method%20for%20the%20square%20root%20of%20C%20in%20N%20steps">Practise Newton's method for the square root of C in N steps</a></p>
+</section>
+<section>
+<h2>The trapezoid rule for the area under y = x² from 0 to B</h2>
+<p>Here is an algorithm for “the trapezoid rule for the area under y = x² from 0 to B”:</p>
+<p>Let B be a whole number from 1 to 4.
+Let N be a whole number from 1 to 4.
+Let H be B over N.
+Let S be 0.
+For each I from 0 to N:
+  Let X be I times H.
+  If I is 0 or I is N:
+    Add X times X over 2 to S.
+  Otherwise:
+    Add X times X to S.
+Give S times H as the answer.</p>
+<p>The area is cut into N strips of width H. The two end heights count half, and every other height counts once. The result is close to the exact area.</p>
+<p>It takes B and N as its inputs, given in the first lines.</p>
+<p>Its answer is S times H.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20trapezoid%20rule%20for%20the%20area%20under%20y%20%3D%20x%C2%B2%20from%200%20to%20B">Practise the trapezoid rule for the area under y = x² from 0 to B</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/ktu-btech-cse-programme-electives/">KTU B.Tech Computer Science and Engineering Programme electives</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cryptography: first ideas: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Cryptography is the study of keeping information safe from people who must not read or change it. Encryption turns a plain message into a secret one with a…">
+<link rel="canonical" href="https://www.bodhy.io/learn/cryptography/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Cryptography: first ideas: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Cryptography is the study of keeping information safe from people who must not read or change it. Encryption turns a plain message into a secret one with a…">
+<meta property="og:url" content="https://www.bodhy.io/learn/cryptography/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Cryptography: first ideas</h1>
+<p><a class="go" href="/?ask=teach%20me%20Cryptography%3A%20first%20ideas">Learn Cryptography: first ideas with the tutor</a></p>
+<section>
+<h2>Caesar encryption</h2>
+<p>Cryptography is the study of keeping information safe from people who must not read or change it.</p>
+<p>Encryption turns a plain message into a secret one with a key. Decryption turns the secret message back into the plain one.</p>
+<p>The Caesar cipher replaces each letter by the letter a fixed number of places further on in the alphabet. This number is the key.</p>
+<p>After Z the alphabet begins again at A. The letters are numbered from 0 to 25, so that the key can be added.</p>
+<p>The cipher is easy to break, because there are only 25 keys to try.</p>
+<p>Caesar encryption means the letter that is k places after letter X in the alphabet, where A follows Z. We write it as cipher letter(X, k).</p>
+<p>Here X is a letter number and k is a shift, and the result is a number.</p>
+<p>For the 26 letters of the English alphabet, cipher letter(X, k) = (X + k) mod 26.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let X = 16 and k = 16.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 196.7" width="680" height="196.7" role="img" aria-label="a Caesar shift">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="196.7"/>
+<defs><marker id="fa-result" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="t4" fill="#9a3412" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="47.8" y="105.6" font-size="14.0" text-anchor="middle">0</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="70.8" y="105.6" font-size="14.0" text-anchor="middle">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="93.8" y="105.6" font-size="14.0" text-anchor="middle">2</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="116.8" y="105.6" font-size="14.0" text-anchor="middle">3</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="139.8" y="105.6" font-size="14.0" text-anchor="middle">4</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="162.8" y="105.6" font-size="14.0" text-anchor="middle">5</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="185.8" y="105.6" font-size="14.0" text-anchor="middle">6</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="208.9" y="105.6" font-size="14.0" text-anchor="middle">7</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="231.9" y="105.6" font-size="14.0" text-anchor="middle">8</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="254.9" y="105.6" font-size="14.0" text-anchor="middle">9</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="277.9" y="105.6" font-size="14.0" text-anchor="middle">10</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="300.9" y="105.6" font-size="14.0" text-anchor="middle">11</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="323.9" y="105.6" font-size="14.0" text-anchor="middle">12</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="346.9" y="105.6" font-size="14.0" text-anchor="middle">13</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="369.9" y="105.6" font-size="14.0" text-anchor="middle">14</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="392.9" y="105.6" font-size="14.0" text-anchor="middle">15</text>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="415.9" y="105.6" font-size="14.0" text-anchor="middle">16</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="438.9" y="105.6" font-size="14.0" text-anchor="middle">17</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="461.9" y="105.6" font-size="14.0" text-anchor="middle">18</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="484.9" y="105.6" font-size="14.0" text-anchor="middle">19</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="508.0" y="105.6" font-size="14.0" text-anchor="middle">20</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="531.0" y="105.6" font-size="14.0" text-anchor="middle">21</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="554.0" y="105.6" font-size="14.0" text-anchor="middle">22</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="577.0" y="105.6" font-size="14.0" text-anchor="middle">23</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="600.0" y="105.6" font-size="14.0" text-anchor="middle">24</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="623.0" y="105.6" font-size="14.0" text-anchor="middle">25</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="47.8" y="137.8" font-size="14.0" text-anchor="middle">16</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="70.8" y="137.8" font-size="14.0" text-anchor="middle">17</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="93.8" y="137.8" font-size="14.0" text-anchor="middle">18</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="116.8" y="137.8" font-size="14.0" text-anchor="middle">19</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="139.8" y="137.8" font-size="14.0" text-anchor="middle">20</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="162.8" y="137.8" font-size="14.0" text-anchor="middle">21</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="185.8" y="137.8" font-size="14.0" text-anchor="middle">22</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="208.9" y="137.8" font-size="14.0" text-anchor="middle">23</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="231.9" y="137.8" font-size="14.0" text-anchor="middle">24</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="254.9" y="137.8" font-size="14.0" text-anchor="middle">25</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="277.9" y="137.8" font-size="14.0" text-anchor="middle">0</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="300.9" y="137.8" font-size="14.0" text-anchor="middle">1</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="323.9" y="137.8" font-size="14.0" text-anchor="middle">2</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="346.9" y="137.8" font-size="14.0" text-anchor="middle">3</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="369.9" y="137.8" font-size="14.0" text-anchor="middle">4</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="392.9" y="137.8" font-size="14.0" text-anchor="middle">5</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="415.9" y="137.8" font-size="14.0" text-anchor="middle">6</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="438.9" y="137.8" font-size="14.0" text-anchor="middle">7</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="461.9" y="137.8" font-size="14.0" text-anchor="middle">8</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="484.9" y="137.8" font-size="14.0" text-anchor="middle">9</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="508.0" y="137.8" font-size="14.0" text-anchor="middle">10</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="531.0" y="137.8" font-size="14.0" text-anchor="middle">11</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="554.0" y="137.8" font-size="14.0" text-anchor="middle">12</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="577.0" y="137.8" font-size="14.0" text-anchor="middle">13</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="600.0" y="137.8" font-size="14.0" text-anchor="middle">14</text>
+<text class="muted halo" fill="#374151" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="623.0" y="137.8" font-size="14.0" text-anchor="middle">15</text>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#fa-result)" d="M415.9 106.5 L415.9 127.2"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="415.9" y="84.8" font-size="18.0" text-anchor="middle">+16</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="346.9" y="170.7" font-size="18.0" text-anchor="middle">?</text>
+</svg>
+</figure>
+<p>The picture shows the letter numbers in the upper row, and under each one the number 16 places further on. The arrow marked k is a shift. X is a letter number.</p>
+<p>cipher letter(X, k) = 6.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20Caesar%20encryption">Practise Caesar encryption</a></p>
+</section>
+<section>
+<h2>Caesar decryption</h2>
+<p>Caesar decryption means the letter that is k places before letter Y in the alphabet, where Z comes before A. We write it as plain letter(Y, k).</p>
+<p>Here Y is a letter number and k is a shift, and the result is a number.</p>
+<p>For the 26 letters of the English alphabet, plain letter(Y, k) = (Y − k + 26) mod 26.</p>
+<h3>A worked example</h3>
+<p>Let Y = 16 and k = 16.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 168.0" width="680" height="168.0" role="img" aria-label="undoing a Caesar shift">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="168.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="234.0" y="68.0" width="84.0" height="34.0"/><text class="ink" fill="#111827" x="276.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">cipher</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="318.0" y="68.0" width="54.0" height="34.0"/><text class="ink" fill="#111827" x="345.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">key</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="372.0" y="68.0" width="74.0" height="34.0"/><text class="ink" fill="#111827" x="409.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">plain</text>
+<rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="234.0" y="102.0" width="84.0" height="34.0"/><text class="ink" fill="#111827" x="276.0" y="125.0" font-size="17" text-anchor="middle">16</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="318.0" y="102.0" width="54.0" height="34.0"/><text class="ink" fill="#111827" x="345.0" y="125.0" font-size="17" text-anchor="middle">16</text><rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="372.0" y="102.0" width="74.0" height="34.0"/><text class="t4" fill="#9a3412" x="409.0" y="125.0" font-size="17" text-anchor="middle" font-weight="700">?</text>
+</svg>
+</figure>
+<p>The picture shows a table with the cipher letter, the key, and the plain letter 16 places before the cipher letter.</p>
+<p>plain letter(Y, k) = 0.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20Caesar%20decryption">Practise Caesar decryption</a></p>
+</section>
+<section>
+<h2>RSA modulus</h2>
+<p>RSA is a method of encryption with two keys. Anyone may encrypt with the public key, but only the private key decrypts.</p>
+<p>The RSA modulus is the product of two different primes. It is a part of both keys.</p>
+<p>RSA is safe only while nobody can find the primes from the modulus. Real keys therefore use very large primes.</p>
+<p>RSA modulus means the product of the two different primes X and Y. We write it as n(X, Y).</p>
+<p>Here X and Y are small primes, and the result is a number.</p>
+<p>The formula is n(X, Y) = XY.</p>
+<h3>A worked example</h3>
+<p>Let X = 5 and Y = 11.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 168.0" width="680" height="168.0" role="img" aria-label="the numbers of toy RSA">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="168.0"/>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="134.0" y="68.0" width="40.0" height="34.0"/><text class="ink" fill="#111827" x="154.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">X</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="174.0" y="68.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="196.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">Y</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="218.0" y="68.0" width="94.0" height="34.0"/><text class="ink" fill="#111827" x="265.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">n = X Y</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="312.0" y="68.0" width="234.0" height="34.0"/><text class="ink" fill="#111827" x="429.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">φ(n) = (X − 1)(Y − 1)</text>
+<rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="134.0" y="102.0" width="40.0" height="34.0"/><text class="ink" fill="#111827" x="154.0" y="125.0" font-size="17" text-anchor="middle">5</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="174.0" y="102.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="196.0" y="125.0" font-size="17" text-anchor="middle">11</text><rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="218.0" y="102.0" width="94.0" height="34.0"/><text class="t4" fill="#9a3412" x="265.0" y="125.0" font-size="17" text-anchor="middle" font-weight="700">?</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="312.0" y="102.0" width="234.0" height="34.0"/><text class="ink" fill="#111827" x="429.0" y="125.0" font-size="17" text-anchor="middle">40</text>
+</svg>
+</figure>
+<p>The picture shows the two primes, the modulus they make, and the totient from which the keys are chosen.</p>
+<p>n(X, Y) = 55.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20RSA%20modulus">Practise RSA modulus</a></p>
+</section>
+<section>
+<h2>Euler's totient of a product of two primes</h2>
+<p>Euler's totient of a number counts the whole numbers from 1 up to it that share no factor above 1 with it.</p>
+<p>The original form of RSA uses the totient of the modulus to find the private key.</p>
+<p>Euler's totient of a product of two primes means how many positive whole numbers below the product of two different primes X and Y share no factor above 1 with it. We write it as totient(X, Y).</p>
+<p>The formula is totient(X, Y) = (X − 1) × (Y − 1).</p>
+<p><a href="/?ask=quiz%20me%20on%20Euler%27s%20totient%20of%20a%20product%20of%20two%20primes">Practise Euler's totient of a product of two primes</a></p>
+</section>
+<section>
+<h2>Decryption undoes encryption</h2>
+<p>Theorem: decryption undoes encryption.</p>
+<p>plain letter(cipher letter(X, k), k) = X</p>
+<p><a href="/?ask=quiz%20me%20on%20decryption%20undoes%20encryption">Practise decryption undoes encryption</a></p>
+</section>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistical inference: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A population is the whole group that is studied. A sample is a part of it, chosen at random. Statistical inference uses a sample to draw conclusions about…">
+<link rel="canonical" href="https://www.bodhy.io/learn/statistical-inference/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Statistical inference: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A population is the whole group that is studied. A sample is a part of it, chosen at random. Statistical inference uses a sample to draw conclusions about…">
+<meta property="og:url" content="https://www.bodhy.io/learn/statistical-inference/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Statistical inference</h1>
+<p><a class="go" href="/?ask=teach%20me%20Statistical%20inference">Learn Statistical inference with the tutor</a></p>
+<section>
+<h2>Standard error of the mean</h2>
+<p>A population is the whole group that is studied. A sample is a part of it, chosen at random.</p>
+<p>Statistical inference uses a sample to draw conclusions about the population.</p>
+<p>The mean of a sample changes from one sample to the next.</p>
+<p>The standard error of the mean is the standard deviation of these sample means.</p>
+<p>The formula holds when the members of the sample are drawn independently. The letter s stands for the standard deviation of the population.</p>
+<p>Standard error of the mean means the standard deviation of the sample mean, which tells how far sample means spread about the population mean. We write it as SE(s, n).</p>
+<p>Here s is a population standard deviation and n is a sample size, and the result is a number.</p>
+<p>The formula is SE(s, n) = s / √n.</p>
+<p>√X is the number, 0 or more, that gives X when it is multiplied by itself.</p>
+<h3>A worked example</h3>
+<p>Let s = 10 and n = 25.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 418.0" width="680" height="418.0" role="img" aria-label="the spread of a sample mean">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="418.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<defs><marker id="fa-result" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="t4" fill="#9a3412" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="646.0" y2="320.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="351.0" y1="320.0" x2="351.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="56.0" y="340.0" font-size="14" text-anchor="middle">-6</text><text class="muted" fill="#374151" x="154.3" y="340.0" font-size="14" text-anchor="middle">-4</text><text class="muted" fill="#374151" x="252.7" y="340.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="449.3" y="340.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="547.7" y="340.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="343.0" y="271.7" font-size="14" text-anchor="end">1</text><text class="muted" fill="#374151" x="343.0" y="218.3" font-size="14" text-anchor="end">2</text><text class="muted" fill="#374151" x="343.0" y="165.0" font-size="14" text-anchor="end">3</text><text class="muted" fill="#374151" x="343.0" y="111.7" font-size="14" text-anchor="end">4</text>
+<text class="ink" fill="#111827" x="642.0" y="310.0" font-size="16" text-anchor="end">value (from the mean, in units of σ)</text>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" d="M154.3 319.9 L159.2 319.9 L164.2 319.8 L169.1 319.8 L174.0 319.7 L178.9 319.5 L183.8 319.3 L188.8 319.1 L193.7 318.7 L198.6 318.3 L203.5 317.6 L208.4 316.8 L213.3 315.8 L218.2 314.4 L223.2 312.7 L228.1 310.6 L233.0 308.0 L237.9 304.9 L242.8 301.0 L247.8 296.5 L252.7 291.1 L257.6 284.9 L262.5 277.8 L267.4 269.7 L272.3 260.7 L277.2 250.7 L282.2 239.9 L287.1 228.4 L292.0 216.2 L296.9 203.5 L301.8 190.6 L306.8 177.7 L311.7 165.1 L316.6 153.0 L321.5 141.8 L326.4 131.7 L331.3 123.1 L336.2 116.1 L341.2 110.9 L346.1 107.7 L351.0 106.7 L355.9 107.7 L360.8 110.9 L365.8 116.1 L370.7 123.1 L375.6 131.7 L380.5 141.8 L385.4 153.0 L390.3 165.1 L395.2 177.7 L400.2 190.6 L405.1 203.5 L410.0 216.2 L414.9 228.4 L419.8 239.9 L424.8 250.7 L429.7 260.7 L434.6 269.7 L439.5 277.8 L444.4 284.9 L449.3 291.1 L454.2 296.5 L459.2 301.0 L464.1 304.9 L469.0 308.0 L473.9 310.6 L478.8 312.7 L483.7 314.4 L488.7 315.8 L493.6 316.8 L498.5 317.6 L503.4 318.3 L508.3 318.7 L513.2 319.1 L518.2 319.3 L523.1 319.5 L528.0 319.7 L532.9 319.8 L537.8 319.8 L542.8 319.9 L547.7 319.9"/>
+<text class="fade halo" fill="#9ca3af" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="547.7" y="309.9" font-size="18.0" text-anchor="middle">the population, σ = 10</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" d="M311.7 319.9 L312.6 319.9 L313.6 319.8 L314.6 319.8 L315.6 319.7 L316.6 319.5 L317.6 319.3 L318.5 319.1 L319.5 318.7 L320.5 318.3 L321.5 317.6 L322.5 316.8 L323.5 315.8 L324.4 314.4 L325.4 312.7 L326.4 310.6 L327.4 308.0 L328.4 304.9 L329.4 301.0 L330.3 296.5 L331.3 291.1 L332.3 284.9 L333.3 277.8 L334.3 269.7 L335.3 260.7 L336.2 250.7 L337.2 239.9 L338.2 228.4 L339.2 216.2 L340.2 203.5 L341.2 190.6 L342.1 177.7 L343.1 165.1 L344.1 153.0 L345.1 141.8 L346.1 131.7 L347.1 123.1 L348.1 116.1 L349.0 110.9 L350.0 107.7 L351.0 106.7 L352.0 107.7 L353.0 110.9 L353.9 116.1 L354.9 123.1 L355.9 131.7 L356.9 141.8 L357.9 153.0 L358.9 165.1 L359.8 177.7 L360.8 190.6 L361.8 203.5 L362.8 216.2 L363.8 228.4 L364.8 239.9 L365.8 250.7 L366.7 260.7 L367.7 269.7 L368.7 277.8 L369.7 284.9 L370.7 291.1 L371.6 296.5 L372.6 301.0 L373.6 304.9 L374.6 308.0 L375.6 310.6 L376.6 312.7 L377.6 314.4 L378.5 315.8 L379.5 316.8 L380.5 317.6 L381.5 318.3 L382.5 318.7 L383.4 319.1 L384.4 319.3 L385.4 319.5 L386.4 319.7 L387.4 319.8 L388.4 319.8 L389.4 319.9 L390.3 319.9"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="380.3" y="304.2" font-size="18.0" text-anchor="end">sample means, n = 25</text>
+<path class="uedge" fill="none" stroke="#4b5563" stroke-width="2" d="M331.3 320.0 L331.3 360.0 M370.7 320.0 L370.7 360.0" stroke-dasharray="3 3"/><path class="s4" fill="none" stroke="#c2410c" stroke-width="4" marker-start="url(#fa-result)" marker-end="url(#fa-result)" d="M331.3 354.0 L370.7 354.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="351.0" y="392.0" font-size="18.0" text-anchor="middle">± 2 SE = ?</text>
+</svg>
+</figure>
+<p>The picture shows the means of samples of size 25, which spread less than the population does. One curve is the spread of the population. Another curve is the spread of the sample means, drawn to the same height. The marked length is the rough 95% interval, 2 standard errors each way.</p>
+<p>SE(s, n) = 2.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20standard%20error%20of%20the%20mean">Practise standard error of the mean</a></p>
+</section>
+<section>
+<h2>z-statistic</h2>
+<p>The z-statistic compares the mean of a sample with a stated population mean μ. It counts the distance in standard errors.</p>
+<p>It is used when the standard deviation of the population is known.</p>
+<p>A value far from 0 is unlikely if μ is the true mean.</p>
+<p>Z-statistic means how many standard errors the sample mean lies above the population mean, negative when it lies below. We write it as z(X, μ, s, n).</p>
+<p>Here X and μ are means, s is a population standard deviation and n is a sample size, and the result is a number.</p>
+<p>The formula is z(X, μ, s, n) = (X − μ) / (s / √n).</p>
+<h3>A worked example</h3>
+<p>Let X = 56, μ = 60, s = 4 and n = 9.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 202.0" width="680" height="202.0" role="img" aria-label="how far a sample mean is">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="202.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="34.0" y1="138.0" x2="646.0" y2="138.0" marker-end="url(#fa-ink)" marker-start="url(#fa-ink)"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="34.0" y1="132.0" x2="34.0" y2="144.0"/><text class="muted" fill="#374151" x="34.0" y="164.0" font-size="15" text-anchor="middle">-4</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="110.5" y1="132.0" x2="110.5" y2="144.0"/><text class="muted" fill="#374151" x="110.5" y="164.0" font-size="15" text-anchor="middle">-3</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="187.0" y1="132.0" x2="187.0" y2="144.0"/><text class="muted" fill="#374151" x="187.0" y="164.0" font-size="15" text-anchor="middle">-2</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="263.5" y1="132.0" x2="263.5" y2="144.0"/><text class="muted" fill="#374151" x="263.5" y="164.0" font-size="15" text-anchor="middle">-1</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="340.0" y1="132.0" x2="340.0" y2="144.0"/><text class="muted" fill="#374151" x="340.0" y="164.0" font-size="15" text-anchor="middle">0</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="416.5" y1="132.0" x2="416.5" y2="144.0"/><text class="muted" fill="#374151" x="416.5" y="164.0" font-size="15" text-anchor="middle">1</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="493.0" y1="132.0" x2="493.0" y2="144.0"/><text class="muted" fill="#374151" x="493.0" y="164.0" font-size="15" text-anchor="middle">2</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="569.5" y1="132.0" x2="569.5" y2="144.0"/><text class="muted" fill="#374151" x="569.5" y="164.0" font-size="15" text-anchor="middle">3</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="646.0" y1="132.0" x2="646.0" y2="144.0"/><text class="muted" fill="#374151" x="646.0" y="164.0" font-size="15" text-anchor="middle">4</text>
+<circle class="t6" fill="#1d4ed8" cx="340.0" cy="138.0" r="6.0"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="348.0" y="130.0" font-size="18.0" text-anchor="start">μ = 60</text>
+<circle class="t4" fill="#9a3412" cx="110.5" cy="138.0" r="6.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="118.5" y="130.0" font-size="18.0" text-anchor="start">X̄ = 56: z = ?</text>
+</svg>
+</figure>
+<p>The picture shows the sample mean on a line that counts standard errors from the population mean, drawn at the edge when it lies farther. The point marked μ is a mean. The point marked X is a mean.</p>
+<p>z(X, μ, s, n) = −3.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20z-statistic">Practise z-statistic</a></p>
+</section>
+<section>
+<h2>Half-width of a rough 95% interval</h2>
+<p>A confidence interval for the population mean is a range of values around the sample mean.</p>
+<p>Suppose that many samples are taken and an interval is found from each. About 95% of the 95% intervals contain the population mean.</p>
+<p>For normally distributed sample means, a 95% interval reaches 1.96 standard errors to each side.</p>
+<p>The rough interval of this lesson rounds this number to 2.</p>
+<p>Half-width of a rough 95% interval means the distance from the sample mean to each end of a rough 95% confidence interval for the population mean. We write it as half-width(s, n).</p>
+<p>For the number 1.96 rounded to 2, half-width(s, n) = 2 × SE(s, n).</p>
+<h3>A worked example</h3>
+<p>Let s = 10 and n = 25.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 418.0" width="680" height="418.0" role="img" aria-label="the spread of a sample mean">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="418.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<defs><marker id="fa-result" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="t4" fill="#9a3412" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="646.0" y2="320.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="351.0" y1="320.0" x2="351.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="56.0" y="340.0" font-size="14" text-anchor="middle">-6</text><text class="muted" fill="#374151" x="154.3" y="340.0" font-size="14" text-anchor="middle">-4</text><text class="muted" fill="#374151" x="252.7" y="340.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="449.3" y="340.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="547.7" y="340.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="343.0" y="271.7" font-size="14" text-anchor="end">1</text><text class="muted" fill="#374151" x="343.0" y="218.3" font-size="14" text-anchor="end">2</text><text class="muted" fill="#374151" x="343.0" y="165.0" font-size="14" text-anchor="end">3</text><text class="muted" fill="#374151" x="343.0" y="111.7" font-size="14" text-anchor="end">4</text>
+<text class="ink" fill="#111827" x="642.0" y="310.0" font-size="16" text-anchor="end">value (from the mean, in units of σ)</text>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" d="M154.3 319.9 L159.2 319.9 L164.2 319.8 L169.1 319.8 L174.0 319.7 L178.9 319.5 L183.8 319.3 L188.8 319.1 L193.7 318.7 L198.6 318.3 L203.5 317.6 L208.4 316.8 L213.3 315.8 L218.2 314.4 L223.2 312.7 L228.1 310.6 L233.0 308.0 L237.9 304.9 L242.8 301.0 L247.8 296.5 L252.7 291.1 L257.6 284.9 L262.5 277.8 L267.4 269.7 L272.3 260.7 L277.2 250.7 L282.2 239.9 L287.1 228.4 L292.0 216.2 L296.9 203.5 L301.8 190.6 L306.8 177.7 L311.7 165.1 L316.6 153.0 L321.5 141.8 L326.4 131.7 L331.3 123.1 L336.2 116.1 L341.2 110.9 L346.1 107.7 L351.0 106.7 L355.9 107.7 L360.8 110.9 L365.8 116.1 L370.7 123.1 L375.6 131.7 L380.5 141.8 L385.4 153.0 L390.3 165.1 L395.2 177.7 L400.2 190.6 L405.1 203.5 L410.0 216.2 L414.9 228.4 L419.8 239.9 L424.8 250.7 L429.7 260.7 L434.6 269.7 L439.5 277.8 L444.4 284.9 L449.3 291.1 L454.2 296.5 L459.2 301.0 L464.1 304.9 L469.0 308.0 L473.9 310.6 L478.8 312.7 L483.7 314.4 L488.7 315.8 L493.6 316.8 L498.5 317.6 L503.4 318.3 L508.3 318.7 L513.2 319.1 L518.2 319.3 L523.1 319.5 L528.0 319.7 L532.9 319.8 L537.8 319.8 L542.8 319.9 L547.7 319.9"/>
+<text class="fade halo" fill="#9ca3af" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="547.7" y="309.9" font-size="18.0" text-anchor="middle">the population, σ = 10</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" d="M311.7 319.9 L312.6 319.9 L313.6 319.8 L314.6 319.8 L315.6 319.7 L316.6 319.5 L317.6 319.3 L318.5 319.1 L319.5 318.7 L320.5 318.3 L321.5 317.6 L322.5 316.8 L323.5 315.8 L324.4 314.4 L325.4 312.7 L326.4 310.6 L327.4 308.0 L328.4 304.9 L329.4 301.0 L330.3 296.5 L331.3 291.1 L332.3 284.9 L333.3 277.8 L334.3 269.7 L335.3 260.7 L336.2 250.7 L337.2 239.9 L338.2 228.4 L339.2 216.2 L340.2 203.5 L341.2 190.6 L342.1 177.7 L343.1 165.1 L344.1 153.0 L345.1 141.8 L346.1 131.7 L347.1 123.1 L348.1 116.1 L349.0 110.9 L350.0 107.7 L351.0 106.7 L352.0 107.7 L353.0 110.9 L353.9 116.1 L354.9 123.1 L355.9 131.7 L356.9 141.8 L357.9 153.0 L358.9 165.1 L359.8 177.7 L360.8 190.6 L361.8 203.5 L362.8 216.2 L363.8 228.4 L364.8 239.9 L365.8 250.7 L366.7 260.7 L367.7 269.7 L368.7 277.8 L369.7 284.9 L370.7 291.1 L371.6 296.5 L372.6 301.0 L373.6 304.9 L374.6 308.0 L375.6 310.6 L376.6 312.7 L377.6 314.4 L378.5 315.8 L379.5 316.8 L380.5 317.6 L381.5 318.3 L382.5 318.7 L383.4 319.1 L384.4 319.3 L385.4 319.5 L386.4 319.7 L387.4 319.8 L388.4 319.8 L389.4 319.9 L390.3 319.9"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="380.3" y="304.2" font-size="18.0" text-anchor="end">sample means, n = 25</text>
+<path class="uedge" fill="none" stroke="#4b5563" stroke-width="2" d="M331.3 320.0 L331.3 360.0 M370.7 320.0 L370.7 360.0" stroke-dasharray="3 3"/><path class="s4" fill="none" stroke="#c2410c" stroke-width="4" marker-start="url(#fa-result)" marker-end="url(#fa-result)" d="M331.3 354.0 L370.7 354.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="351.0" y="392.0" font-size="18.0" text-anchor="middle">± 2 SE = ?</text>
+</svg>
+</figure>
+<p>The picture shows the means of samples of size 25, which spread less than the population does. One curve is the spread of the population. Another curve is the spread of the sample means, drawn to the same height. The marked length is the rough 95% interval, 2 standard errors each way.</p>
+<p>half-width(s, n) = 4.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20half-width%20of%20a%20rough%2095%25%20interval">Practise half-width of a rough 95% interval</a></p>
+</section>
+<section>
+<h2>Four times the sample size halves the standard error</h2>
+<p>Theorem: four times the sample size halves the standard error.</p>
+<p>s / √(4n) = SE(s, n) / 2</p>
+<p><a href="/?ask=quiz%20me%20on%20four%20times%20the%20sample%20size%20halves%20the%20standard%20error">Practise four times the sample size halves the standard error</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cambridge-grade-12/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 12 (A Level)</a></li>
+<li><a href="/course/sat-math/">SAT (Math) Math</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

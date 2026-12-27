@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linear programming: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Linear programming finds the largest or the smallest value of a linear expression, called the objective. The variables must meet conditions called…">
+<link rel="canonical" href="https://www.bodhy.io/learn/linear-programming/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Linear programming: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Linear programming finds the largest or the smallest value of a linear expression, called the objective. The variables must meet conditions called…">
+<meta property="og:url" content="https://www.bodhy.io/learn/linear-programming/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Linear programming</h1>
+<p><a class="go" href="/?ask=teach%20me%20Linear%20programming">Learn Linear programming with the tutor</a></p>
+<section>
+<h2>Maximum by the corner-point method</h2>
+<p>Linear programming finds the largest or the smallest value of a linear expression, called the objective.</p>
+<p>The variables must meet conditions called constraints, which are linear inequalities.</p>
+<p>Here the objective is the profit from two products, and the constraints limit how many units are made.</p>
+<p>The points that meet all the constraints form the feasible region.</p>
+<p>Here x is from 0 to T, y is from 0 to S, and x + y is at most Q.</p>
+<p>Its corners are (0, 0), (T, 0), (T, Q − T), (Q − S, S) and (0, S).</p>
+<p>When the feasible region is bounded, a linear objective has its largest value at a corner.</p>
+<p>So we find the value at each corner and take the largest one.</p>
+<p>The corner (0, 0) gives 0, so it is left out of the formula.</p>
+<p>Maximum by the corner-point method means the largest value of the objective at the corners of the feasible region. We write it as max Z(W, V, T, S, Q).</p>
+<p>Here W and V are unit profits and T, S and Q are limits, and the result is a number.</p>
+<p>For the region 0 ≤ x ≤ T, 0 ≤ y ≤ S and x + y ≤ Q, max Z(W, V, T, S, Q) = max(max(WT, VS), max(WT + V × (Q − T), W × (Q − S) + VS)).</p>
+<p>max(X, Y) is the larger of X and Y.</p>
+<h3>A worked example</h3>
+<p>Let W = 5, V = 2, T = 6, S = 4 and Q = 6.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 446.0" width="680" height="446.0" role="img" aria-label="the feasible region and its best corner">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="446.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="400.0" x2="151.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="231.0" y1="400.0" x2="231.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="311.0" y1="400.0" x2="311.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="391.0" y1="400.0" x2="391.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="471.0" y1="400.0" x2="471.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="551.0" y1="400.0" x2="551.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="400.0" x2="551.0" y2="400.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="320.0" x2="551.0" y2="320.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="240.0" x2="551.0" y2="240.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="160.0" x2="551.0" y2="160.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="80.0" x2="551.0" y2="80.0"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="151.0" y1="400.0" x2="551.0" y2="400.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="311.0" y1="400.0" x2="311.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="151.0" y="420.0" font-size="14" text-anchor="middle">-10</text><text class="muted" fill="#374151" x="231.0" y="420.0" font-size="14" text-anchor="middle">-5</text><text class="muted" fill="#374151" x="391.0" y="420.0" font-size="14" text-anchor="middle">5</text><text class="muted" fill="#374151" x="471.0" y="420.0" font-size="14" text-anchor="middle">10</text><text class="muted" fill="#374151" x="303.0" y="325.0" font-size="14" text-anchor="end">5</text><text class="muted" fill="#374151" x="303.0" y="245.0" font-size="14" text-anchor="end">10</text><text class="muted" fill="#374151" x="303.0" y="165.0" font-size="14" text-anchor="end">15</text>
+<path fill="#15803d" fill-opacity="0.16" stroke="none" d="M311.0 400.0 L407.0 400.0 L407.0 400.0 L343.0 336.0 L311.0 336.0 Z"/>
+<path class="s8" fill="none" stroke="#15803d" stroke-width="3.5" stroke-linejoin="round" d="M311.0 400.0 L407.0 400.0 L407.0 400.0 L343.0 336.0 L311.0 336.0 Z"/>
+<circle class="t8" fill="#15803d" cx="311.0" cy="400.0" r="5.0"/>
+<text class="t8 halo" fill="#15803d" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="319.0" y="392.0" font-size="18.0" text-anchor="start">0</text>
+<circle class="t4" fill="#9a3412" cx="407.0" cy="400.0" r="5.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="415.0" y="392.0" font-size="18.0" text-anchor="start">30</text>
+<circle class="t4" fill="#9a3412" cx="407.0" cy="400.0" r="5.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="415.0" y="420.0" font-size="18.0" text-anchor="start">30</text>
+<circle class="t8" fill="#15803d" cx="343.0" cy="336.0" r="5.0"/>
+<text class="t8 halo" fill="#15803d" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="351.0" y="328.0" font-size="18.0" text-anchor="start">18</text>
+<circle class="t8" fill="#15803d" cx="311.0" cy="336.0" r="5.0"/>
+<text class="t8 halo" fill="#15803d" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="319.0" y="328.0" font-size="18.0" text-anchor="start">8</text>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-dasharray="8 6" d="M279.0 80.0 L407.0 400.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="395.8" y="344.0" font-size="18.0" text-anchor="start">Z = ?</text>
+</svg>
+</figure>
+<p>The picture shows the feasible region of the constraints, a polygon at one of whose corners the objective is largest. The shaded area is the feasible region. The point is a corner, with the value of the objective there. The dashed line is the set of points where the objective has its largest value.</p>
+<p>max Z(W, V, T, S, Q) = 30.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20maximum%20by%20the%20corner-point%20method">Practise maximum by the corner-point method</a></p>
+</section>
+<section>
+<h2>Value of the objective</h2>
+<p>Value of the objective means the total profit when X units of one product and Y units of another are made. We write it as Z(W, V, X, Y).</p>
+<p>Here W and V are unit profits and X and Y are numbers of units, and the result is a number.</p>
+<p>For two products, Z(W, V, X, Y) = WX + VY.</p>
+<h3>A worked example</h3>
+<p>Let W = 5, V = 2, X = 5 and Y = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="the objective at a point">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="117.7" y1="360.0" x2="117.7" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="211.0" y1="360.0" x2="211.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="304.3" y1="360.0" x2="304.3" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="397.7" y1="360.0" x2="397.7" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="491.0" y1="360.0" x2="491.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="584.3" y1="360.0" x2="584.3" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="117.7" y1="360.0" x2="584.3" y2="360.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="117.7" y1="266.7" x2="584.3" y2="266.7"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="117.7" y1="173.3" x2="584.3" y2="173.3"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="117.7" y1="80.0" x2="584.3" y2="80.0"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="117.7" y1="360.0" x2="584.3" y2="360.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="304.3" y1="360.0" x2="304.3" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="117.7" y="380.0" font-size="14" text-anchor="middle">-10</text><text class="muted" fill="#374151" x="211.0" y="380.0" font-size="14" text-anchor="middle">-5</text><text class="muted" fill="#374151" x="397.7" y="380.0" font-size="14" text-anchor="middle">5</text><text class="muted" fill="#374151" x="491.0" y="380.0" font-size="14" text-anchor="middle">10</text><text class="muted" fill="#374151" x="296.3" y="271.7" font-size="14" text-anchor="end">5</text><text class="muted" fill="#374151" x="296.3" y="178.3" font-size="14" text-anchor="end">10</text>
+<path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-dasharray="8 6" d="M293.1 80.0 L405.1 360.0"/>
+<circle class="t4" fill="#9a3412" cx="397.7" cy="341.3" r="6.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="405.7" y="333.3" font-size="18.0" text-anchor="start">Z(5, 1) = ?</text>
+</svg>
+</figure>
+<p>The picture shows a point of the plane, and the line through it on which the objective has the same value. The dashed line is the set of points where the objective has this value. The point marked X is a number of units.</p>
+<p>Z(W, V, X, Y) = 27.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20value%20of%20the%20objective">Practise value of the objective</a></p>
+</section>
+<section>
+<h2>The maximum is at least the value at a corner</h2>
+<p>Theorem: the maximum is at least the value at a corner.</p>
+<p>T ≤ Q ∧ S ≤ Q ∧ Q ≤ T + S ⇒ max Z(W, V, T, S, Q) ≥ WT</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p>≤ means “is less than or equal to”.</p>
+<p>≥ means “is greater than or equal to”.</p>
+<h3>A worked example</h3>
+<p>Let W = 5, V = 2, T = 6, S = 4 and Q = 6.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 446.0" width="680" height="446.0" role="img" aria-label="the feasible region and its best corner">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="446.0"/>
+<defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="400.0" x2="151.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="231.0" y1="400.0" x2="231.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="311.0" y1="400.0" x2="311.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="391.0" y1="400.0" x2="391.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="471.0" y1="400.0" x2="471.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="551.0" y1="400.0" x2="551.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="400.0" x2="551.0" y2="400.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="320.0" x2="551.0" y2="320.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="240.0" x2="551.0" y2="240.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="160.0" x2="551.0" y2="160.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="151.0" y1="80.0" x2="551.0" y2="80.0"/>
+<line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="151.0" y1="400.0" x2="551.0" y2="400.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="311.0" y1="400.0" x2="311.0" y2="80.0" marker-end="url(#fa-ink)"/>
+<text class="muted" fill="#374151" x="151.0" y="420.0" font-size="14" text-anchor="middle">-10</text><text class="muted" fill="#374151" x="231.0" y="420.0" font-size="14" text-anchor="middle">-5</text><text class="muted" fill="#374151" x="391.0" y="420.0" font-size="14" text-anchor="middle">5</text><text class="muted" fill="#374151" x="471.0" y="420.0" font-size="14" text-anchor="middle">10</text><text class="muted" fill="#374151" x="303.0" y="325.0" font-size="14" text-anchor="end">5</text><text class="muted" fill="#374151" x="303.0" y="245.0" font-size="14" text-anchor="end">10</text><text class="muted" fill="#374151" x="303.0" y="165.0" font-size="14" text-anchor="end">15</text>
+<path fill="#15803d" fill-opacity="0.16" stroke="none" d="M311.0 400.0 L407.0 400.0 L407.0 400.0 L343.0 336.0 L311.0 336.0 Z"/>
+<path class="s8" fill="none" stroke="#15803d" stroke-width="3.5" stroke-linejoin="round" d="M311.0 400.0 L407.0 400.0 L407.0 400.0 L343.0 336.0 L311.0 336.0 Z"/>
+<circle class="t8" fill="#15803d" cx="311.0" cy="400.0" r="5.0"/>
+<text class="t8 halo" fill="#15803d" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="319.0" y="392.0" font-size="18.0" text-anchor="start">0</text>
+<circle class="t4" fill="#9a3412" cx="407.0" cy="400.0" r="5.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="415.0" y="392.0" font-size="18.0" text-anchor="start">30</text>
+<circle class="t4" fill="#9a3412" cx="407.0" cy="400.0" r="5.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="415.0" y="420.0" font-size="18.0" text-anchor="start">30</text>
+<circle class="t8" fill="#15803d" cx="343.0" cy="336.0" r="5.0"/>
+<text class="t8 halo" fill="#15803d" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="351.0" y="328.0" font-size="18.0" text-anchor="start">18</text>
+<circle class="t8" fill="#15803d" cx="311.0" cy="336.0" r="5.0"/>
+<text class="t8 halo" fill="#15803d" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="319.0" y="328.0" font-size="18.0" text-anchor="start">8</text>
+<path class="s4" fill="none" stroke="#c2410c" stroke-width="4" stroke-dasharray="8 6" d="M279.0 80.0 L407.0 400.0"/>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="395.8" y="344.0" font-size="18.0" text-anchor="start">Z = ?</text>
+</svg>
+</figure>
+<p>The picture shows the feasible region of the constraints, a polygon at one of whose corners the objective is largest. The shaded area is the feasible region. The point is a corner, with the value of the objective there. The dashed line is the set of points where the objective has its largest value.</p>
+<p>T ≤ Q ∧ S ≤ Q ∧ Q ≤ T + S ⇒ max Z(W, V, T, S, Q) ≥ WT is true.</p>
+<p>So T ≤ Q ∧ S ≤ Q ∧ Q ≤ T + S ⇒ max Z(W, V, T, S, Q) ≥ WT. This holds in every example.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20maximum%20is%20at%20least%20the%20value%20at%20a%20corner">Practise the maximum is at least the value at a corner</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
+<li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
+<li><a href="/course/kerala-class-12/">Kerala State (SCERT) Plus Two (Class 12)</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>
