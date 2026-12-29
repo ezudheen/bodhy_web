@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Closures, equivalence classes and partitions: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="An equivalence relation is reflexive, symmetric and transitive. The equivalence class of an element holds all elements that are related to it.">
+<link rel="canonical" href="https://www.bodhy.io/learn/classes-closures/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Closures, equivalence classes and partitions: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="An equivalence relation is reflexive, symmetric and transitive. The equivalence class of an element holds all elements that are related to it.">
+<meta property="og:url" content="https://www.bodhy.io/learn/classes-closures/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Closures, equivalence classes and partitions</h1>
+<p><a class="go" href="/?ask=teach%20me%20Closures%2C%20equivalence%20classes%20and%20partitions">Learn Closures, equivalence classes and partitions with the tutor</a></p>
+<section>
+<h2>Same class</h2>
+<p>An equivalence relation is reflexive, symmetric and transitive.</p>
+<p>The equivalence class of an element holds all elements that are related to it.</p>
+<p>Two classes are either equal or have no element in common.</p>
+<p>Same class means whether X and Y are in one class, when two numbers are related if they have the same remainder on division by N. We write it as same class(X, Y, N).</p>
+<p>Here X and Y are elements and N is a divisor. The answer is true or false.</p>
+<p>For numbers with the same remainder, same class(X, Y, N) ⇔ X mod N = Y mod N.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let X = 16, Y = 10 and N = 3.</p>
+<p>same class(X, Y, N) is true.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20same%20class">Practise same class</a></p>
+</section>
+<section>
+<h2>Number of classes by remainder</h2>
+<p>Number of classes by remainder means how many equivalence classes the whole numbers have, when two numbers are related if they have the same remainder on division by N. We write it as classes(N).</p>
+<p>Here N is a divisor, and the result is a number.</p>
+<p>For numbers with the same remainder, classes(N) = N − 1 + 1.</p>
+<h3>A worked example</h3>
+<p>Let N = 6.</p>
+<p>classes(N) = 6.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20classes%20by%20remainder">Practise number of classes by remainder</a></p>
+</section>
+<section>
+<h2>Pairs in the reflexive closure</h2>
+<p>A closure of a relation adds as few pairs as possible to give the relation a property.</p>
+<p>The reflexive closure adds each missing pair of an element with itself. The symmetric closure adds the reverse of each pair.</p>
+<p>The transitive closure joins two elements whenever a chain of pairs leads from the first to the second.</p>
+<p>Pairs in the reflexive closure means how many pairs the reflexive closure has, where the relation on a set of N elements has P pairs, and L of them join an element with itself. We write it as pairs of the reflexive closure(N, P, L).</p>
+<p>Here N is a number of elements, P is a number of pairs and L is a number of loops, and the result is a number.</p>
+<p>The formula is pairs of the reflexive closure(N, P, L) = P + (N − L).</p>
+<h3>A worked example</h3>
+<p>Let N = 4, P = 8 and L = 0.</p>
+<p>pairs of the reflexive closure(N, P, L) = 12.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20pairs%20in%20the%20reflexive%20closure">Practise pairs in the reflexive closure</a></p>
+</section>
+<section>
+<h2>Most pairs in the symmetric closure</h2>
+<p>Most pairs in the symmetric closure means the greatest number of pairs that the symmetric closure can have, where the relation has P pairs, and L of them join an element with itself. We write it as most pairs of the symmetric closure(P, L).</p>
+<p>Here P is a number of pairs and L is a number of loops, and the result is a number.</p>
+<p>The formula is most pairs of the symmetric closure(P, L) = 2P − L.</p>
+<p><a href="/?ask=quiz%20me%20on%20most%20pairs%20in%20the%20symmetric%20closure">Practise most pairs in the symmetric closure</a></p>
+</section>
+<section>
+<h2>Number of partitions of a set</h2>
+<p>A partition of a set divides it into parts that are not empty. Every element is in exactly one part.</p>
+<p>The classes of an equivalence relation form a partition, and every partition comes from one equivalence relation.</p>
+<p>Number of partitions of a set means how many partitions a set with N elements has. We write it as partitions(N).</p>
+<p>Here N is a number of elements of a small set, and the result is a number of partitions.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20partitions%20of%20a%20set">Practise number of partitions of a set</a></p>
+</section>
+<section>
+<h2>Partitions into two parts</h2>
+<p>Partitions into two parts means how many partitions into exactly two parts a set with N elements has. We write it as partitions into two parts(N).</p>
+<p>Here N is a number of elements, and the result is a number.</p>
+<p>The formula is partitions into two parts(N) = 2^(N − 1) − 1.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20partitions%20into%20two%20parts">Practise partitions into two parts</a></p>
+</section>
+<section>
+<h2>Pairs of an equivalence relation with two classes</h2>
+<p>Pairs of an equivalence relation with two classes means how many pairs an equivalence relation has whose two classes have X and Y elements. We write it as related pairs(X, Y).</p>
+<p>Here X and Y are numbers of elements, and the result is a number.</p>
+<p>For two classes, related pairs(X, Y) = X² + Y².</p>
+<p><a href="/?ask=quiz%20me%20on%20pairs%20of%20an%20equivalence%20relation%20with%20two%20classes">Practise pairs of an equivalence relation with two classes</a></p>
+</section>
+<section>
+<h2>Being in one class does not depend on the order</h2>
+<p>Theorem: being in one class does not depend on the order.</p>
+<p>same class(X, Y, N) ⇔ same class(Y, X, N)</p>
+<p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
+<p><a href="/?ask=quiz%20me%20on%20being%20in%20one%20class%20does%20not%20depend%20on%20the%20order">Practise being in one class does not depend on the order</a></p>
+</section>
+<section>
+<h2>One more element doubles the partitions into two parts and adds one</h2>
+<p>Theorem: one more element doubles the partitions into two parts and adds one.</p>
+<p>2^N − 1 = 2 × partitions into two parts(N) + 1</p>
+<p><a href="/?ask=quiz%20me%20on%20one%20more%20element%20doubles%20the%20partitions%20into%20two%20parts%20and%20adds%20one">Practise one more element doubles the partitions into two parts and adds one</a></p>
+</section>
+<section>
+<h2>The transitive closure of a relation</h2>
+<p>Here is an algorithm for “the transitive closure of a relation”:</p>
+<p>Let R be a list of 9 whole numbers from 0 to 1.
+For each K from 0 to 2:
+  For each I from 0 to 2:
+    If item (3 times I plus K) of R is 1:
+      For each J from 0 to 2:
+        If item (3 times K plus J) of R is 1:
+          Set item 3 times I plus J of R to 1.
+Give R as the answer.</p>
+<p>The set has the elements 0, 1 and 2. The list R holds 9 items, three for each element. Item 3 times I plus J is 1 when the element I is related to J, and 0 otherwise. When I is related to K and K is related to J, the pair of I and J is added. The elements 0, 1 and 2 take the place of K in turn. This is Warshall's method.</p>
+<p>It takes R as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute R. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20transitive%20closure%20of%20a%20relation">Practise the transitive closure of a relation</a></p>
+</section>
+<section>
+<h2>The symmetric closure of a relation</h2>
+<p>Here is an algorithm for “the symmetric closure of a relation”:</p>
+<p>Let R be a list of 9 whole numbers from 0 to 1.
+For each I from 0 to 2:
+  For each J from 0 to 2:
+    If item (3 times I plus J) of R is 1:
+      Set item 3 times J plus I of R to 1.
+Give R as the answer.</p>
+<p>The set has the elements 0, 1 and 2. The list R holds 9 items, three for each element. Item 3 times I plus J is 1 when the element I is related to J, and 0 otherwise. For each pair of the relation, the reverse pair is added.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20symmetric%20closure%20of%20a%20relation">Practise the symmetric closure of a relation</a></p>
+</section>
+<section>
+<h2>The equivalence class of an element</h2>
+<p>Here is an algorithm for “the equivalence class of an element”:</p>
+<p>Let A be a list of 1 to 6 whole numbers from 0 to 20.
+Let X be a whole number from 0 to 20.
+Let N be a whole number from 2 to 5.
+Let Class be the empty list.
+For each I from 0 to the length of A minus 1:
+  If item I of A modulo N is X modulo N:
+    Append item I of A to Class.
+Give Class as the answer.</p>
+<p>Two items of A are related when they have the same remainder on division by N. The result lists the items of A that are related to X.</p>
+<p>It takes A, X and N as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute Class. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20equivalence%20class%20of%20an%20element">Practise the equivalence class of an element</a></p>
+</section>
+<section>
+<h2>Checking whether two parts form a partition</h2>
+<p>Here is an algorithm for “checking whether two parts form a partition”:</p>
+<p>Let X be a list of 0 to 2 whole numbers from 0 to 2.
+Let Y be a list of 0 to 2 whole numbers from 0 to 2.
+Let Good be true.
+If the length of X plus the length of Y is not 3:
+  Set Good to false.
+Let All be X.
+For each I from 0 to the length of Y minus 1:
+  Append item I of Y to All.
+For each V from 0 to 2:
+  Let Seen be 0.
+  For each I from 0 to the length of All minus 1:
+    If item I of All is V:
+      Add 1 to Seen.
+  If Seen is not 1:
+    Set Good to false.
+Give Good as the answer.</p>
+<p>The set holds the numbers 0, 1 and 2. The lists X and Y are the two parts. They form a partition when both are not empty and every number of the set occurs exactly once in the two lists together.</p>
+<p>It takes X and Y as its inputs, given in the first lines.</p>
+<p>Its answer is true when Good is true, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20checking%20whether%20two%20parts%20form%20a%20partition">Practise checking whether two parts form a partition</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/gate-cs-engineering-mathematics/">GATE Computer Science Engineering mathematics</a></li>
+<li><a href="/course/ktu-btech-cse-mathematics/">KTU B.Tech Computer Science and Engineering Mathematics for computing</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

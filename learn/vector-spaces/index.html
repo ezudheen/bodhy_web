@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Row reduction, rank and vector spaces: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A linear transformation sends sums to sums and multiples to multiples. A matrix describes it once the bases are chosen.">
+<link rel="canonical" href="https://www.bodhy.io/learn/vector-spaces/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Row reduction, rank and vector spaces: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A linear transformation sends sums to sums and multiples to multiples. A matrix describes it once the bases are chosen.">
+<meta property="og:url" content="https://www.bodhy.io/learn/vector-spaces/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Row reduction, rank and vector spaces</h1>
+<p><a class="go" href="/?ask=teach%20me%20Row%20reduction%2C%20rank%20and%20vector%20spaces">Learn Row reduction, rank and vector spaces with the tutor</a></p>
+<section>
+<h2>Nullity</h2>
+<p>A linear transformation sends sums to sums and multiples to multiples. A matrix describes it once the bases are chosen.</p>
+<p>The kernel holds the vectors that are sent to 0. The range holds all vectors that are reached.</p>
+<p>The dimension of the range is the rank, and the dimension of the kernel is the nullity.</p>
+<p>Nullity means the dimension of the kernel of a matrix with N columns and the rank R. We write it as nullity(N, R).</p>
+<p>Here N is a number of columns and R is a rank, and the result is a number.</p>
+<p>The formula is nullity(N, R) = N − R.</p>
+<h3>A worked example</h3>
+<p>Let N = 4 and R = 3.</p>
+<p>nullity(N, R) = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20nullity">Practise nullity</a></p>
+</section>
+<section>
+<h2>Free unknowns</h2>
+<p>Gauss elimination changes a system of linear equations into a simpler one with the same solutions.</p>
+<p>Three row operations are allowed. We may exchange two rows, multiply a row by a number that is not 0, and add a multiple of one row to another.</p>
+<p>In row echelon form, each row starts further to the right than the row above it. The first entry of a row that is not 0 is its pivot.</p>
+<p>The rank of a matrix is the number of pivots in its row echelon form. It is also the number of independent rows.</p>
+<p>The augmented matrix has one more column with the right sides.</p>
+<p>A system has a solution exactly when the matrix and the augmented matrix have the same rank. The solution is unique when this rank equals the number of unknowns.</p>
+<p>Free unknowns means how many unknowns can be chosen freely in a system that has solutions, with N unknowns and a matrix of rank R. We write it as free unknowns(N, R).</p>
+<p>The formula is free unknowns(N, R) = N − R.</p>
+<h3>A worked example</h3>
+<p>Let N = 4 and R = 3.</p>
+<p>free unknowns(N, R) = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20free%20unknowns">Practise free unknowns</a></p>
+</section>
+<section>
+<h2>Number of solutions of a system</h2>
+<p>Number of solutions of a system means how many solutions a system with N unknowns has, when the matrix has the rank R and the augmented matrix has the rank S. We write it as solutions of the system(N, R, S).</p>
+<p>Here N is a number of columns and R and S are ranks, and the result is a number of solutions.</p>
+<p>The rule is solutions of the system(N, R, S) = if R ≠ S then no solution else if R = N then exactly one solution else infinitely many solutions.</p>
+<p>if P then X else Y gives X when P is true, and Y when it is false.</p>
+<p>≠ means “is not equal to”.</p>
+<h3>A worked example</h3>
+<p>Let N = 8, R = 1 and S = 1.</p>
+<p>solutions of the system(N, R, S) = infinitely many solutions.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20solutions%20of%20a%20system">Practise number of solutions of a system</a></p>
+</section>
+<section>
+<h2>Dimension of a space</h2>
+<p>A vector space is a set whose elements can be added and multiplied by numbers, with the usual rules.</p>
+<p>Lists of numbers, matrices and polynomials are all examples.</p>
+<p>A subspace is a part that contains 0 and is closed. This means that sums and multiples of its elements stay in it.</p>
+<p>The span of some vectors is the set of all sums of their multiples.</p>
+<p>Vectors are linearly independent when none of them is in the span of the others.</p>
+<p>A basis is a set of independent vectors that spans the whole space. All bases have the same size, which is the dimension.</p>
+<p>Dimension of a space means the dimension of the space X over the real numbers. We write it as dimension(X).</p>
+<p>Here X is a vector space, and the result is a rank.</p>
+<p><a href="/?ask=quiz%20me%20on%20dimension%20of%20a%20space">Practise dimension of a space</a></p>
+</section>
+<section>
+<h2>Subspace test</h2>
+<p>Subspace test means whether the set X is a subspace of the plane, and if not, why. We write it as subspace test(X).</p>
+<p>Here X is a part of the plane, and the result is a verdict.</p>
+<p><a href="/?ask=quiz%20me%20on%20subspace%20test">Practise subspace test</a></p>
+</section>
+<section>
+<h2>First entry of an image</h2>
+<p>First entry of an image means the first entry of the image of the vector with the entries S and T, where the matrix has the first row X, Y and the second row Z, W. We write it as first entry(X, Y, Z, W, S, T).</p>
+<p>Here X, Y, Z, W, S and T are entries, and the result is a number.</p>
+<p>The formula is first entry(X, Y, Z, W, S, T) = XS + YT.</p>
+<p><a href="/?ask=quiz%20me%20on%20first%20entry%20of%20an%20image">Practise first entry of an image</a></p>
+</section>
+<section>
+<h2>Second entry of an image</h2>
+<p>Second entry of an image means the second entry of the image of the vector with the entries S and T, where the matrix has the first row X, Y and the second row Z, W. We write it as second entry(X, Y, Z, W, S, T).</p>
+<p>The formula is second entry(X, Y, Z, W, S, T) = ZS + WT.</p>
+<p><a href="/?ask=quiz%20me%20on%20second%20entry%20of%20an%20image">Practise second entry of an image</a></p>
+</section>
+<section>
+<h2>Vector in the kernel</h2>
+<p>Vector in the kernel means whether the matrix with the first row X, Y and the second row Z, W sends the vector with the entries S and T to 0. We write it as in the kernel(X, Y, Z, W, S, T).</p>
+<p>Here X, Y, Z, W, S and T are entries. The answer is true or false.</p>
+<p>By definition, in the kernel(X, Y, Z, W, S, T) ⇔ XS + YT = 0 ∧ ZS + WT = 0.</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p><a href="/?ask=quiz%20me%20on%20vector%20in%20the%20kernel">Practise vector in the kernel</a></p>
+</section>
+<section>
+<h2>Basis of the plane</h2>
+<p>Basis of the plane means whether the vector with the entries X and Y and the vector with the entries Z and W form a basis of the plane. We write it as basis(X, Y, Z, W).</p>
+<p>Here X, Y, Z and W are entries. The answer is true or false.</p>
+<p>By definition, basis(X, Y, Z, W) ⇔ XW − YZ ≠ 0.</p>
+<p><a href="/?ask=quiz%20me%20on%20basis%20of%20the%20plane">Practise basis of the plane</a></p>
+</section>
+<section>
+<h2>First usual coordinate</h2>
+<p>First usual coordinate means the first usual coordinate of the vector that has the coordinates S and T in the new basis. We write it as first usual coordinate(S, T).</p>
+<p>Here S and T are entries, and the result is a number.</p>
+<p>For the basis (1, 1) and (1, −1), first usual coordinate(S, T) = S + T.</p>
+<p><a href="/?ask=quiz%20me%20on%20first%20usual%20coordinate">Practise first usual coordinate</a></p>
+</section>
+<section>
+<h2>Second usual coordinate</h2>
+<p>Second usual coordinate means the second usual coordinate of the vector that has the coordinates S and T in the new basis. We write it as second usual coordinate(S, T).</p>
+<p>For the basis (1, 1) and (1, −1), second usual coordinate(S, T) = S − T.</p>
+<p><a href="/?ask=quiz%20me%20on%20second%20usual%20coordinate">Practise second usual coordinate</a></p>
+</section>
+<section>
+<h2>First new coordinate</h2>
+<p>First new coordinate means the first coordinate in the new basis of the vector with the usual coordinates S and T. We write it as first new coordinate(S, T).</p>
+<p>For the basis (1, 1) and (1, −1), first new coordinate(S, T) = (S + T) / 2.</p>
+<p><a href="/?ask=quiz%20me%20on%20first%20new%20coordinate">Practise first new coordinate</a></p>
+</section>
+<section>
+<h2>Rank and nullity add up to the number of columns</h2>
+<p>Theorem: rank and nullity add up to the number of columns.</p>
+<p>R ≤ N ⇒ R + nullity(N, R) = N</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20rank%20and%20nullity%20add%20up%20to%20the%20number%20of%20columns">Practise rank and nullity add up to the number of columns</a></p>
+</section>
+<section>
+<h2>a homogeneous system always has a solution</h2>
+<p>Theorem: a homogeneous system always has a solution.</p>
+<p>R ≤ N ⇒ solutions of the system(N, R, R) ≠ no solution</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20homogeneous%20system%20always%20has%20a%20solution">Practise a homogeneous system always has a solution</a></p>
+</section>
+<section>
+<h2>a linear transformation keeps multiples</h2>
+<p>Theorem: a linear transformation keeps multiples.</p>
+<p>first entry(X, Y, Z, W, 2S, 2T) = 2 × first entry(X, Y, Z, W, S, T)</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20linear%20transformation%20keeps%20multiples">Practise a linear transformation keeps multiples</a></p>
+</section>
+<section>
+<h2>Changing the basis and back gives the old coordinate</h2>
+<p>Theorem: changing the basis and back gives the old coordinate.</p>
+<p>first new coordinate(first usual coordinate(S, T), second usual coordinate(S, T)) = S</p>
+<p><a href="/?ask=quiz%20me%20on%20changing%20the%20basis%20and%20back%20gives%20the%20old%20coordinate">Practise changing the basis and back gives the old coordinate</a></p>
+</section>
+<section>
+<h2>Row echelon form of a matrix</h2>
+<p>Here is an algorithm for “row echelon form of a matrix”:</p>
+<p>Let A be a list of 9 to 9 integers from minus 3 to 3.
+Let R be 0.
+For each C from 0 to 2:
+  Let P be minus 1.
+  For each I from R to 2:
+    If P is minus 1 and item (3 times I plus C) of A is not 0:
+      Set P to I.
+  If P is not minus 1:
+    If P is not R:
+      For each J from 0 to 2:
+        Swap items (3 times P plus J) and (3 times R plus J) of A.
+    For each I from R plus 1 to 2:
+      Let F be item (3 times I plus C) of A over item (3 times R plus C) of A.
+      For each J from 0 to 2:
+        Set item 3 times I plus J of A to item (3 times I plus J) of A minus F times item (3 times R plus J) of A.
+    Add 1 to R.
+Give A as the answer.</p>
+<p>The matrix has 3 rows and 3 columns, and A lists it row by row. For each column, a row with an entry that is not 0 becomes the next pivot row. A multiple of it is subtracted from each row below it, so that the entries below the pivot become 0.</p>
+<p>It takes A as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute A. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20row%20echelon%20form%20of%20a%20matrix">Practise row echelon form of a matrix</a></p>
+</section>
+<section>
+<h2>The rank of a matrix</h2>
+<p>Here is an algorithm for “the rank of a matrix”:</p>
+<p>Let A be a list of 9 to 9 integers from minus 2 to 2.
+Let R be 0.
+For each C from 0 to 2:
+  Let P be minus 1.
+  For each I from R to 2:
+    If P is minus 1 and item (3 times I plus C) of A is not 0:
+      Set P to I.
+  If P is not minus 1:
+    If P is not R:
+      For each J from 0 to 2:
+        Swap items (3 times P plus J) and (3 times R plus J) of A.
+    For each I from R plus 1 to 2:
+      Let F be item (3 times I plus C) of A over item (3 times R plus C) of A.
+      For each J from 0 to 2:
+        Set item 3 times I plus J of A to item (3 times I plus J) of A minus F times item (3 times R plus J) of A.
+    Add 1 to R.
+Give R as the answer.</p>
+<p>The matrix has 3 rows and 3 columns, and A lists it row by row. The matrix is brought to row echelon form. The rank R is the number of pivots.</p>
+<p>The steps before the last line compute R. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20rank%20of%20a%20matrix">Practise the rank of a matrix</a></p>
+</section>
+<section>
+<h2>Solving two equations by elimination</h2>
+<p>Here is an algorithm for “solving two equations by elimination”:</p>
+<p>Let X be a whole number from 1 to 5.
+Let Y be an integer from minus 4 to 4.
+Let E be an integer from minus 9 to 9.
+Let Z be an integer from minus 4 to 4.
+Let W be an integer from minus 4 to 4.
+Let F be an integer from minus 9 to 9.
+Assume X times W minus Y times Z is not 0.
+Let K be Z over X.
+Let P be W minus K times Y.
+Let Q be F minus K times E.
+Let V be Q over P.
+Let U be (E minus Y times V) over X.
+Give the list [U, V] as the answer.</p>
+<p>The equations are X · x + Y · y = E and Z · x + W · y = F. The first equation, times Z over X, is subtracted from the second one. Then y is found, and x follows from the first equation. The result lists x and y.</p>
+<p>It takes X, Y, E, Z, W and F as its inputs, given in the first lines.</p>
+<p>Its answer is the list [U, V].</p>
+<p><a href="/?ask=quiz%20me%20on%20solving%20two%20equations%20by%20elimination">Practise solving two equations by elimination</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-mathematics-2/">NIT Calicut B.Tech CSE Semester 2 Mathematics II</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

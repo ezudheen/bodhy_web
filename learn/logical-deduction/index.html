@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rules of inference and resolution: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="An argument has premises and a conclusion. It is valid when the conclusion is true in every case in which all premises are true.">
+<link rel="canonical" href="https://www.bodhy.io/learn/logical-deduction/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Rules of inference and resolution: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="An argument has premises and a conclusion. It is valid when the conclusion is true in every case in which all premises are true.">
+<meta property="og:url" content="https://www.bodhy.io/learn/logical-deduction/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Rules of inference and resolution</h1>
+<p><a class="go" href="/?ask=teach%20me%20Rules%20of%20inference%20and%20resolution">Learn Rules of inference and resolution with the tutor</a></p>
+<section>
+<h2>Name of an argument form</h2>
+<p>An argument has premises and a conclusion.</p>
+<p>It is valid when the conclusion is true in every case in which all premises are true.</p>
+<p>A rule of inference is a short valid argument. A longer proof uses such rules one after another.</p>
+<p>Name of an argument form means the usual name of the argument X. We write it as usual name(X).</p>
+<p>Here X is a form of argument, and the result is a name of a form.</p>
+<h3>A worked example</h3>
+<p>Let X = X ∨ Y and ¬X ∨ Z, so Y ∨ Z.</p>
+<p>usual name(X) = resolution.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20name%20of%20an%20argument%20form">Practise name of an argument form</a></p>
+</section>
+<section>
+<h2>Converse</h2>
+<p>The converse of an implication exchanges its two parts. It does not follow from the implication.</p>
+<p>To conclude X from X ⇒ Y and Y is a mistake. It is called affirming the consequent.</p>
+<p>Converse means the implication from the second statement back to the first. We write it as converse(X, Y).</p>
+<p>Here X and Y are statements. The answer is true or false.</p>
+<p>By definition, converse(X, Y) ⇔ Y ⇒ X.</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<h3>A worked example</h3>
+<p>Let X = false and Y = false.</p>
+<p>converse(X, Y) is true.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20converse">Practise converse</a></p>
+</section>
+<section>
+<h2>Case against the converse</h2>
+<p>Case against the converse means whether these truth values make the implication from X to Y true and its converse false. We write it as case against the converse(X, Y).</p>
+<p>By definition, case against the converse(X, Y) ⇔ (X ⇒ Y) ∧ ¬(Y ⇒ X).</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p>¬ means “not”: ¬X is true when X is false.</p>
+<h3>A worked example</h3>
+<p>Let X = false and Y = false.</p>
+<p>case against the converse(X, Y) is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20case%20against%20the%20converse">Practise case against the converse</a></p>
+</section>
+<section>
+<h2>Value of a clause</h2>
+<p>A literal is a variable or its negation. A clause is a disjunction of literals.</p>
+<p>A formula is in conjunctive normal form when it is a conjunction of clauses.</p>
+<p>A formula is satisfiable when some choice of truth values makes it true.</p>
+<p>Resolution joins two clauses that contain a variable and its negation. The new clause holds all their other literals.</p>
+<p>To prove a conclusion, add its negation to the premises and resolve again and again.</p>
+<p>When the empty clause appears, the clauses cannot all be true, so the conclusion follows.</p>
+<p>Value of a clause means whether the clause X ∨ ¬Y ∨ Z is true. We write it as clause(X, Y, Z).</p>
+<p>Here X, Y and Z are statements. The answer is true or false.</p>
+<p>For the clause X ∨ ¬Y ∨ Z, clause(X, Y, Z) ⇔ X ∨ ¬Y ∨ Z.</p>
+<p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
+<p><a href="/?ask=quiz%20me%20on%20value%20of%20a%20clause">Practise value of a clause</a></p>
+</section>
+<section>
+<h2>Rows to check</h2>
+<p>Rows to check means the number of rows in the truth table of a formula with N variables. We write it as rows to check(N).</p>
+<p>Here N is a number of variables, and the result is a number.</p>
+<p>The formula is rows to check(N) = 2^N.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20rows%20to%20check">Practise rows to check</a></p>
+</section>
+<section>
+<h2>Modus tollens</h2>
+<p>A proof by contradiction assumes that the statement is false. When this leads to a statement and its negation, the assumption was wrong.</p>
+<p>A proof by contraposition shows that not Y leads to not X. This proves that X leads to Y.</p>
+<p>Theorem: modus tollens.</p>
+<p>(X ⇒ Y) ∧ ¬Y ⇒ ¬X</p>
+<p><a href="/?ask=quiz%20me%20on%20modus%20tollens">Practise modus tollens</a></p>
+</section>
+<section>
+<h2>Hypothetical syllogism</h2>
+<p>Theorem: hypothetical syllogism.</p>
+<p>(X ⇒ Y) ∧ (Y ⇒ Z) ⇒ X ⇒ Z</p>
+<p><a href="/?ask=quiz%20me%20on%20hypothetical%20syllogism">Practise hypothetical syllogism</a></p>
+</section>
+<section>
+<h2>Disjunctive syllogism</h2>
+<p>Theorem: disjunctive syllogism.</p>
+<p>(X ∨ Y) ∧ ¬X ⇒ Y</p>
+<p><a href="/?ask=quiz%20me%20on%20disjunctive%20syllogism">Practise disjunctive syllogism</a></p>
+</section>
+<section>
+<h2>The rule of resolution</h2>
+<p>Theorem: the rule of resolution.</p>
+<p>(X ∨ Y) ∧ (¬X ∨ Z) ⇒ Y ∨ Z</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20rule%20of%20resolution">Practise the rule of resolution</a></p>
+</section>
+<section>
+<h2>Proof by contradiction</h2>
+<p>Theorem: proof by contradiction.</p>
+<p>(¬X ⇒ Y) ∧ (¬X ⇒ ¬Y) ⇒ X</p>
+<p><a href="/?ask=quiz%20me%20on%20proof%20by%20contradiction">Practise proof by contradiction</a></p>
+</section>
+<section>
+<h2>An implication as a clause</h2>
+<p>Theorem: an implication as a clause.</p>
+<p>(X ⇒ Y) ⇔ (¬X ∨ Y)</p>
+<p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
+<p><a href="/?ask=quiz%20me%20on%20an%20implication%20as%20a%20clause">Practise an implication as a clause</a></p>
+</section>
+<section>
+<h2>Constructive dilemma</h2>
+<p>Theorem: constructive dilemma.</p>
+<p>(X ⇒ Z) ∧ (Y ⇒ Z) ∧ (X ∨ Y) ⇒ Z</p>
+<p><a href="/?ask=quiz%20me%20on%20constructive%20dilemma">Practise constructive dilemma</a></p>
+</section>
+<section>
+<h2>Resolving two clauses</h2>
+<p>Here is an algorithm for “resolving two clauses”:</p>
+<p>Let C be a list of 1 to 3 integers from minus 3 to 3.
+Let D be a list of 1 to 3 integers from minus 3 to 3.
+Let V be a whole number from 1 to 3.
+Assume for every I from 0 to the length of C minus 1, item I of C is not 0.
+Assume for every I from 0 to the length of D minus 1, item I of D is not 0.
+Assume for some I from 0 to the length of C minus 1, item I of C is V.
+Assume for some I from 0 to the length of D minus 1, item I of D is minus V.
+Let R be the empty list.
+For each I from 0 to the length of C plus the length of D minus 1:
+  Let X be V.
+  If I is less than the length of C:
+    Set X to item I of C.
+  Otherwise:
+    Set X to item (I minus the length of C) of D.
+    If X is minus V:
+      Set X to V.
+  Let Seen be X is V.
+  For each K from 0 to the length of R minus 1:
+    If item K of R is X:
+      Set Seen to true.
+  If not Seen:
+    Append X to R.
+Give R as the answer.</p>
+<p>Literals are written as numbers. The number 1, 2 or 3 is a variable, and −1, −2 or −3 is its negation. C and D are clauses, and V is the variable to remove. C contains V, and D contains its negation. The result holds the other literals of both, each only once.</p>
+<p>It takes C, D and V as its inputs, given in the first lines.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute R. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20resolving%20two%20clauses">Practise resolving two clauses</a></p>
+</section>
+<section>
+<h2>Counting the choices that satisfy two clauses</h2>
+<p>Here is an algorithm for “counting the choices that satisfy two clauses”:</p>
+<p>Let C be a list of 1 to 2 integers from minus 3 to 3.
+Let D be a list of 1 to 2 integers from minus 3 to 3.
+Assume for every I from 0 to the length of C minus 1, item I of C is not 0.
+Assume for every I from 0 to the length of D minus 1, item I of D is not 0.
+Let Total be 0.
+For each Row from 0 to 7:
+  Let T be the list [0, Row divided by 4, Row divided by 2 modulo 2, Row modulo 2].
+  Let P be 0.
+  For each I from 0 to the length of C minus 1:
+    Let L be item I of C.
+    If (L is greater than 0 and item the absolute value of L of T is 1) or (L is less than 0 and item the absolute value of L of T is 0):
+      Set P to 1.
+  Let Q be 0.
+  For each I from 0 to the length of D minus 1:
+    Set L to item I of D.
+    If (L is greater than 0 and item the absolute value of L of T is 1) or (L is less than 0 and item the absolute value of L of T is 0):
+      Set Q to 1.
+  Add P times Q to Total.
+Give Total as the answer.</p>
+<p>Literals are written as numbers. The number 1, 2 or 3 is a variable, and −1, −2 or −3 is its negation. Each of C and D is a clause. All 8 choices of truth values for the three variables are tried. The formula is satisfiable when the result is more than 0.</p>
+<p>It takes C and D as its inputs, given in the first lines.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p>The steps before the last line compute Total. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20counting%20the%20choices%20that%20satisfy%20two%20clauses">Practise counting the choices that satisfy two clauses</a></p>
+</section>
+<section>
+<h2>Forward chaining with implications</h2>
+<p>Here is an algorithm for “forward chaining with implications”:</p>
+<p>Let R be a list of 4 whole numbers from 0 to 3.
+Let K be the list [1, 0, 0, 0].
+For each Round from 1 to 2:
+  For each I from 0 to 1:
+    If item item 2 times I of R of K is 1:
+      Set item item (2 times I plus 1) of R of K to 1.
+Give K as the answer.</p>
+<p>The statements are numbered from 0 to 3. The list R holds two implications as pairs, so its first two items mean that the first statement leads to the second. Statement 0 is given. The result lists the statements that follow, marked 1.</p>
+<p>It takes R as its input, given in the first line.</p>
+<p>The steps before the last line compute K. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20forward%20chaining%20with%20implications">Practise forward chaining with implications</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-discrete-structures-2/">NIT Calicut B.Tech CSE Semester 2 Discrete Structures II</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Congruences, inverses and RSA: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A modular power is the remainder of a power on division by N. The remainder is taken after every multiplication, so the numbers stay small.">
+<link rel="canonical" href="https://www.bodhy.io/learn/congruences-rsa/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Congruences, inverses and RSA: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A modular power is the remainder of a power on division by N. The remainder is taken after every multiplication, so the numbers stay small.">
+<meta property="og:url" content="https://www.bodhy.io/learn/congruences-rsa/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Congruences, inverses and RSA</h1>
+<p><a class="go" href="/?ask=teach%20me%20Congruences%2C%20inverses%20and%20RSA">Learn Congruences, inverses and RSA with the tutor</a></p>
+<section>
+<h2>Modular power</h2>
+<p>A modular power is the remainder of a power on division by N.</p>
+<p>The remainder is taken after every multiplication, so the numbers stay small.</p>
+<p>Modular power means the remainder when X to the power K is divided by N. We write it as power mod N(X, K, N).</p>
+<p>Here X is a number, K is an exponent and N is a modulus, and the result is a number.</p>
+<p>The formula is power mod N(X, K, N) = X^K mod N.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let X = 4, K = 2 and N = 12.</p>
+<p>power mod N(X, K, N) = 4.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20modular%20power">Practise modular power</a></p>
+</section>
+<section>
+<h2>Inverse modulo N</h2>
+<p>An inverse of X modulo N is a number whose product with X leaves the remainder 1 on division by N.</p>
+<p>It takes the place of division in modular arithmetic.</p>
+<p>It exists exactly when X and N have no common factor except 1.</p>
+<p>Inverse modulo N means whether Y is an inverse of X modulo N. We write it as inverse of(X, Y, N).</p>
+<p>Here X and Y are numbers and N is a modulus. The answer is true or false.</p>
+<p>By definition, inverse of(X, Y, N) ⇔ (XY) mod N = 1.</p>
+<h3>A worked example</h3>
+<p>Let X = 3, Y = 3 and N = 15.</p>
+<p>inverse of(X, Y, N) is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20inverse%20modulo%20N">Practise inverse modulo N</a></p>
+</section>
+<section>
+<h2>Solvable linear congruence</h2>
+<p>Two numbers are congruent modulo N when they leave the same remainder on division by N.</p>
+<p>A linear congruence asks for the numbers z for which X · z and Y leave the same remainder on division by N.</p>
+<p>It has a solution exactly when the greatest common divisor of X and N divides Y.</p>
+<p>Solvable linear congruence means whether the linear congruence with the coefficient X, the right side Y and the modulus N has a solution. We write it as solvable(X, Y, N).</p>
+<p>By definition, solvable(X, Y, N) ⇔ Y mod gcd(X, N) = 0.</p>
+<p>gcd(X, Y) is the greatest common divisor of X and Y: the largest whole number that divides both.</p>
+<h3>A worked example</h3>
+<p>Let X = 3, Y = 3 and N = 15.</p>
+<p>solvable(X, Y, N) is true.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20solvable%20linear%20congruence">Practise solvable linear congruence</a></p>
+</section>
+<section>
+<h2>Number of solutions of a linear congruence</h2>
+<p>Number of solutions of a linear congruence means how many numbers below N solve the linear congruence with the coefficient X, the right side Y and the modulus N. We write it as solutions(X, Y, N).</p>
+<p>Here X and Y are numbers and N is a modulus, and the result is a number.</p>
+<p>The formula is solutions(X, Y, N) = |{z ∈ {0…N − 1} : (Xz) mod N = Y mod N}|.</p>
+<p>|{x ∈ S : P}| is the number of elements x of S for which P holds.</p>
+<p>{X…Y} is the set of the whole numbers from X to Y.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20solutions%20of%20a%20linear%20congruence">Practise number of solutions of a linear congruence</a></p>
+</section>
+<section>
+<h2>Euler's totient</h2>
+<p>The totient of N counts the numbers from 1 to N that have no common factor with N except 1.</p>
+<p>It is written φ(N).</p>
+<p>Euler's totient means how many numbers from 1 to N have no common factor with N except 1. We write it as φ(N).</p>
+<p>Here N is a modulus, and the result is a number.</p>
+<p>The formula is φ(N) = |{k ∈ {1…N} : gcd(k, N) = 1}|.</p>
+<p><a href="/?ask=quiz%20me%20on%20Euler%27s%20totient">Practise Euler's totient</a></p>
+</section>
+<section>
+<h2>Number with two given remainders</h2>
+<p>Two numbers are coprime when 1 is their only common divisor. The moduli are the numbers we divide by.</p>
+<p>The Chinese remainder theorem says that remainders for coprime moduli fix one number, up to a multiple of the product of the moduli.</p>
+<p>Number with two given remainders means the number from 0 to 14 that leaves the remainder R on division by 3 and the remainder S on division by 5. We write it as joined number(R, S).</p>
+<p>Here R is a remainder on division by 3 and S is a remainder on division by 5, and the result is a number.</p>
+<p>For the moduli 3 and 5, joined number(R, S) = (10R + 6S) mod 15.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20with%20two%20given%20remainders">Practise number with two given remainders</a></p>
+</section>
+<section>
+<h2>RSA encryption</h2>
+<p>RSA is a cryptosystem with two keys. The public key locks a message, and only the private key opens it.</p>
+<p>The modulus N is a product of two different primes. The message is raised to the public exponent E modulo N.</p>
+<p>The numbers here are tiny. Real keys have hundreds of digits, because RSA is safe only while N cannot be factored.</p>
+<p>RSA encryption means the number that is sent for the message X, when the public key has the exponent E and the modulus N. We write it as locked message(X, E, N).</p>
+<p>Here X is a message, E is a public exponent and N is an RSA modulus, and the result is a number.</p>
+<p>The formula is locked message(X, E, N) = X^E mod N.</p>
+<p><a href="/?ask=quiz%20me%20on%20RSA%20encryption">Practise RSA encryption</a></p>
+</section>
+<section>
+<h2>One step of Euclid's algorithm keeps the greatest common divisor</h2>
+<p>Euclid's algorithm finds the greatest common divisor of two numbers.</p>
+<p>It replaces the larger number by the remainder of a division, again and again, until the remainder is 0.</p>
+<p>The number of steps grows only with the number of digits, so it is fast even for large numbers.</p>
+<p>Theorem: one step of Euclid's algorithm keeps the greatest common divisor.</p>
+<p>gcd(X, N) = gcd(N, X mod N)</p>
+<p><a href="/?ask=quiz%20me%20on%20one%20step%20of%20Euclid%27s%20algorithm%20keeps%20the%20greatest%20common%20divisor">Practise one step of Euclid's algorithm keeps the greatest common divisor</a></p>
+</section>
+<section>
+<h2>Fermat's little theorem</h2>
+<p>Fermat's little theorem is about powers modulo a prime number. Euler's theorem is the same idea for every modulus.</p>
+<p>Fermat's theorem gives a test. When the power is not 1, the number is certainly not prime.</p>
+<p>When the power is 1, the number is probably prime, but not certainly.</p>
+<p>Theorem: Fermat's little theorem.</p>
+<p>X mod P ≠ 0 ⇒ X^(P − 1) mod P = 1</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>≠ means “is not equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20Fermat%27s%20little%20theorem">Practise Fermat's little theorem</a></p>
+</section>
+<section>
+<h2>The totient of a prime</h2>
+<p>Theorem: the totient of a prime.</p>
+<p>φ(P) = P − 1</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20totient%20of%20a%20prime">Practise the totient of a prime</a></p>
+</section>
+<section>
+<h2>Euler's theorem</h2>
+<p>Theorem: Euler's theorem.</p>
+<p>gcd(X, N) = 1 ⇒ X^φ(N) mod N = 1</p>
+<p><a href="/?ask=quiz%20me%20on%20Euler%27s%20theorem">Practise Euler's theorem</a></p>
+</section>
+<section>
+<h2>a solvable congruence has as many solutions as the greatest common divisor</h2>
+<p>Theorem: a solvable congruence has as many solutions as the greatest common divisor.</p>
+<p>solvable(X, Y, N) ⇒ solutions(X, Y, N) = gcd(X, N)</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20solvable%20congruence%20has%20as%20many%20solutions%20as%20the%20greatest%20common%20divisor">Practise a solvable congruence has as many solutions as the greatest common divisor</a></p>
+</section>
+<section>
+<h2>The joined number has both remainders</h2>
+<p>Theorem: the joined number has both remainders.</p>
+<p>joined number(R, S) mod 3 = R ∧ joined number(R, S) mod 5 = S</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20joined%20number%20has%20both%20remainders">Practise the joined number has both remainders</a></p>
+</section>
+<section>
+<h2>The remainders of Euclid's algorithm</h2>
+<p>Here is an algorithm for “the remainders of Euclid's algorithm”:</p>
+<p>Let X be a whole number from 10 to 60.
+Let Y be a whole number from 2 to 40.
+Let L be the empty list.
+While Y is not 0:
+  Let R be X modulo Y.
+  Append R to L.
+  Set X to Y.
+  Set Y to R.
+Give L as the answer.</p>
+<p>Divide X by Y, then Y by the remainder, and so on. The result lists the remainders. The last one before 0 is the greatest common divisor.</p>
+<p>It takes X and Y as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute L. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20remainders%20of%20Euclid%27s%20algorithm">Practise the remainders of Euclid's algorithm</a></p>
+</section>
+<section>
+<h2>The extended Euclidean algorithm</h2>
+<p>Here is an algorithm for “the extended Euclidean algorithm”:</p>
+<p>Let X be a whole number from 2 to 40.
+Let Y be a whole number from 1 to 40.
+Let S be 1.
+Let T be 0.
+Let U be 0.
+Let V be 1.
+While Y is not 0:
+  Let K be X divided by Y.
+  Let R be X minus K times Y.
+  Set X to Y.
+  Set Y to R.
+  Let N be S minus K times U.
+  Set S to U.
+  Set U to N.
+  Set N to T minus K times V.
+  Set T to V.
+  Set V to N.
+Give the list [X, S, T] as the answer.</p>
+<p>The result lists three numbers, G, S and T. G is the greatest common divisor of X and Y, and X times S plus Y times T equals G.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p>Its answer is the list [X, S, T].</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20extended%20Euclidean%20algorithm">Practise the extended Euclidean algorithm</a></p>
+</section>
+<section>
+<h2>Fast modular power by squaring</h2>
+<p>Here is an algorithm for “fast modular power by squaring”:</p>
+<p>Let X be a whole number from 2 to 12.
+Let K be a whole number from 0 to 20.
+Let N be a whole number from 2 to 30.
+Let R be 1 modulo N.
+Set X to X modulo N.
+While K is greater than 0:
+  If K is odd:
+    Set R to R times X modulo N.
+  Set X to X times X modulo N.
+  Set K to K divided by 2.
+Give R as the answer.</p>
+<p>Find X to the power K modulo N. The exponent is halved at each step, and X is squared. When the exponent is odd, the result is also multiplied by X.</p>
+<p>It takes X, K and N as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute R. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20fast%20modular%20power%20by%20squaring">Practise fast modular power by squaring</a></p>
+</section>
+<section>
+<h2>Finding a modular inverse</h2>
+<p>Here is an algorithm for “finding a modular inverse”:</p>
+<p>Let X be a whole number from 1 to 20.
+Let N be a whole number from 2 to 15.
+Let Found be 0.
+For each Y from 1 to N minus 1:
+  If X times Y modulo N is 1:
+    Set Found to Y.
+Give Found as the answer.</p>
+<p>Try the numbers from 1 to N minus 1. The result is the number whose product with X leaves the remainder 1 on division by N. It is 0 when X has no inverse.</p>
+<p>It takes X and N as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute Found. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20finding%20a%20modular%20inverse">Practise finding a modular inverse</a></p>
+</section>
+<section>
+<h2>Solving two congruences by sieving</h2>
+<p>Here is an algorithm for “solving two congruences by sieving”:</p>
+<p>Let R be a whole number from 0 to 4.
+Let M be a whole number from 2 to 7.
+Let S be a whole number from 0 to 4.
+Let N be a whole number from 2 to 7.
+Assume for every D from 2 to M, not (M modulo D is 0 and N modulo D is 0).
+Let X be R modulo M.
+While X modulo N is not S modulo N:
+  Add M to X.
+Give X as the answer.</p>
+<p>The number leaves the remainder R on division by M and the remainder S on division by N. Start at R and add M until the second remainder is right. M and N are coprime.</p>
+<p>It takes R, M, S and N as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute X. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20solving%20two%20congruences%20by%20sieving">Practise solving two congruences by sieving</a></p>
+</section>
+<section>
+<h2>Fermat's test for a prime number</h2>
+<p>Here is an algorithm for “Fermat's test for a prime number”:</p>
+<p>Let N be a whole number from 3 to 40.
+Assume N is odd.
+Let R be 1.
+For each I from 1 to N minus 1:
+  Set R to 2 times R modulo N.
+Give whether R is 1 as the answer.</p>
+<p>Find 2 to the power N minus 1 modulo N, for an odd number N. The result is false when this is not 1, and then N is certainly not prime. The result true means that N is probably prime.</p>
+<p>It takes N as its input, given in the first line.</p>
+<p>Its answer is true when R is 1, and false otherwise.</p>
+<p><a href="/?ask=quiz%20me%20on%20Fermat%27s%20test%20for%20a%20prime%20number">Practise Fermat's test for a prime number</a></p>
+</section>
+<section>
+<h2>Sending a message with RSA</h2>
+<p>Here is an algorithm for “sending a message with RSA”:</p>
+<p>Let X be a whole number from 2 to 30.
+Let C be X to the power 3 modulo 33.
+Let D be 1.
+For each I from 1 to 7:
+  Set D to D times C modulo 33.
+Give the list [C, D] as the answer.</p>
+<p>The primes are 3 and 11, so the modulus is 33 and the totient is 20. The public exponent is 3, and the private exponent is 7, because 3 times 7 leaves 1 on division by 20. The result lists the locked message and the opened message.</p>
+<p>It takes X as its input, given in the first line.</p>
+<p>Its answer is the list [C, D].</p>
+<p><a href="/?ask=quiz%20me%20on%20sending%20a%20message%20with%20RSA">Practise sending a message with RSA</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-discrete-structures-2/">NIT Calicut B.Tech CSE Semester 2 Discrete Structures II</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

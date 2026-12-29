@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flip-flops, registers and counters: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="The output of a sequential circuit depends on its present inputs and on what happened before. It remembers the past as its state. The state is kept in memory…">
+<link rel="canonical" href="https://www.bodhy.io/learn/sequential-circuits/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Flip-flops, registers and counters: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="The output of a sequential circuit depends on its present inputs and on what happened before. It remembers the past as its state. The state is kept in memory…">
+<meta property="og:url" content="https://www.bodhy.io/learn/sequential-circuits/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Flip-flops, registers and counters</h1>
+<p><a class="go" href="/?ask=teach%20me%20Flip-flops%2C%20registers%20and%20counters">Learn Flip-flops, registers and counters with the tutor</a></p>
+<section>
+<h2>Next state of an SR flip-flop</h2>
+<p>The output of a sequential circuit depends on its present inputs and on what happened before.</p>
+<p>It remembers the past as its state. The state is kept in memory elements.</p>
+<p>A synchronous circuit changes its state only at the ticks of a clock.</p>
+<p>A latch and a flip-flop both store one bit.</p>
+<p>A latch can change as long as it is enabled. A flip-flop changes only at an edge of the clock.</p>
+<p>The stored bit is called Q. The value after the next tick is called the next state.</p>
+<p>An SR flip-flop is set to 1 by S and reset to 0 by R. S and R must not both be 1.</p>
+<p>A JK flip-flop works in the same way, but J = K = 1 is allowed and changes the stored bit.</p>
+<p>A T flip-flop changes the stored bit when T is 1 and keeps it when T is 0. A D flip-flop stores the value of D.</p>
+<p>Next state of an SR flip-flop means the bit stored after the tick, when the inputs are S and R and the stored bit is Q. We write it as next SR state(S, R, Q).</p>
+<p>Here S, R and Q are stored bits, and the result is a number.</p>
+<p>For inputs S and R that are not both 1, next SR state(S, R, Q) = if S = 1 then 1 else if R = 1 then 0 else Q.</p>
+<p>if P then X else Y gives X when P is true, and Y when it is false.</p>
+<h3>A worked example</h3>
+<p>Let S = 1, R = 0 and Q = 0.</p>
+<p>next SR state(S, R, Q) = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20next%20state%20of%20an%20SR%20flip-flop">Practise next state of an SR flip-flop</a></p>
+</section>
+<section>
+<h2>Next state of a JK flip-flop</h2>
+<p>Next state of a JK flip-flop means the bit stored after the tick, when the inputs are J and K and the stored bit is Q. We write it as next JK state(J, K, Q).</p>
+<p>Here J, K and Q are stored bits, and the result is a number.</p>
+<p>The formula is next JK state(J, K, Q) = J × (1 − Q) + (1 − K) × Q.</p>
+<h3>A worked example</h3>
+<p>Let J = 0, K = 0 and Q = 0.</p>
+<p>next JK state(J, K, Q) = 0.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20next%20state%20of%20a%20JK%20flip-flop">Practise next state of a JK flip-flop</a></p>
+</section>
+<section>
+<h2>Next state of a T flip-flop</h2>
+<p>Next state of a T flip-flop means the bit stored after the tick, when the input is T and the stored bit is Q. We write it as next T state(T, Q).</p>
+<p>Here T and Q are stored bits, and the result is a number.</p>
+<p>The formula is next T state(T, Q) = (T + Q) mod 2.</p>
+<h3>A worked example</h3>
+<p>Let T = 0 and Q = 0.</p>
+<p>next T state(T, Q) = 0.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20next%20state%20of%20a%20T%20flip-flop">Practise next state of a T flip-flop</a></p>
+</section>
+<section>
+<h2>Input that a T flip-flop needs</h2>
+<p>An excitation table works backwards. It tells which inputs a flip-flop needs for a wanted change of its state.</p>
+<p>It is used to design a circuit from its state table.</p>
+<p>Input that a T flip-flop needs means the input T that changes the stored bit from Q to R. We write it as needed T(Q, R).</p>
+<p>Here Q and R are stored bits, and the result is a number.</p>
+<p>The formula is needed T(Q, R) = (Q + R) mod 2.</p>
+<p><a href="/?ask=quiz%20me%20on%20input%20that%20a%20T%20flip-flop%20needs">Practise input that a T flip-flop needs</a></p>
+</section>
+<section>
+<h2>Inputs that a JK flip-flop needs</h2>
+<p>Inputs that a JK flip-flop needs means the values of J and K that make the change X of the stored bit. We write it as needed J and K(X).</p>
+<p>Here X is a change of the stored bit, and the result is an inputs of a JK flip-flop.</p>
+<p><a href="/?ask=quiz%20me%20on%20inputs%20that%20a%20JK%20flip-flop%20needs">Practise inputs that a JK flip-flop needs</a></p>
+</section>
+<section>
+<h2>Flip-flops of a counter</h2>
+<p>A counter moves through a fixed cycle of states, one state for each tick of the clock.</p>
+<p>The number of states in the cycle is the modulus of the counter. A counter with modulus M counts from 0 to M − 1 and starts again.</p>
+<p>With N flip-flops there are 2 to the power N possible states.</p>
+<p>Flip-flops of a counter means the fewest flip-flops that give a counter M different states. We write it as flip-flops(M).</p>
+<p>Here M is a modulus of a counter, and the result is a number.</p>
+<p>The formula is flip-flops(M) = |{i ∈ {0…4} : 2^i &lt; M}|.</p>
+<p>|{x ∈ S : P}| is the number of elements x of S for which P holds.</p>
+<p>{X…Y} is the set of the whole numbers from X to Y.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20flip-flops%20of%20a%20counter">Practise flip-flops of a counter</a></p>
+</section>
+<section>
+<h2>Unused states of a counter</h2>
+<p>Unused states of a counter means how many states of N flip-flops a counter with modulus M does not use. We write it as unused states(N, M).</p>
+<p>Here N is a number of flip-flops and M is a modulus of a counter, and the result is a number.</p>
+<p>The formula is unused states(N, M) = 2^N − M.</p>
+<p><a href="/?ask=quiz%20me%20on%20unused%20states%20of%20a%20counter">Practise unused states of a counter</a></p>
+</section>
+<section>
+<h2>Next state of a counter</h2>
+<p>Next state of a counter means the number that a counter with modulus M shows after the number X. We write it as next count(X, M).</p>
+<p>Here X is a state of a counter and M is a modulus of a counter, and the result is a number.</p>
+<p>The formula is next count(X, M) = (X + 1) mod M.</p>
+<p><a href="/?ask=quiz%20me%20on%20next%20state%20of%20a%20counter">Practise next state of a counter</a></p>
+</section>
+<section>
+<h2>Count after many ticks</h2>
+<p>Count after many ticks means the number that a counter with modulus M shows after K ticks, when it starts at 0. We write it as count(K, M).</p>
+<p>Here K is a number of ticks and M is a modulus of a counter, and the result is a number.</p>
+<p>The formula is count(K, M) = K mod M.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20count%20after%20many%20ticks">Practise count after many ticks</a></p>
+</section>
+<section>
+<h2>States of a Johnson counter</h2>
+<p>A register is a row of flip-flops that stores a word.</p>
+<p>A shift register moves every bit one place at each tick, and takes in a new bit at one end.</p>
+<p>In a ring counter, the last bit goes back to the first place. In a Johnson counter, it goes back inverted.</p>
+<p>States of a Johnson counter means the number of states in the cycle of a Johnson counter with N flip-flops, when it starts with all bits 0. We write it as Johnson states(N).</p>
+<p>Here N is a number of flip-flops, and the result is a number.</p>
+<p>The formula is Johnson states(N) = 2N.</p>
+<p><a href="/?ask=quiz%20me%20on%20states%20of%20a%20Johnson%20counter">Practise states of a Johnson counter</a></p>
+</section>
+<section>
+<h2>What the output depends on</h2>
+<p>A state machine is described by its states, its moves and its outputs. A state diagram draws them, and a state table lists them.</p>
+<p>The two models differ in what the output depends on.</p>
+<p>What the output depends on means what the output of the machine X depends on. We write it as output depends on(X).</p>
+<p>Here X is a model of a state machine, and the result is a basis of the output.</p>
+<p><a href="/?ask=quiz%20me%20on%20what%20the%20output%20depends%20on">Practise what the output depends on</a></p>
+</section>
+<section>
+<h2>Two changes give the old bit back</h2>
+<p>Theorem: two changes give the old bit back.</p>
+<p>next T state(T, next T state(T, Q)) = Q</p>
+<p><a href="/?ask=quiz%20me%20on%20two%20changes%20give%20the%20old%20bit%20back">Practise two changes give the old bit back</a></p>
+</section>
+<section>
+<h2>With both inputs 1, a JK flip-flop inverts its bit</h2>
+<p>Theorem: with both inputs 1, a JK flip-flop inverts its bit.</p>
+<p>next JK state(1, 1, Q) = 1 − Q</p>
+<p><a href="/?ask=quiz%20me%20on%20with%20both%20inputs%201%2C%20a%20JK%20flip-flop%20inverts%20its%20bit">Practise with both inputs 1, a JK flip-flop inverts its bit</a></p>
+</section>
+<section>
+<h2>a JK flip-flop does all that an SR flip-flop does</h2>
+<p>Theorem: a JK flip-flop does all that an SR flip-flop does.</p>
+<p>SR = 0 ⇒ next JK state(S, R, Q) = next SR state(S, R, Q)</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20JK%20flip-flop%20does%20all%20that%20an%20SR%20flip-flop%20does">Practise a JK flip-flop does all that an SR flip-flop does</a></p>
+</section>
+<section>
+<h2>Running a JK flip-flop</h2>
+<p>Here is an algorithm for “running a JK flip-flop”:</p>
+<p>Let J be a list of 4 whole numbers from 0 to 1.
+Let K be a list of 4 whole numbers from 0 to 1.
+Let Q be 0.
+Let States be the empty list.
+For each I from 0 to 3:
+  If Q is 0:
+    Set Q to item I of J.
+  Otherwise:
+    Set Q to 1 minus item I of K.
+  Append Q to States.
+Give States as the answer.</p>
+<p>J and K list the inputs at four ticks. The stored bit is 0 at first. The result lists the stored bit after each tick.</p>
+<p>It takes J and K as its inputs, given in the first lines.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute States. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20running%20a%20JK%20flip-flop">Practise running a JK flip-flop</a></p>
+</section>
+<section>
+<h2>One tick of a binary counter</h2>
+<p>Here is an algorithm for “one tick of a binary counter”:</p>
+<p>Let B be a list of 3 to 4 whole numbers from 0 to 1.
+Let Carry be 1.
+Let N be the length of B.
+For each K from 1 to N:
+  If Carry is 1:
+    Set item N minus K of B to 1 minus item (N minus K) of B.
+    If item (N minus K) of B is 1:
+      Set Carry to 0.
+Give B as the answer.</p>
+<p>B lists the bits of the count from left to right. Going from the right, every 1 becomes 0 until the first 0, which becomes 1. The word 111 goes back to 000.</p>
+<p>It takes B as its input, given in the first line.</p>
+<p>The steps before the last line compute B. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20one%20tick%20of%20a%20binary%20counter">Practise one tick of a binary counter</a></p>
+</section>
+<section>
+<h2>Shifting bits through a register</h2>
+<p>Here is an algorithm for “shifting bits through a register”:</p>
+<p>Let B be a list of 4 whole numbers from 0 to 1.
+Let D be a list of 1 to 3 whole numbers from 0 to 1.
+For each T from 0 to the length of D minus 1:
+  For each K from 0 to 2:
+    Set item 3 minus K of B to item (2 minus K) of B.
+  Set item 0 of B to item T of D.
+Give B as the answer.</p>
+<p>B lists the bits stored in the register, and D lists the bits that come in, one at each tick. At each tick every bit moves one place to the right, and the new bit enters on the left.</p>
+<p>It takes B and D as its inputs, given in the first lines.</p>
+<p><a href="/?ask=quiz%20me%20on%20shifting%20bits%20through%20a%20register">Practise shifting bits through a register</a></p>
+</section>
+<section>
+<h2>Running a Johnson counter</h2>
+<p>Here is an algorithm for “running a Johnson counter”:</p>
+<p>Let T be a whole number from 0 to 7.
+Let B be the list [0, 0, 0].
+For each I from 1 to T:
+  Let Old be item 2 of B.
+  Set item 2 of B to item 1 of B.
+  Set item 1 of B to item 0 of B.
+  Set item 0 of B to 1 minus Old.
+Give B as the answer.</p>
+<p>The counter has 3 flip-flops, all 0 at first. At each tick the bits move one place to the right, and the inverse of the last bit enters on the left. The result is the word after T ticks.</p>
+<p>It takes T as its input, given in the first line.</p>
+<p><a href="/?ask=quiz%20me%20on%20running%20a%20Johnson%20counter">Practise running a Johnson counter</a></p>
+</section>
+<section>
+<h2>a Mealy machine that finds 101</h2>
+<p>Here is an algorithm for “a Mealy machine that finds 101”:</p>
+<p>Let X be a list of 3 to 7 whole numbers from 0 to 1.
+Let S be 0.
+Let Out be the empty list.
+For each I from 0 to the length of X minus 1:
+  Let B be item I of X.
+  If S is 2 and B is 1:
+    Append 1 to Out.
+  Otherwise:
+    Append 0 to Out.
+  If B is 1:
+    Set S to 1.
+  Otherwise:
+    If S is 1:
+      Set S to 2.
+    Otherwise:
+      Set S to 0.
+Give Out as the answer.</p>
+<p>X lists the input bits. The state S is 1 after a 1, 2 after 10, and 0 otherwise. The output is 1 when the last three bits were 1, 0, 1. The result lists the output for each bit. Found words may share a bit.</p>
+<p>It takes X as its input, given in the first line.</p>
+<p>The steps before the last line compute Out. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20Mealy%20machine%20that%20finds%20101">Practise a Mealy machine that finds 101</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-logic-design/">NIT Calicut B.Tech CSE Semester 2 Logic Design</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Correctness, sorting costs and linear sorting: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="An algorithm is correct when it stops and gives the right answer for every allowed input. A loop invariant is a statement that is true before the loop and…">
+<link rel="canonical" href="https://www.bodhy.io/learn/sorting-analysis/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Correctness, sorting costs and linear sorting: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="An algorithm is correct when it stops and gives the right answer for every allowed input. A loop invariant is a statement that is true before the loop and…">
+<meta property="og:url" content="https://www.bodhy.io/learn/sorting-analysis/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Correctness, sorting costs and linear sorting</h1>
+<p><a class="go" href="/?ask=teach%20me%20Correctness%2C%20sorting%20costs%20and%20linear%20sorting">Learn Correctness, sorting costs and linear sorting with the tutor</a></p>
+<section>
+<h2>Most comparisons of insertion sort</h2>
+<p>An algorithm is correct when it stops and gives the right answer for every allowed input.</p>
+<p>A loop invariant is a statement that is true before the loop and stays true after every round.</p>
+<p>When the loop ends, the invariant shows that the answer is right. For insertion sort, the invariant is that the first I items are in order.</p>
+<p>The cost of a sorting algorithm is counted in comparisons of two items.</p>
+<p>The best case, the average case and the worst case can differ, because the order of the input matters.</p>
+<p>Most comparisons of insertion sort means the greatest number of comparisons that insertion sort makes for N items. We write it as comparisons of insertion sort(N).</p>
+<p>Here N is a number of items, and the result is a number.</p>
+<p>The formula is comparisons of insertion sort(N) = N × (N − 1) / 2.</p>
+<h3>A worked example</h3>
+<p>Let N = 5.</p>
+<p>comparisons of insertion sort(N) = 10.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20most%20comparisons%20of%20insertion%20sort">Practise most comparisons of insertion sort</a></p>
+</section>
+<section>
+<h2>Comparisons of selection sort</h2>
+<p>Comparisons of selection sort means the number of comparisons that selection sort makes for N items in any order. We write it as comparisons of selection sort(N).</p>
+<p>The formula is comparisons of selection sort(N) = N × (N − 1) / 2.</p>
+<h3>A worked example</h3>
+<p>Let N = 5.</p>
+<p>comparisons of selection sort(N) = 10.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20comparisons%20of%20selection%20sort">Practise comparisons of selection sort</a></p>
+</section>
+<section>
+<h2>Most comparisons of a merge</h2>
+<p>Divide and conquer splits a problem into smaller ones, solves them, and joins the results.</p>
+<p>Merge sort splits the list into two halves, sorts them, and merges them. Merging needs a second list.</p>
+<p>Most comparisons of a merge means the greatest number of comparisons for merging a sorted part of N items with a sorted part of M items. We write it as comparisons of a merge(N, M).</p>
+<p>Here N and M are lengths of a sorted part, and the result is a number.</p>
+<p>The formula is comparisons of a merge(N, M) = N + M − 1.</p>
+<h3>A worked example</h3>
+<p>Let N = 5 and M = 5.</p>
+<p>comparisons of a merge(N, M) = 9.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20most%20comparisons%20of%20a%20merge">Practise most comparisons of a merge</a></p>
+</section>
+<section>
+<h2>Number of orders</h2>
+<p>A comparison sort learns about the order only by comparing two items.</p>
+<p>N different items can stand in N factorial orders, and each comparison has only two results.</p>
+<p>So K comparisons can tell apart at most 2 to the power K orders.</p>
+<p>Number of orders means the number of different orders of N different items. We write it as orders(N).</p>
+<p>Here N is a small number of items, and the result is a number.</p>
+<p>fact(n) is n factorial: the product 1 × 2 × … × n.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20orders">Practise number of orders</a></p>
+</section>
+<section>
+<h2>Least comparisons in the worst case</h2>
+<p>Least comparisons in the worst case means the least number K of comparisons for which 2 to the power K reaches the number of orders of N items. We write it as lower bound(N).</p>
+<p>The formula is lower bound(N) = |{k ∈ {0…6} : 2^k &lt; fact(N)}|.</p>
+<p>|{x ∈ S : P}| is the number of elements x of S for which P holds.</p>
+<p>{X…Y} is the set of the whole numbers from X to Y.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20least%20comparisons%20in%20the%20worst%20case">Practise least comparisons in the worst case</a></p>
+</section>
+<section>
+<h2>Steps of counting sort</h2>
+<p>Counting sort does not compare items. It counts how often each value occurs.</p>
+<p>Radix sort sorts by the last digit first, then by the next digit, and so on. Each pass must be stable.</p>
+<p>These methods suit whole numbers from a small range.</p>
+<p>Steps of counting sort means the number of steps of counting sort for N items with K possible values, one step for each item and one for each value. We write it as steps of counting sort(N, K).</p>
+<p>Here N is a number of items and K is a number of possible values, and the result is a number.</p>
+<p>For one step for each item and each value, steps of counting sort(N, K) = N + K.</p>
+<p><a href="/?ask=quiz%20me%20on%20steps%20of%20counting%20sort">Practise steps of counting sort</a></p>
+</section>
+<section>
+<h2>Steps of radix sort</h2>
+<p>Steps of radix sort means the number of steps of radix sort for N items of D digits, when each digit has K possible values. We write it as steps of radix sort(N, D, K).</p>
+<p>Here N is a number of items, D is a number of digits and K is a number of possible values, and the result is a number.</p>
+<p>For counting sort in each pass, steps of radix sort(N, D, K) = D × (N + K).</p>
+<p><a href="/?ask=quiz%20me%20on%20steps%20of%20radix%20sort">Practise steps of radix sort</a></p>
+</section>
+<section>
+<h2>Merge passes</h2>
+<p>External sorting is used when the data do not fit in the main memory.</p>
+<p>It first sorts parts that fit, and writes them as runs. Then it merges the runs in passes.</p>
+<p>Merge passes means how many passes merge R sorted runs into one, when each pass merges the runs in pairs. We write it as merge passes(R).</p>
+<p>Here R is a number of runs, and the result is a number.</p>
+<p>The formula is merge passes(R) = |{i ∈ {0…5} : 2^i &lt; R}|.</p>
+<p><a href="/?ask=quiz%20me%20on%20merge%20passes">Practise merge passes</a></p>
+</section>
+<section>
+<h2>Stability of a sorting algorithm</h2>
+<p>A sorting algorithm is stable when equal items keep the order that they had in the input.</p>
+<p>Stability of a sorting algorithm means whether the usual form of the algorithm X is stable. We write it as stability(X).</p>
+<p>Here X is a sorting algorithm, and the result is a stability.</p>
+<p><a href="/?ask=quiz%20me%20on%20stability%20of%20a%20sorting%20algorithm">Practise stability of a sorting algorithm</a></p>
+</section>
+<section>
+<h2>Growth of the worst case</h2>
+<p>Growth of the worst case means how the worst number of steps of the algorithm X grows with the number N of items. We write it as worst growth(X).</p>
+<p>Here X is a sorting algorithm, and the result is a growth of the worst case.</p>
+<p><a href="/?ask=quiz%20me%20on%20growth%20of%20the%20worst%20case">Practise growth of the worst case</a></p>
+</section>
+<section>
+<h2>Selection sort makes as many comparisons as the worst case of insertion sort</h2>
+<p>Theorem: selection sort makes as many comparisons as the worst case of insertion sort.</p>
+<p>comparisons of selection sort(N) = comparisons of insertion sort(N)</p>
+<p><a href="/?ask=quiz%20me%20on%20selection%20sort%20makes%20as%20many%20comparisons%20as%20the%20worst%20case%20of%20insertion%20sort">Practise selection sort makes as many comparisons as the worst case of insertion sort</a></p>
+</section>
+<section>
+<h2>One more item adds as many comparisons as there were items</h2>
+<p>Theorem: one more item adds as many comparisons as there were items.</p>
+<p>comparisons of selection sort(N + 1) = comparisons of selection sort(N) + N</p>
+<p><a href="/?ask=quiz%20me%20on%20one%20more%20item%20adds%20as%20many%20comparisons%20as%20there%20were%20items">Practise one more item adds as many comparisons as there were items</a></p>
+</section>
+<section>
+<h2>Radix sort</h2>
+<p>Here is an algorithm for “radix sort”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 0 to 15.
+Let Place be 1.
+While Place is less than 16:
+  Let Out be the empty list.
+  For each D from 0 to 3:
+    For each I from 0 to the length of A minus 1:
+      If item I of A divided by Place modulo 4 is D:
+        Append item I of A to Out.
+  Set A to Out.
+  Multiply Place by 4.
+Give A as the answer.</p>
+<p>In base 4, the numbers from 0 to 15 have at most two digits. The first pass orders the items of A by the last digit, and the second pass by the first digit. Each pass is stable, so it keeps the order of items with equal digits.</p>
+<p>It takes A as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p>The steps before the last line compute A. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20radix%20sort">Practise radix sort</a></p>
+</section>
+<section>
+<h2>Bucket sort</h2>
+<p>Here is an algorithm for “bucket sort”:</p>
+<p>Let A be a list of 0 to 5 whole numbers from 0 to 19.
+Let Out be the empty list.
+For each K from 0 to 3:
+  Let Start be the length of Out.
+  For each I from 0 to the length of A minus 1:
+    If item I of A divided by 5 is K:
+      Append item I of A to Out.
+      Let J be the length of Out minus 1.
+      Let Moving be J is greater than Start.
+      While Moving:
+        If item (J minus 1) of Out is greater than item J of Out:
+          Swap items (J minus 1) and J of Out.
+          Subtract 1 from J.
+          Set Moving to J is greater than Start.
+        Otherwise:
+          Set Moving to false.
+Give Out as the answer.</p>
+<p>The items of A are from 0 to 19. Bucket K takes the items from 5 times K up to 5 times K plus 4. Each item is inserted in order into its bucket, and the four buckets are joined one after another.</p>
+<p>The steps before the last line compute Out. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20bucket%20sort">Practise bucket sort</a></p>
+</section>
+<section>
+<h2>Merging runs in an external sort</h2>
+<p>Here is an algorithm for “merging runs in an external sort”:</p>
+<p>Let A be a list of 6 whole numbers from 1 to 20.
+Assume item 0 of A is at most item 1 of A.
+Assume item 2 of A is at most item 3 of A.
+Assume item 4 of A is at most item 5 of A.
+Let P be the list [0, 0, 0].
+Let Out be the empty list.
+For each Round from 1 to 6:
+  Let Best be minus 1.
+  For each R from 0 to 2:
+    If item R of P is less than 2:
+      Let X be item (2 times R plus item R of P) of A.
+      Let Better be Best is minus 1.
+      If not Better:
+        Set Better to X is less than item (2 times Best plus item Best of P) of A.
+      If Better:
+        Set Best to R.
+  Append item (2 times Best plus item Best of P) of A to Out.
+  Set item Best of P to item Best of P plus 1.
+Give Out as the answer.</p>
+<p>Each run is a sorted part of two items, and A holds the runs one after another. The smallest first item of all runs is written out again and again. The list P holds the place of the next item in each run.</p>
+<p><a href="/?ask=quiz%20me%20on%20merging%20runs%20in%20an%20external%20sort">Practise merging runs in an external sort</a></p>
+</section>
+<section>
+<h2>Counting inversions</h2>
+<p>Here is an algorithm for “counting inversions”:</p>
+<p>Let A be a list of 0 to 6 whole numbers from 1 to 9.
+Let C be 0.
+For each I from 0 to the length of A minus 1:
+  For each J from I plus 1 to the length of A minus 1:
+    If item I of A is greater than item J of A:
+      Add 1 to C.
+Give C as the answer.</p>
+<p>An inversion is a pair of items in the wrong order. Insertion sort makes one swap for each inversion, so this number tells how much work the sort does.</p>
+<p>The steps before the last line compute C. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20counting%20inversions">Practise counting inversions</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-program-design/">NIT Calicut B.Tech CSE Semester 2 Program Design</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

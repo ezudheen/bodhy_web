@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Priority queues, search trees and expressions: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="An abstract data type says which operations a structure offers and what they do. It does not say how the data are stored.">
+<link rel="canonical" href="https://www.bodhy.io/learn/priority-queues-expressions/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Priority queues, search trees and expressions: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="An abstract data type says which operations a structure offers and what they do. It does not say how the data are stored.">
+<meta property="og:url" content="https://www.bodhy.io/learn/priority-queues-expressions/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Priority queues, search trees and expressions</h1>
+<p><a class="go" href="/?ask=teach%20me%20Priority%20queues%2C%20search%20trees%20and%20expressions">Learn Priority queues, search trees and expressions with the tutor</a></p>
+<section>
+<h2>Data structure for a need</h2>
+<p>An abstract data type says which operations a structure offers and what they do. It does not say how the data are stored.</p>
+<p>The same type can be built in different ways. A stack, for example, can be built with an array or with linked nodes.</p>
+<p>A priority queue gives out the item with the highest priority first. Here the largest number has the highest priority.</p>
+<p>A binary heap builds it in an array. No item is greater than its parent, so the largest item is at the root.</p>
+<p>Adding an item or removing the largest one moves along one path of the tree. So the work is at most the height of the tree.</p>
+<p>In a binary search tree, smaller keys are on the left of a node and larger keys on its right.</p>
+<p>A node with at most one child is removed by linking its child to its parent.</p>
+<p>A node with two children takes the smallest key of its right part, and that smallest node is removed instead.</p>
+<p>Data structure for a need means the usual data structure for the need X. We write it as suitable structure(X).</p>
+<p>Here X is a need of a program, and the result is a data structure.</p>
+<h3>A worked example</h3>
+<p>Let X = keep keys in order while keys are added and removed.</p>
+<p>suitable structure(X) = a balanced binary search tree.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20data%20structure%20for%20a%20need">Practise data structure for a need</a></p>
+</section>
+<section>
+<h2>Longest path in a heap</h2>
+<p>Longest path in a heap means the greatest number of steps that an item can move when it is added to or removed from a heap of N items. We write it as longest path(N).</p>
+<p>Here N is a number of items in a heap, and the result is a number.</p>
+<p>The formula is longest path(N) = |{i ∈ {1…5} : 2^i ≤ N}|.</p>
+<p>|{x ∈ S : P}| is the number of elements x of S for which P holds.</p>
+<p>{X…Y} is the set of the whole numbers from X to Y.</p>
+<p>≤ means “is less than or equal to”.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let N = 17.</p>
+<p>longest path(N) = 4.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20longest%20path%20in%20a%20heap">Practise longest path in a heap</a></p>
+</section>
+<section>
+<h2>Place of a queue item</h2>
+<p>A queue in an array would slowly move to the right, and the free places on the left would be lost.</p>
+<p>In a circular queue, place 0 comes after the last place. So the free places are used again.</p>
+<p>Place of a queue item means the place in an array of M places of the item number I of a circular queue, when item 0 is at the place F. We write it as place(F, I, M).</p>
+<p>Here F and I are places in the array and M is a places in the array, and the result is a number.</p>
+<p>The formula is place(F, I, M) = (F + I) mod M.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let F = 3, I = 2 and M = 4.</p>
+<p>place(F, I, M) = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20place%20of%20a%20queue%20item">Practise place of a queue item</a></p>
+</section>
+<section>
+<h2>Length of a circular queue</h2>
+<p>Length of a circular queue means the number of items when the first item is at the place F, the next free place is R, and the array has M places. We write it as queue length(F, R, M).</p>
+<p>Here F and R are places in the array and M is a places in the array, and the result is a number.</p>
+<p>For a queue that is not full, queue length(F, R, M) = (R + M − F) mod M.</p>
+<p><a href="/?ask=quiz%20me%20on%20length%20of%20a%20circular%20queue">Practise length of a circular queue</a></p>
+</section>
+<section>
+<h2>Length of a postfix expression</h2>
+<p>In postfix notation the operator stands after its two operands. So 2 + 3 is written 2 3 +.</p>
+<p>No brackets and no rules of precedence are needed.</p>
+<p>The value is found with a stack. A number is pushed. An operator pops two numbers and pushes the result.</p>
+<p>Length of a postfix expression means the number of operators and numbers in a postfix expression with N operators that take two operands. We write it as postfix length(N).</p>
+<p>Here N is a number of operators, and the result is a number.</p>
+<p>The formula is postfix length(N) = 2N + 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20length%20of%20a%20postfix%20expression">Practise length of a postfix expression</a></p>
+</section>
+<section>
+<h2>Leaves of an expression tree</h2>
+<p>An expression tree has an operator at every inner node and a number at every leaf.</p>
+<p>Visiting the left part, the right part and then the node gives the postfix form.</p>
+<p>Leaves of an expression tree means the number of leaves of an expression tree with N operators that take two operands. We write it as leaves(N).</p>
+<p>The formula is leaves(N) = N + 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20leaves%20of%20an%20expression%20tree">Practise leaves of an expression tree</a></p>
+</section>
+<section>
+<h2>Comparisons in a chain</h2>
+<p>Comparisons in a chain means the most comparisons for finding a key in a binary search tree that was built from N keys in increasing order. We write it as comparisons in a chain(N).</p>
+<p>For keys that were added in increasing order, comparisons in a chain(N) = 1N.</p>
+<p><a href="/?ask=quiz%20me%20on%20comparisons%20in%20a%20chain">Practise comparisons in a chain</a></p>
+</section>
+<section>
+<h2>Bytes of a block</h2>
+<p>A pointer holds the address of a place in memory, or null when it names no place.</p>
+<p>Dynamic memory is asked for while the program runs, and must be given back when it is no longer needed.</p>
+<p>The memory of an array of N items is N times the size of one item.</p>
+<p>Bytes of a block means the number of bytes for a block of N items with S bytes each. We write it as bytes(N, S).</p>
+<p>Here N is a number of items in a block and S is a size of an item, and the result is a number.</p>
+<p>The formula is bytes(N, S) = NS.</p>
+<p><a href="/?ask=quiz%20me%20on%20bytes%20of%20a%20block">Practise bytes of a block</a></p>
+</section>
+<section>
+<h2>Address after a pointer moves</h2>
+<p>Address after a pointer moves means the address that a pointer holds after it moves from the address P over I items with S bytes each. We write it as new address(P, I, S).</p>
+<p>Here P is an address, I is a number of items in a block and S is a size of an item, and the result is a number.</p>
+<p>The formula is new address(P, I, S) = P + IS.</p>
+<p><a href="/?ask=quiz%20me%20on%20address%20after%20a%20pointer%20moves">Practise address after a pointer moves</a></p>
+</section>
+<section>
+<h2>The postfix form has one symbol for each node of the tree</h2>
+<p>Theorem: the postfix form has one symbol for each node of the tree.</p>
+<p>postfix length(N) = N + leaves(N)</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20postfix%20form%20has%20one%20symbol%20for%20each%20node%20of%20the%20tree">Practise the postfix form has one symbol for each node of the tree</a></p>
+</section>
+<section>
+<h2>The length counts the items up to the free place</h2>
+<p>Theorem: the length counts the items up to the free place.</p>
+<p>F &lt; M ∧ I &lt; M ⇒ queue length(F, place(F, I, M), M) = I</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20length%20counts%20the%20items%20up%20to%20the%20free%20place">Practise the length counts the items up to the free place</a></p>
+</section>
+<section>
+<h2>Adding an item to a max-heap</h2>
+<p>Here is an algorithm for “adding an item to a max-heap”:</p>
+<p>Let A be a list of 5 whole numbers from 1 to 20.
+Let X be a whole number from 1 to 30.
+Picture A as a binary tree.
+Assume for every I from 1 to 4, item (I minus 1) divided by 2 of A is at least item I of A.
+Append X to A.
+Let K be the length of A minus 1.
+Let Moving be true.
+While Moving:
+  Let R be (K minus 1) divided by 2.
+  If K is greater than 0 and item K of A is greater than item R of A:
+    Swap items R and K of A.
+    Set K to R.
+  Otherwise:
+    Set Moving to false.
+Give A as the answer.</p>
+<p>A is a max-heap, written as a list. The new item X is put at the end. It is swapped with its parent as long as it is greater than its parent.</p>
+<p>It takes A and X as its inputs, given in the first lines.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p>The steps before the last line compute A. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20adding%20an%20item%20to%20a%20max-heap">Practise adding an item to a max-heap</a></p>
+</section>
+<section>
+<h2>Removing the largest item of a max-heap</h2>
+<p>Here is an algorithm for “removing the largest item of a max-heap”:</p>
+<p>Let A be a list of 5 whole numbers from 1 to 20.
+Picture A as a binary tree.
+Assume for every I from 1 to 4, item (I minus 1) divided by 2 of A is at least item I of A.
+Set item 0 of A to item 4 of A.
+Remove the last item of A.
+Let K be 0.
+Let Moving be true.
+While Moving:
+  Let Big be K.
+  For each C from 2 times K plus 1 to 2 times K plus 2:
+    If C is less than the length of A and item C modulo the length of A of A is greater than item Big of A:
+      Set Big to C.
+  If Big is K:
+    Set Moving to false.
+  Otherwise:
+    Swap items K and Big of A.
+    Set K to Big.
+Give A as the answer.</p>
+<p>A is a max-heap, written as a list. The last item takes the place of the root. It is swapped with its larger child as long as a child is greater. The result is the heap that is left.</p>
+<p>It takes A as its input, given in the first line.</p>
+<p><a href="/?ask=quiz%20me%20on%20removing%20the%20largest%20item%20of%20a%20max-heap">Practise removing the largest item of a max-heap</a></p>
+</section>
+<section>
+<h2>Evaluating a postfix expression</h2>
+<p>Here is an algorithm for “evaluating a postfix expression”:</p>
+<p>Let N be a list of 3 whole numbers from 1 to 9.
+Let F be a list of 2 whole numbers from 1 to 3.
+Picture Stack as a stack.
+Let E be the list [item 0 of N, item 1 of N, minus item 0 of F, item 2 of N, minus item 1 of F].
+Let Stack be the empty list.
+For each I from 0 to 4:
+  Let T be item I of E.
+  If T is greater than 0:
+    Append T to Stack.
+  Otherwise:
+    Let Y be item (the length of Stack minus 1) of Stack.
+    Remove the last item of Stack.
+    Let X be item (the length of Stack minus 1) of Stack.
+    Remove the last item of Stack.
+    If T is minus 1:
+      Append X plus Y to Stack.
+    If T is minus 2:
+      Append X minus Y to Stack.
+    If T is minus 3:
+      Append X times Y to Stack.
+Give item 0 of Stack as the answer.</p>
+<p>N lists three numbers and F lists two operators, where 1 means plus, 2 means minus and 3 means times. The postfix expression is E: two numbers, an operator, the third number and the other operator. In E an operator is written with a minus sign. A number is pushed on the stack. An operator pops two numbers and pushes the result.</p>
+<p>It takes N and F as its inputs, given in the first lines.</p>
+<p>Its answer is item 0 of Stack.</p>
+<p><a href="/?ask=quiz%20me%20on%20evaluating%20a%20postfix%20expression">Practise evaluating a postfix expression</a></p>
+</section>
+<section>
+<h2>Changing infix to postfix</h2>
+<p>Here is an algorithm for “changing infix to postfix”:</p>
+<p>Let N be a list of 4 whole numbers from 1 to 9.
+Let F be a list of 3 whole numbers from 1 to 3.
+Picture Stack as a stack.
+Let Stack be the empty list.
+Let Out be the list [item 0 of N].
+For each I from 0 to 2:
+  Let T be item I of F.
+  Let Popping be the length of Stack is greater than 0.
+  While Popping:
+    Let S be item (the length of Stack minus 1) of Stack.
+    If S is 3 or T is not 3:
+      Append minus S to Out.
+      Remove the last item of Stack.
+      Set Popping to the length of Stack is greater than 0.
+    Otherwise:
+      Set Popping to false.
+  Append T to Stack.
+  Append item (I plus 1) of N to Out.
+While the length of Stack is greater than 0:
+  Append minus item (the length of Stack minus 1) of Stack to Out.
+  Remove the last item of Stack.
+Give Out as the answer.</p>
+<p>N lists four numbers, and F lists the three operators between them, where 1 means plus, 2 means minus and 3 means times. Times binds more strongly than plus and minus. An operator waits on the stack until an operator comes that does not bind more strongly. In the result an operator is written with a minus sign.</p>
+<p>The steps before the last line compute Out. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20changing%20infix%20to%20postfix">Practise changing infix to postfix</a></p>
+</section>
+<section>
+<h2>Building and evaluating an expression tree</h2>
+<p>Here is an algorithm for “building and evaluating an expression tree”:</p>
+<p>Let X be a whole number from 1 to 9.
+Let Y be a whole number from 1 to 9.
+Let F be a whole number from 1 to 3.
+Let Z be a whole number from 1 to 9.
+Let G be a whole number from 1 to 3.
+Let Root be a new node with value G.
+Let Inner be a new node with value F.
+Let P be a new node with value X.
+Let Q be a new node with value Y.
+Let R be a new node with value Z.
+Set the left of Root to Inner.
+Set the right of Root to R.
+Set the left of Inner to P.
+Set the right of Inner to Q.
+Let Cur be Inner.
+For each Level from 1 to 2:
+  Let S be the value of the left of Cur.
+  Let T be the value of the right of Cur.
+  Let V be S times T.
+  If the value of Cur is 1:
+    Set V to S plus T.
+  If the value of Cur is 2:
+    Set V to S minus T.
+  Set the value of Cur to V.
+  If Level is 1:
+    Set Cur to Root.
+Give the value of Root as the answer.</p>
+<p>The postfix expression has the numbers X and Y, the operator F, the number Z and the operator G. The operators are 1 for plus, 2 for minus and 3 for times. An operator takes the last two trees as its left part and its right part. The value of the tree is then found from the leaves up.</p>
+<p>It takes X, Y, F, Z and G as its inputs, given in the first lines.</p>
+<p>Its answer is the value of Root.</p>
+<p><a href="/?ask=quiz%20me%20on%20building%20and%20evaluating%20an%20expression%20tree">Practise building and evaluating an expression tree</a></p>
+</section>
+<section>
+<h2>Running a circular queue</h2>
+<p>Here is an algorithm for “running a circular queue”:</p>
+<p>Let X be a list of 3 to 7 whole numbers from 0 to 9.
+Let Q be the list [0, 0, 0, 0].
+Let F be 0.
+Let N be 0.
+Let Out be the empty list.
+For each I from 0 to the length of X minus 1:
+  If item I of X is greater than 0:
+    If N is less than 4:
+      Set item (F plus N) modulo 4 of Q to item I of X.
+      Add 1 to N.
+  Otherwise:
+    If N is greater than 0:
+      Append item F of Q to Out.
+      Set F to (F plus 1) modulo 4.
+      Subtract 1 from N.
+Give Out as the answer.</p>
+<p>The array has 4 places. In the list X, a number above 0 joins the queue, and 0 removes the first item. The result lists the removed items. Joining a full queue and removing from an empty queue do nothing.</p>
+<p>It takes X as its input, given in the first line.</p>
+<p><a href="/?ask=quiz%20me%20on%20running%20a%20circular%20queue">Practise running a circular queue</a></p>
+</section>
+<section>
+<h2>Deleting a key from a binary search tree</h2>
+<p>Here is an algorithm for “deleting a key from a binary search tree”:</p>
+<p>Let A be a list of 1 to 5 whole numbers from 1 to 9.
+Let X be a whole number from 1 to 9.
+Assume for every I from 1 to the length of A minus 1, for every J from 0 to I minus 1, item I of A is not item J of A.
+Let Root be null.
+For each I from 0 to the length of A minus 1:
+  Let Fresh be a new node with value item I of A.
+  Let Cur be Root.
+  Let Up be null.
+  While Cur is not null:
+    Set Up to Cur.
+    If item I of A is less than the value of Cur:
+      Set Cur to the left of Cur.
+    Otherwise:
+      Set Cur to the right of Cur.
+  If Up is null:
+    Set Root to Fresh.
+  Otherwise:
+    If item I of A is less than the value of Up:
+      Set the left of Up to Fresh.
+    Otherwise:
+      Set the right of Up to Fresh.
+Let Node be Root.
+Let Above be null.
+Let Going be true.
+While Going:
+  Set Going to false.
+  If Node is not null:
+    If the value of Node is not X:
+      Set Going to true.
+      Set Above to Node.
+      If X is less than the value of Node:
+        Set Node to the left of Node.
+      Otherwise:
+        Set Node to the right of Node.
+If Node is not null:
+  If the left of Node is not null and the right of Node is not null:
+    Let Next be the right of Node.
+    Set Above to Node.
+    While the left of Next is not null:
+      Set Above to Next.
+      Set Next to the left of Next.
+    Set the value of Node to the value of Next.
+    Set Node to Next.
+  Let Child be the left of Node.
+  If Child is null:
+    Set Child to the right of Node.
+  If Above is null:
+    Set Root to Child.
+  Otherwise:
+    If the left of Above is Node:
+      Set the left of Above to Child.
+    Otherwise:
+      Set the right of Above to Child.
+Let Out be the empty list.
+For each K from 1 to 9:
+  Let Walk be Root.
+  Let Found be false.
+  While Walk is not null:
+    If the value of Walk is K:
+      Set Found to true.
+      Set Walk to null.
+    Otherwise:
+      If K is less than the value of Walk:
+        Set Walk to the left of Walk.
+      Otherwise:
+        Set Walk to the right of Walk.
+  If Found:
+    Append K to Out.
+Give Out as the answer.</p>
+<p>The keys of A are put in a binary search tree one by one. Then the key X is removed. A node with two children takes the smallest key of its right part. The result lists the keys that are left, in increasing order.</p>
+<p><a href="/?ask=quiz%20me%20on%20deleting%20a%20key%20from%20a%20binary%20search%20tree">Practise deleting a key from a binary search tree</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-program-design/">NIT Calicut B.Tech CSE Semester 2 Program Design</a></li>
+<li><a href="/course/nitc-btech-cse-program-design-lab/">NIT Calicut B.Tech CSE Semester 2 Program Design Laboratory</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

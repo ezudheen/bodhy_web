@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rings and fields: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A ring is a set with an addition and a multiplication. The numbers 0, 1, 2 and so on up to N − 1 form a ring when we add and multiply modulo N.">
+<link rel="canonical" href="https://www.bodhy.io/learn/rings-and-fields/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Rings and fields: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A ring is a set with an addition and a multiplication. The numbers 0, 1, 2 and so on up to N − 1 form a ring when we add and multiply modulo N.">
+<meta property="og:url" content="https://www.bodhy.io/learn/rings-and-fields/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Rings and fields</h1>
+<p><a class="go" href="/?ask=teach%20me%20Rings%20and%20fields">Learn Rings and fields with the tutor</a></p>
+<section>
+<h2>Unit modulo N</h2>
+<p>A ring is a set with an addition and a multiplication. The numbers 0, 1, 2 and so on up to N − 1 form a ring when we add and multiply modulo N.</p>
+<p>Addition can always be undone in a ring. Multiplication need not have this property.</p>
+<p>A unit of a ring is an element that has an inverse for the multiplication.</p>
+<p>Modulo N, the number X is a unit exactly when X and N have no common factor except 1.</p>
+<p>Unit modulo N means whether X has an inverse for the multiplication modulo N. We write it as unit(X, N).</p>
+<p>Here X is an element of a ring and N is a modulus of a ring. The answer is true or false.</p>
+<p>By definition, unit(X, N) ⇔ gcd(X, N) = 1.</p>
+<p>gcd(X, Y) is the greatest common divisor of X and Y: the largest whole number that divides both.</p>
+<h3>A worked example</h3>
+<p>Let X = 6 and N = 8.</p>
+<p>unit(X, N) is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20unit%20modulo%20N">Practise unit modulo N</a></p>
+</section>
+<section>
+<h2>Zero divisor modulo N</h2>
+<p>A zero divisor is an element that is not 0, but whose product with some other element that is not 0 is 0.</p>
+<p>Modulo 6, the numbers 2 and 3 are zero divisors, because 2 times 3 is 6, which counts as 0.</p>
+<p>Zero divisor modulo N means whether X is a zero divisor in the ring of remainders modulo N. We write it as zero divisor(X, N).</p>
+<p>By definition, zero divisor(X, N) ⇔ X mod N ≠ 0 ∧ gcd(X, N) &gt; 1.</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p>≠ means “is not equal to”.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let X = 6 and N = 8.</p>
+<p>zero divisor(X, N) is true.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20zero%20divisor%20modulo%20N">Practise zero divisor modulo N</a></p>
+</section>
+<section>
+<h2>Number of units modulo N</h2>
+<p>Number of units modulo N means how many elements of the ring of remainders modulo N are units. We write it as units(N).</p>
+<p>Here N is a modulus of a ring, and the result is a number.</p>
+<p>The formula is units(N) = |{k ∈ {1…N} : gcd(k, N) = 1}|.</p>
+<p>|{x ∈ S : P}| is the number of elements x of S for which P holds.</p>
+<p>{X…Y} is the set of the whole numbers from X to Y.</p>
+<h3>A worked example</h3>
+<p>Let N = 6.</p>
+<p>units(N) = 2.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20units%20modulo%20N">Practise number of units modulo N</a></p>
+</section>
+<section>
+<h2>Field of remainders</h2>
+<p>An integral domain is a commutative ring with 1 that has no zero divisors. The integers form one.</p>
+<p>A field is a commutative ring in which every element except 0 is a unit. So we can divide by every number except 0.</p>
+<p>Every field is an integral domain, but the integers are not a field.</p>
+<p>Field of remainders means whether the remainders modulo N form a field. We write it as field(N).</p>
+<p>Here N is a modulus of a ring. The answer is true or false.</p>
+<p>By definition, field(N) ⇔ ∀k ∈ {1…N − 1}: gcd(k, N) = 1.</p>
+<p>∀ means “for every”: ∀x ∈ S: P says that P holds for every element x of S.</p>
+<p><a href="/?ask=quiz%20me%20on%20field%20of%20remainders">Practise field of remainders</a></p>
+</section>
+<section>
+<h2>Idempotent element</h2>
+<p>Idempotent element means whether X times X equals X modulo N. We write it as idempotent(X, N).</p>
+<p>By definition, idempotent(X, N) ⇔ X² mod N = X mod N.</p>
+<p><a href="/?ask=quiz%20me%20on%20idempotent%20element">Practise idempotent element</a></p>
+</section>
+<section>
+<h2>Number of cosets</h2>
+<p>A subgroup is a part of a group that is a group itself. The order of a group is the number of its elements.</p>
+<p>A coset is a copy of the subgroup that is moved by adding a fixed element.</p>
+<p>All cosets have the same size and do not overlap. So the order of a subgroup divides the order of the group. This is Lagrange's theorem.</p>
+<p>Number of cosets means the number of cosets of a subgroup with K elements in a group with N elements. We write it as cosets(N, K).</p>
+<p>Here N and K are moduluses of a ring, and the result is a number.</p>
+<p>For a finite group, cosets(N, K) = N / K.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20cosets">Practise number of cosets</a></p>
+</section>
+<section>
+<h2>Order of the subgroup made by an element</h2>
+<p>Order of the subgroup made by an element means the number of elements that are reached from 0 when X is added again and again modulo N. We write it as order of the subgroup(X, N).</p>
+<p>Here X is an element of a ring and N is a modulus of a ring, and the result is a number.</p>
+<p>The formula is order of the subgroup(X, N) = N / gcd(X, N).</p>
+<p><a href="/?ask=quiz%20me%20on%20order%20of%20the%20subgroup%20made%20by%20an%20element">Practise order of the subgroup made by an element</a></p>
+</section>
+<section>
+<h2>Number of subgroups of a cyclic group</h2>
+<p>Number of subgroups of a cyclic group means how many subgroups the group of remainders modulo N with addition has. We write it as subgroups(N).</p>
+<p>The formula is subgroups(N) = |{d ∈ {1…N} : N mod d = 0}|.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20subgroups%20of%20a%20cyclic%20group">Practise number of subgroups of a cyclic group</a></p>
+</section>
+<section>
+<h2>Kind of a ring</h2>
+<p>Kind of a ring means the strongest description that fits the ring X. We write it as kind of ring(X).</p>
+<p>Here X is a ring, and the result is a kind of ring.</p>
+<p><a href="/?ask=quiz%20me%20on%20kind%20of%20a%20ring">Practise kind of a ring</a></p>
+</section>
+<section>
+<h2>An element that is not 0 is a unit or a zero divisor</h2>
+<p>Theorem: an element that is not 0 is a unit or a zero divisor.</p>
+<p>X &gt; 0 ∧ X &lt; N ⇒ unit(X, N) ⇔ ¬zero divisor(X, N)</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
+<p>¬ means “not”: ¬X is true when X is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20an%20element%20that%20is%20not%200%20is%20a%20unit%20or%20a%20zero%20divisor">Practise an element that is not 0 is a unit or a zero divisor</a></p>
+</section>
+<section>
+<h2>a field has no zero divisors</h2>
+<p>Theorem: a field has no zero divisors.</p>
+<p>field(N) ∧ X &lt; N ⇒ ¬zero divisor(X, N)</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20field%20has%20no%20zero%20divisors">Practise a field has no zero divisors</a></p>
+</section>
+<section>
+<h2>The units of a field are all its elements except 0</h2>
+<p>Theorem: the units of a field are all its elements except 0.</p>
+<p>field(N) ⇔ units(N) = N − 1</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20units%20of%20a%20field%20are%20all%20its%20elements%20except%200">Practise the units of a field are all its elements except 0</a></p>
+</section>
+<section>
+<h2>The order of a subgroup divides the order of the group</h2>
+<p>Theorem: the order of a subgroup divides the order of the group.</p>
+<p>X &lt; N ⇒ N mod order of the subgroup(X, N) = 0</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20order%20of%20a%20subgroup%20divides%20the%20order%20of%20the%20group">Practise the order of a subgroup divides the order of the group</a></p>
+</section>
+<section>
+<h2>Listing the units modulo N</h2>
+<p>Here is an algorithm for “listing the units modulo N”:</p>
+<p>Let N be a whole number from 2 to 12.
+Let Units be the empty list.
+For each X from 1 to N minus 1:
+  For each Y from 1 to N minus 1:
+    If X times Y modulo N is 1:
+      Append X to Units.
+Give Units as the answer.</p>
+<p>A number X is a unit when some Y makes X times Y leave the remainder 1 on division by N. Each X is tried with each Y.</p>
+<p>It takes N as its input, given in the first line.</p>
+<p>The steps before the last line compute Units. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20listing%20the%20units%20modulo%20N">Practise listing the units modulo N</a></p>
+</section>
+<section>
+<h2>Listing the zero divisors modulo N</h2>
+<p>Here is an algorithm for “listing the zero divisors modulo N”:</p>
+<p>Let N be a whole number from 2 to 12.
+Let L be the empty list.
+For each X from 1 to N minus 1:
+  Let Found be false.
+  For each Y from 1 to N minus 1:
+    If X times Y modulo N is 0:
+      Set Found to true.
+  If Found:
+    Append X to L.
+Give L as the answer.</p>
+<p>A number X is a zero divisor when some Y that is not 0 makes X times Y a multiple of N.</p>
+<p>The steps before the last line compute L. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20listing%20the%20zero%20divisors%20modulo%20N">Practise listing the zero divisors modulo N</a></p>
+</section>
+<section>
+<h2>The subgroup made by an element</h2>
+<p>Here is an algorithm for “the subgroup made by an element”:</p>
+<p>Let X be a whole number from 1 to 11.
+Let N be a whole number from 2 to 12.
+Let H be the list [0].
+Let S be X modulo N.
+While S is not 0:
+  Append S to H.
+  Set S to (S plus X) modulo N.
+Give H as the answer.</p>
+<p>Start at 0 and add X modulo N until 0 comes back. The numbers reached form a subgroup.</p>
+<p>It takes X and N as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute H. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20subgroup%20made%20by%20an%20element">Practise the subgroup made by an element</a></p>
+</section>
+<section>
+<h2>Listing the cosets of a subgroup</h2>
+<p>Here is an algorithm for “listing the cosets of a subgroup”:</p>
+<p>Let K be a whole number from 1 to 6.
+Assume 12 modulo K is 0.
+Let L be the empty list.
+For each C from 0 to K minus 1:
+  For each J from 0 to 12 divided by K minus 1:
+    Append C plus K times J to L.
+Give L as the answer.</p>
+<p>The group is the remainders modulo 12, and the subgroup holds the multiples of K, where K divides 12. The coset of C is made by adding C to each element of the subgroup. The result lists the cosets one after another.</p>
+<p>It takes K as its input, given in the first line.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p><a href="/?ask=quiz%20me%20on%20listing%20the%20cosets%20of%20a%20subgroup">Practise listing the cosets of a subgroup</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-discrete-structures-2/">NIT Calicut B.Tech CSE Semester 2 Discrete Structures II</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

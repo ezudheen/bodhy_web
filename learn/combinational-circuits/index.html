@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combinational circuits: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="The output of a combinational circuit depends only on its present inputs. It has no memory, so the same inputs always give the same output.">
+<link rel="canonical" href="https://www.bodhy.io/learn/combinational-circuits/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Combinational circuits: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="The output of a combinational circuit depends only on its present inputs. It has no memory, so the same inputs always give the same output.">
+<meta property="og:url" content="https://www.bodhy.io/learn/combinational-circuits/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Combinational circuits</h1>
+<p><a class="go" href="/?ask=teach%20me%20Combinational%20circuits">Learn Combinational circuits with the tutor</a></p>
+<section>
+<h2>Sum bit of a half adder</h2>
+<p>The output of a combinational circuit depends only on its present inputs.</p>
+<p>It has no memory, so the same inputs always give the same output.</p>
+<p>A half adder adds two bits. It gives a sum bit and a carry bit.</p>
+<p>A full adder adds three bits, so it can also take the carry from the place to its right.</p>
+<p>A row of full adders adds longer numbers. The carry then passes from place to place, like a ripple.</p>
+<p>Sum bit of a half adder means the sum bit when the bits X and Y are added. We write it as half sum(X, Y).</p>
+<p>Here X and Y are bit on a wires, and the result is a number.</p>
+<p>The formula is half sum(X, Y) = (X + Y) mod 2.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let X = 0 and Y = 0.</p>
+<p>half sum(X, Y) = 0.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20sum%20bit%20of%20a%20half%20adder">Practise sum bit of a half adder</a></p>
+</section>
+<section>
+<h2>Carry bit of a half adder</h2>
+<p>Carry bit of a half adder means the carry bit when the bits X and Y are added. We write it as half carry(X, Y).</p>
+<p>The formula is half carry(X, Y) = XY.</p>
+<h3>A worked example</h3>
+<p>Let X = 0 and Y = 0.</p>
+<p>half carry(X, Y) = 0.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20carry%20bit%20of%20a%20half%20adder">Practise carry bit of a half adder</a></p>
+</section>
+<section>
+<h2>Sum bit of a full adder</h2>
+<p>Sum bit of a full adder means the sum bit when the bits X and Y and the incoming carry Z are added. We write it as full sum(X, Y, Z).</p>
+<p>Here X, Y and Z are bit on a wires, and the result is a number.</p>
+<p>The formula is full sum(X, Y, Z) = (X + Y + Z) mod 2.</p>
+<h3>A worked example</h3>
+<p>Let X = 1, Y = 1 and Z = 1.</p>
+<p>full sum(X, Y, Z) = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20sum%20bit%20of%20a%20full%20adder">Practise sum bit of a full adder</a></p>
+</section>
+<section>
+<h2>Carry bit of a full adder</h2>
+<p>Carry bit of a full adder means the outgoing carry when the bits X and Y and the incoming carry Z are added. We write it as full carry(X, Y, Z).</p>
+<p>The formula is full carry(X, Y, Z) = idiv(X + Y + Z, 2).</p>
+<p>idiv(X, Y) is the whole number of times Y goes into X: X divided by Y, with the remainder dropped.</p>
+<p><a href="/?ask=quiz%20me%20on%20carry%20bit%20of%20a%20full%20adder">Practise carry bit of a full adder</a></p>
+</section>
+<section>
+<h2>Carry of a look-ahead adder</h2>
+<p>In a ripple adder, every place waits for the carry of the place before it.</p>
+<p>A look-ahead adder computes all carries directly from the inputs, so it is faster.</p>
+<p>A place generates a carry when both of its bits are 1. It propagates a carry when a carry that comes in also goes out.</p>
+<p>Carry of a look-ahead adder means whether a place sends a carry on, when X tells that it generates a carry, Y that it propagates one, and Z that a carry comes in. We write it as next carry(X, Y, Z).</p>
+<p>Here X, Y and Z are signals. The answer is true or false.</p>
+<p>By definition, next carry(X, Y, Z) ⇔ X ∨ Y ∧ Z.</p>
+<p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p><a href="/?ask=quiz%20me%20on%20carry%20of%20a%20look-ahead%20adder">Practise carry of a look-ahead adder</a></p>
+</section>
+<section>
+<h2>Output of a 2-to-1 multiplexer</h2>
+<p>A multiplexer sends one of several inputs to its single output. The select lines choose the input.</p>
+<p>A demultiplexer does the reverse. It sends its single input to one of several outputs.</p>
+<p>Output of a 2-to-1 multiplexer means the output when the select bit is S and the inputs number 0 and 1 are X and Y. We write it as output(S, X, Y).</p>
+<p>Here S, X and Y are bit on a wires, and the result is a number.</p>
+<p>The formula is output(S, X, Y) = if S = 0 then X else Y.</p>
+<p>if P then X else Y gives X when P is true, and Y when it is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20output%20of%20a%202-to-1%20multiplexer">Practise output of a 2-to-1 multiplexer</a></p>
+</section>
+<section>
+<h2>Inputs of a multiplexer</h2>
+<p>Inputs of a multiplexer means how many inputs N select lines can choose from. We write it as inputs(N).</p>
+<p>Here N is a number of lines, and the result is a number.</p>
+<p>The formula is inputs(N) = 2^N.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20inputs%20of%20a%20multiplexer">Practise inputs of a multiplexer</a></p>
+</section>
+<section>
+<h2>Outputs of a decoder</h2>
+<p>A decoder with N inputs has up to 2 to the power N outputs. Exactly one output is 1, and its number is the input read in binary.</p>
+<p>An encoder does the reverse. It gives the number of the input that is 1.</p>
+<p>A priority encoder accepts several inputs that are 1. It gives the number of the highest one.</p>
+<p>Outputs of a decoder means the greatest number of outputs of a decoder with N inputs. We write it as outputs(N).</p>
+<p>The formula is outputs(N) = 2^N.</p>
+<p><a href="/?ask=quiz%20me%20on%20outputs%20of%20a%20decoder">Practise outputs of a decoder</a></p>
+</section>
+<section>
+<h2>Number given by a priority encoder</h2>
+<p>Number given by a priority encoder means the number of the highest input that is 1, where the inputs number 3, 2, 1 and 0 are X, Y, Z and W. We write it as priority(X, Y, Z, W).</p>
+<p>Here X, Y, Z and W are bit on a wires, and the result is a number.</p>
+<p>For four inputs, of which at least one is 1, priority(X, Y, Z, W) = if X = 1 then 3 else if Y = 1 then 2 else if Z = 1 then 1 else 0.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20given%20by%20a%20priority%20encoder">Practise number given by a priority encoder</a></p>
+</section>
+<section>
+<h2>Even parity bit</h2>
+<p>A parity bit is an extra bit that helps to find an error in a word.</p>
+<p>With even parity, the parity bit makes the total number of 1s even.</p>
+<p>The checker counts the 1s again. An odd total shows that a bit was changed.</p>
+<p>Even parity bit means the parity bit that makes the number of 1s among X, Y, Z and the parity bit even. We write it as parity bit(X, Y, Z).</p>
+<p>For a word of three bits, parity bit(X, Y, Z) = (X + Y + Z) mod 2.</p>
+<p><a href="/?ask=quiz%20me%20on%20even%20parity%20bit">Practise even parity bit</a></p>
+</section>
+<section>
+<h2>Error found by a parity check</h2>
+<p>Error found by a parity check means whether the received bits X, Y and Z and the received parity bit W show an error under even parity. We write it as error(X, Y, Z, W).</p>
+<p>Here X, Y, Z and W are bit on a wires. The answer is true or false.</p>
+<p>For even parity, error(X, Y, Z, W) ⇔ (X + Y + Z + W) mod 2 = 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20error%20found%20by%20a%20parity%20check">Practise error found by a parity check</a></p>
+</section>
+<section>
+<h2>Greater output of a comparator</h2>
+<p>A comparator compares two binary numbers and tells which one is greater, or that they are equal.</p>
+<p>Greater output of a comparator means whether the comparator says that N is greater than M. We write it as greater(N, M).</p>
+<p>Here N and M are 2-bit numbers. The answer is true or false.</p>
+<p>By definition, greater(N, M) ⇔ N &gt; M.</p>
+<p><a href="/?ask=quiz%20me%20on%20greater%20output%20of%20a%20comparator">Practise greater output of a comparator</a></p>
+</section>
+<section>
+<h2>Size of a read-only memory</h2>
+<p>Many functions can be put in one chip that has a set of AND gates followed by a set of OR gates.</p>
+<p>The kinds of device differ in which of the two sets the user can program.</p>
+<p>A read-only memory stores one word for each input. Its fixed AND gates form a full decoder.</p>
+<p>Size of a read-only memory means the number of bits in a read-only memory with N input lines and words of M bits. We write it as memory bits(N, M).</p>
+<p>Here N is a number of lines and M is a bits in a word, and the result is a number.</p>
+<p>The formula is memory bits(N, M) = 2^N × M.</p>
+<p><a href="/?ask=quiz%20me%20on%20size%20of%20a%20read-only%20memory">Practise size of a read-only memory</a></p>
+</section>
+<section>
+<h2>Programmable part of a device</h2>
+<p>Programmable part of a device means the set of gates that the user can program in the device X. We write it as programmable part(X).</p>
+<p>Here X is a device, and the result is a programmable part.</p>
+<p><a href="/?ask=quiz%20me%20on%20programmable%20part%20of%20a%20device">Practise programmable part of a device</a></p>
+</section>
+<section>
+<h2>a full adder gives the true sum</h2>
+<p>Theorem: a full adder gives the true sum.</p>
+<p>2 × full carry(X, Y, Z) + full sum(X, Y, Z) = X + Y + Z</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20full%20adder%20gives%20the%20true%20sum">Practise a full adder gives the true sum</a></p>
+</section>
+<section>
+<h2>Two half adders give the sum bit of a full adder</h2>
+<p>Theorem: two half adders give the sum bit of a full adder.</p>
+<p>half sum(half sum(X, Y), Z) = full sum(X, Y, Z)</p>
+<p><a href="/?ask=quiz%20me%20on%20two%20half%20adders%20give%20the%20sum%20bit%20of%20a%20full%20adder">Practise two half adders give the sum bit of a full adder</a></p>
+</section>
+<section>
+<h2>a multiplexer with equal inputs ignores the select bit</h2>
+<p>Theorem: a multiplexer with equal inputs ignores the select bit.</p>
+<p>output(S, X, X) = X</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20multiplexer%20with%20equal%20inputs%20ignores%20the%20select%20bit">Practise a multiplexer with equal inputs ignores the select bit</a></p>
+</section>
+<section>
+<h2>a word with its own parity bit shows no error</h2>
+<p>Theorem: a word with its own parity bit shows no error.</p>
+<p>¬error(X, Y, Z, parity bit(X, Y, Z))</p>
+<p>¬ means “not”: ¬X is true when X is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20word%20with%20its%20own%20parity%20bit%20shows%20no%20error">Practise a word with its own parity bit shows no error</a></p>
+</section>
+<section>
+<h2>Adding two binary numbers with a ripple-carry adder</h2>
+<p>Here is an algorithm for “adding two binary numbers with a ripple-carry adder”:</p>
+<p>Let X be a list of 4 whole numbers from 0 to 1.
+Let Y be a list of 4 whole numbers from 0 to 1.
+Let Out be the list [0, 0, 0, 0, 0].
+Let Carry be 0.
+For each K from 0 to 3:
+  Let T be item (3 minus K) of X plus item (3 minus K) of Y plus Carry.
+  Set item 4 minus K of Out to T modulo 2.
+  Set Carry to T divided by 2.
+Set item 0 of Out to Carry.
+Give Out as the answer.</p>
+<p>X and Y list the 4 bits of two numbers from left to right. The full adders work from the right, and each passes its carry to the left. The result is the final carry followed by the 4 sum bits.</p>
+<p>It takes X and Y as its inputs, given in the first lines.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p>The steps before the last line compute Out. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20adding%20two%20binary%20numbers%20with%20a%20ripple-carry%20adder">Practise adding two binary numbers with a ripple-carry adder</a></p>
+</section>
+<section>
+<h2>The carries of a look-ahead adder</h2>
+<p>Here is an algorithm for “the carries of a look-ahead adder”:</p>
+<p>Let X be a list of 4 whole numbers from 0 to 1.
+Let Y be a list of 4 whole numbers from 0 to 1.
+Let Carries be the empty list.
+Let C be 0.
+For each I from 0 to 3:
+  Let G be item I of X times item I of Y.
+  Let P be the larger of item I of X and item I of Y.
+  Let Passed be P times C.
+  Set C to the larger of G and Passed.
+  Append C to Carries.
+Give Carries as the answer.</p>
+<p>X and Y list the 4 bits of two numbers, this time from the rightmost bit to the leftmost bit. A place generates a carry when both bits are 1, and propagates one when at least one bit is 1. The result lists the carries out of the 4 places, with no carry coming in at first.</p>
+<p>The steps before the last line compute Carries. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20carries%20of%20a%20look-ahead%20adder">Practise the carries of a look-ahead adder</a></p>
+</section>
+<section>
+<h2>The outputs of a 3-to-8 decoder</h2>
+<p>Here is an algorithm for “the outputs of a 3-to-8 decoder”:</p>
+<p>Let N be a whole number from 0 to 7.
+Let Out be the empty list.
+For each I from 0 to 7:
+  If I is N:
+    Append 1 to Out.
+  Otherwise:
+    Append 0 to Out.
+Give Out as the answer.</p>
+<p>N is the input of the decoder, read as a number. The result lists the outputs number 0 to 7. Only output N is 1.</p>
+<p>It takes N as its input, given in the first line.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20outputs%20of%20a%203-to-8%20decoder">Practise the outputs of a 3-to-8 decoder</a></p>
+</section>
+<section>
+<h2>Choosing an input with a multiplexer</h2>
+<p>Here is an algorithm for “choosing an input with a multiplexer”:</p>
+<p>Let D be a list of 4 whole numbers from 0 to 1.
+Let S be a whole number from 0 to 1.
+Let T be a whole number from 0 to 1.
+Let N be 2 times S plus T.
+Give item N of D as the answer.</p>
+<p>D lists the four data inputs, number 0 to 3. The select bits are S and T, with S on the left. The output is the data input whose number is written by the select bits.</p>
+<p>It takes D, S and T as its inputs, given in the first lines.</p>
+<p>Its answer is item N of D.</p>
+<p><a href="/?ask=quiz%20me%20on%20choosing%20an%20input%20with%20a%20multiplexer">Practise choosing an input with a multiplexer</a></p>
+</section>
+<section>
+<h2>Sending an input with a demultiplexer</h2>
+<p>Here is an algorithm for “sending an input with a demultiplexer”:</p>
+<p>Let D be a whole number from 0 to 1.
+Let S be a whole number from 0 to 1.
+Let T be a whole number from 0 to 1.
+Let Out be the list [0, 0, 0, 0].
+Set item 2 times S plus T of Out to D.
+Give Out as the answer.</p>
+<p>D is the single input. The select bits are S and T, with S on the left. The result lists the four outputs. The chosen output has the value D, and the others are 0.</p>
+<p><a href="/?ask=quiz%20me%20on%20sending%20an%20input%20with%20a%20demultiplexer">Practise sending an input with a demultiplexer</a></p>
+</section>
+<section>
+<h2>The output of a priority encoder</h2>
+<p>Here is an algorithm for “the output of a priority encoder”:</p>
+<p>Let D be a list of 8 whole numbers from 0 to 1.
+Let N be minus 1.
+For each I from 0 to 7:
+  If item I of D is 1:
+    Set N to I.
+Give N as the answer.</p>
+<p>D lists the inputs number 0 to 7. The result is the number of the highest input that is 1. It is −1 when no input is 1.</p>
+<p>It takes D as its input, given in the first line.</p>
+<p>The steps before the last line compute N. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20output%20of%20a%20priority%20encoder">Practise the output of a priority encoder</a></p>
+</section>
+<section>
+<h2>Comparing two binary numbers</h2>
+<p>Here is an algorithm for “comparing two binary numbers”:</p>
+<p>Let X be a list of 4 whole numbers from 0 to 1.
+Let Y be a list of 4 whole numbers from 0 to 1.
+Let R be 0.
+For each I from 0 to 3:
+  If R is 0:
+    Set R to item I of X minus item I of Y.
+Give R as the answer.</p>
+<p>X and Y list the bits of two numbers from left to right. The first place where they differ decides. The result is 1 when X is greater, −1 when Y is greater, and 0 when they are equal.</p>
+<p>The steps before the last line compute R. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20comparing%20two%20binary%20numbers">Practise comparing two binary numbers</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-logic-design/">NIT Calicut B.Tech CSE Semester 2 Logic Design</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

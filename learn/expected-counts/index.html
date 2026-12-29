@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balls in bins, expectation and average case: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Many counting problems ask in how many ways balls can be put into bins. When the balls are different, each ball has its own choice of a bin.">
+<link rel="canonical" href="https://www.bodhy.io/learn/expected-counts/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Balls in bins, expectation and average case: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Many counting problems ask in how many ways balls can be put into bins. When the balls are different, each ball has its own choice of a bin.">
+<meta property="og:url" content="https://www.bodhy.io/learn/expected-counts/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Balls in bins, expectation and average case</h1>
+<p><a class="go" href="/?ask=teach%20me%20Balls%20in%20bins%2C%20expectation%20and%20average%20case">Learn Balls in bins, expectation and average case with the tutor</a></p>
+<section>
+<h2>Ways to place different balls</h2>
+<p>Many counting problems ask in how many ways balls can be put into bins.</p>
+<p>When the balls are different, each ball has its own choice of a bin.</p>
+<p>When the balls are alike, only the number of balls in each bin matters. So there are fewer ways.</p>
+<p>Ways to place different balls means the number of ways to put N different balls into M different bins. We write it as placements(N, M).</p>
+<p>Here N is a number of balls and M is a number of bins, and the result is a number.</p>
+<p>The formula is placements(N, M) = M^N.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let N = 5 and M = 3.</p>
+<p>placements(N, M) = 243.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20ways%20to%20place%20different%20balls">Practise ways to place different balls</a></p>
+</section>
+<section>
+<h2>Ways to place alike balls</h2>
+<p>Ways to place alike balls means the number of ways to put N alike balls into M different bins. We write it as placements of alike balls(N, M).</p>
+<p>The formula is placements of alike balls(N, M) = comb(N + M − 1, N).</p>
+<p>comb(n, r) is the number of ways to choose r things from n, in any order.</p>
+<h3>A worked example</h3>
+<p>Let N = 5 and M = 3.</p>
+<p>placements of alike balls(N, M) = 21.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20ways%20to%20place%20alike%20balls">Practise ways to place alike balls</a></p>
+</section>
+<section>
+<h2>Chance that no bin gets two balls</h2>
+<p>Now each ball falls into a bin at random. Every bin is equally likely, and the balls do not influence each other.</p>
+<p>Hash tables behave like this. The balls are the keys, and the bins are the slots.</p>
+<p>Chance that no bin gets two balls means the probability that N balls fall into N different bins out of M. We write it as chance of no sharing(N, M).</p>
+<p>For balls that fall at random, chance of no sharing(N, M) = perm(M, N) / M^N.</p>
+<p>perm(n, r) is the number of ordered arrangements of r things chosen from n.</p>
+<h3>A worked example</h3>
+<p>Let N = 6 and M = 6.</p>
+<p>chance of no sharing(N, M) = 5/324.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20chance%20that%20no%20bin%20gets%20two%20balls">Practise chance that no bin gets two balls</a></p>
+</section>
+<section>
+<h2>Expected balls in a bin</h2>
+<p>The expected value of a random number is its average over many repetitions.</p>
+<p>It is the sum of the values, each multiplied by its probability.</p>
+<p>The expected value of a sum is the sum of the expected values. This is true even when the parts depend on each other.</p>
+<p>Expected balls in a bin means the expected number of balls in one chosen bin when N balls fall into M bins. We write it as expected load(N, M).</p>
+<p>For balls that fall at random, expected load(N, M) = N / M.</p>
+<p><a href="/?ask=quiz%20me%20on%20expected%20balls%20in%20a%20bin">Practise expected balls in a bin</a></p>
+</section>
+<section>
+<h2>Expected number of empty bins</h2>
+<p>Expected number of empty bins means the expected number of bins that stay empty when N balls fall into M bins. We write it as expected empty bins(N, M).</p>
+<p>For balls that fall at random, expected empty bins(N, M) = M × ((M − 1)^N / M^N).</p>
+<p><a href="/?ask=quiz%20me%20on%20expected%20number%20of%20empty%20bins">Practise expected number of empty bins</a></p>
+</section>
+<section>
+<h2>Expected number of pairs that share a bin</h2>
+<p>Expected number of pairs that share a bin means the expected number of pairs of balls that fall into the same bin. We write it as expected pairs(N, M).</p>
+<p>For balls that fall at random, expected pairs(N, M) = comb(N, 2) / M.</p>
+<p><a href="/?ask=quiz%20me%20on%20expected%20number%20of%20pairs%20that%20share%20a%20bin">Practise expected number of pairs that share a bin</a></p>
+</section>
+<section>
+<h2>Expected number of tries</h2>
+<p>Repeat an experiment until it succeeds for the first time. The tries do not influence each other.</p>
+<p>When one try in M succeeds on average, the expected number of tries is M.</p>
+<p>Expected number of tries means the expected number of rolls of a die until a face that is at least X appears. We write it as expected tries(X).</p>
+<p>Here X is a face of a die, and the result is a number.</p>
+<p>For a fair die, expected tries(X) = 6 / (7 − X).</p>
+<p><a href="/?ask=quiz%20me%20on%20expected%20number%20of%20tries">Practise expected number of tries</a></p>
+</section>
+<section>
+<h2>Expected value of a die when the least face is known</h2>
+<p>A conditional expectation is the expected value when we already know something about the result.</p>
+<p>Only the outcomes that agree with this knowledge are counted.</p>
+<p>Expected value of a die when the least face is known means the expected value of a die when we know that it shows at least X. We write it as conditional mean(X).</p>
+<p>For a fair die, conditional mean(X) = (X + 6) / 2.</p>
+<p><a href="/?ask=quiz%20me%20on%20expected%20value%20of%20a%20die%20when%20the%20least%20face%20is%20known">Practise expected value of a die when the least face is known</a></p>
+</section>
+<section>
+<h2>Average comparisons of linear search</h2>
+<p>The average case of an algorithm is its expected number of steps when the input is random.</p>
+<p>It can be much better than the worst case. A few bad inputs then hardly matter.</p>
+<p>Average comparisons of linear search means the average number of comparisons that linear search makes to find an item of a list with N items, when every place is equally likely. We write it as average comparisons(N).</p>
+<p>Here N is a length of a list, and the result is a number.</p>
+<p>The formula is average comparisons(N) = (N + 1) / 2.</p>
+<p><a href="/?ask=quiz%20me%20on%20average%20comparisons%20of%20linear%20search">Practise average comparisons of linear search</a></p>
+</section>
+<section>
+<h2>Average number of inversions</h2>
+<p>Average number of inversions means the average number of pairs in the wrong order in a random list of N different items. We write it as average inversions(N).</p>
+<p>The formula is average inversions(N) = N × (N − 1) / 4.</p>
+<p><a href="/?ask=quiz%20me%20on%20average%20number%20of%20inversions">Practise average number of inversions</a></p>
+</section>
+<section>
+<h2>Expected edges between the two sides</h2>
+<p>The probabilistic method proves that something exists without building it.</p>
+<p>Some outcome is always at least as large as the average. So when the average is 5, an outcome with at least 5 exists.</p>
+<p>For a graph, put each node on one of two sides at random. On average half of the edges join different sides, so some division does at least as well.</p>
+<p>Expected edges between the two sides means the expected number of edges that join different sides when each node of a graph with E edges is put on one of two sides at random. We write it as expected cut(E).</p>
+<p>Here E is a number of edges, and the result is a number.</p>
+<p>The formula is expected cut(E) = E / 2.</p>
+<p><a href="/?ask=quiz%20me%20on%20expected%20edges%20between%20the%20two%20sides">Practise expected edges between the two sides</a></p>
+</section>
+<section>
+<h2>Alike balls have no more placements than different balls</h2>
+<p>Theorem: alike balls have no more placements than different balls.</p>
+<p>placements of alike balls(N, M) ≤ placements(N, M)</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20alike%20balls%20have%20no%20more%20placements%20than%20different%20balls">Practise alike balls have no more placements than different balls</a></p>
+</section>
+<section>
+<h2>With more balls than bins, two balls share a bin</h2>
+<p>Theorem: with more balls than bins, two balls share a bin.</p>
+<p>N &gt; M ⇒ chance of no sharing(N, M) = 0</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20with%20more%20balls%20than%20bins%2C%20two%20balls%20share%20a%20bin">Practise with more balls than bins, two balls share a bin</a></p>
+</section>
+<section>
+<h2>The expected loads of all bins add up to the number of balls</h2>
+<p>Theorem: the expected loads of all bins add up to the number of balls.</p>
+<p>M × expected load(N, M) = N</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20expected%20loads%20of%20all%20bins%20add%20up%20to%20the%20number%20of%20balls">Practise the expected loads of all bins add up to the number of balls</a></p>
+</section>
+<section>
+<h2>The average search is not longer than the worst search</h2>
+<p>Theorem: the average search is not longer than the worst search.</p>
+<p>average comparisons(N) ≤ N</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20average%20search%20is%20not%20longer%20than%20the%20worst%20search">Practise the average search is not longer than the worst search</a></p>
+</section>
+<section>
+<h2>Some value is at least the average</h2>
+<p>Theorem: some value is at least the average.</p>
+<p>max(X, Y) ≥ (X + Y) / 2</p>
+<p>≥ means “is greater than or equal to”.</p>
+<p>max(X, Y) is the larger of X and Y.</p>
+<p><a href="/?ask=quiz%20me%20on%20some%20value%20is%20at%20least%20the%20average">Practise some value is at least the average</a></p>
+</section>
+<section>
+<h2>Counting the balls in each bin</h2>
+<p>Here is an algorithm for “counting the balls in each bin”:</p>
+<p>Let B be a list of 1 to 5 whole numbers from 0 to 2.
+Let Load be the list [0, 0, 0].
+For each I from 0 to the length of B minus 1:
+  Set item item I of B of Load to item item I of B of Load plus 1.
+Give Load as the answer.</p>
+<p>B lists the bin of each ball. There are 3 bins, numbered from 0. The result lists the number of balls in each bin.</p>
+<p>It takes B as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute Load. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20counting%20the%20balls%20in%20each%20bin">Practise counting the balls in each bin</a></p>
+</section>
+<section>
+<h2>The expected time to collect all coupons</h2>
+<p>Here is an algorithm for “the expected time to collect all coupons”:</p>
+<p>Let N be a whole number from 1 to 7.
+Let T be 0.
+For each I from 1 to N:
+  Add N over I to T.
+Give T as the answer.</p>
+<p>There are N kinds of coupon, and each new one is of a random kind. When I kinds are still missing, the next new kind needs N over I coupons on average. The expected times are added.</p>
+<p>It takes N as its input, given in the first line.</p>
+<p>The steps before the last line compute T. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20expected%20time%20to%20collect%20all%20coupons">Practise the expected time to collect all coupons</a></p>
+</section>
+<section>
+<h2>The average comparisons of quicksort</h2>
+<p>Here is an algorithm for “the average comparisons of quicksort”:</p>
+<p>Let N be a whole number from 0 to 6.
+Let C be the list [0].
+For each K from 1 to N:
+  Let S be 0.
+  For each I from 0 to K minus 1:
+    Add item I of C plus item (K minus 1 minus I) of C to S.
+  Append K minus 1 plus S over K to C.
+Give item N of C as the answer.</p>
+<p>The pivot is equally likely to be any item. It is compared with the other N minus 1 items, and leaves a left part and a right part. Item K of the list C is the average for K items, and each average is found from the smaller ones.</p>
+<p>Its answer is item N of C.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20average%20comparisons%20of%20quicksort">Practise the average comparisons of quicksort</a></p>
+</section>
+<section>
+<h2>Finding an expected value</h2>
+<p>Here is an algorithm for “finding an expected value”:</p>
+<p>Let X be a list of 3 whole numbers from 0 to 9.
+Let W be a list of 3 whole numbers from 1 to 4.
+Let Total be item 0 of W plus item 1 of W plus item 2 of W.
+Let E be 0.
+For each I from 0 to 2:
+  Add item I of X times item I of W over Total to E.
+Give E as the answer.</p>
+<p>X lists the possible values, and W lists how many of the equally likely outcomes give each value. The expected value is the sum of the values times their probabilities.</p>
+<p>It takes X and W as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute E. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20finding%20an%20expected%20value">Practise finding an expected value</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-discrete-structures-2/">NIT Calicut B.Tech CSE Semester 2 Discrete Structures II</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

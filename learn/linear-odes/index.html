@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linear differential equations: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="In a linear differential equation, the unknown function y and its derivatives occur only to the first power and are not multiplied together.">
+<link rel="canonical" href="https://www.bodhy.io/learn/linear-odes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Linear differential equations: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="In a linear differential equation, the unknown function y and its derivatives occur only to the first power and are not multiplied together.">
+<meta property="og:url" content="https://www.bodhy.io/learn/linear-odes/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Linear differential equations</h1>
+<p><a class="go" href="/?ask=teach%20me%20Linear%20differential%20equations">Learn Linear differential equations with the tutor</a></p>
+<section>
+<h2>Discriminant of the characteristic equation</h2>
+<p>In a linear differential equation, the unknown function y and its derivatives occur only to the first power and are not multiplied together.</p>
+<p>It is homogeneous when the side without y is 0.</p>
+<p>An equation y′ = f(x, y) has exactly one solution through a given point, when f and its derivative with respect to y are continuous near this point.</p>
+<p>Here the equation is y″ + P · y′ + Q · y = 0, where P and Q are fixed numbers.</p>
+<p>Try the exponential of r · x as a solution. It is one exactly when r² + P · r + Q = 0. This is the characteristic equation.</p>
+<p>The roots of this equation decide the form of all solutions.</p>
+<p>Discriminant of the characteristic equation means the number whose sign tells what the roots of the characteristic equation are, where P multiplies the first derivative and Q multiplies y. We write it as discriminant(P, Q).</p>
+<p>Here P is a coefficient of y′ and Q is a coefficient of y, and the result is a number.</p>
+<p>The formula is discriminant(P, Q) = P² − 4Q.</p>
+<h3>A worked example</h3>
+<p>Let P = −2 and Q = −5.</p>
+<p>discriminant(P, Q) = 24.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20discriminant%20of%20the%20characteristic%20equation">Practise discriminant of the characteristic equation</a></p>
+</section>
+<section>
+<h2>Kind of the roots</h2>
+<p>Kind of the roots means what the roots of the characteristic equation are, when P multiplies the first derivative and Q multiplies y. We write it as roots(P, Q).</p>
+<p>Here P is a coefficient of y′ and Q is a coefficient of y, and the result is a kind of roots.</p>
+<p>The rule is roots(P, Q) = if discriminant(P, Q) &gt; 0 then two different real roots else if discriminant(P, Q) = 0 then one double root else two complex roots.</p>
+<p>if P then X else Y gives X when P is true, and Y when it is false.</p>
+<h3>A worked example</h3>
+<p>Let P = −2 and Q = −5.</p>
+<p>roots(P, Q) = two different real roots.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20kind%20of%20the%20roots">Practise kind of the roots</a></p>
+</section>
+<section>
+<h2>Form of the solutions</h2>
+<p>Form of the solutions means what all solutions look like when the characteristic equation has the roots X. We write it as form(X).</p>
+<p>Here X is a kind of roots, and the result is a form of the solutions.</p>
+<h3>A worked example</h3>
+<p>Let X = two different real roots.</p>
+<p>form(X) = multiples of two different exponentials, added.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20form%20of%20the%20solutions">Practise form of the solutions</a></p>
+</section>
+<section>
+<h2>Value of the characteristic polynomial</h2>
+<p>Value of the characteristic polynomial means the value at the number R of the polynomial of the characteristic equation, where P multiplies the first derivative and Q multiplies y. We write it as characteristic value(R, P, Q).</p>
+<p>Here R is a rate, P is a coefficient of y′ and Q is a coefficient of y, and the result is a number.</p>
+<p>The formula is characteristic value(R, P, Q) = R² + PR + Q.</p>
+<p><a href="/?ask=quiz%20me%20on%20value%20of%20the%20characteristic%20polynomial">Practise value of the characteristic polynomial</a></p>
+</section>
+<section>
+<h2>Coefficient of y′ from the roots</h2>
+<p>Coefficient of y′ from the roots means the number P of the equation whose characteristic equation has the roots R and S. We write it as P(R, S).</p>
+<p>Here R and S are rates, and the result is a number.</p>
+<p>The formula is P(R, S) = 0 − (R + S).</p>
+<p><a href="/?ask=quiz%20me%20on%20coefficient%20of%20y%E2%80%B2%20from%20the%20roots">Practise coefficient of y′ from the roots</a></p>
+</section>
+<section>
+<h2>Coefficient of y from the roots</h2>
+<p>Coefficient of y from the roots means the number Q of the equation whose characteristic equation has the roots R and S. We write it as Q(R, S).</p>
+<p>The formula is Q(R, S) = RS.</p>
+<p><a href="/?ask=quiz%20me%20on%20coefficient%20of%20y%20from%20the%20roots">Practise coefficient of y from the roots</a></p>
+</section>
+<section>
+<h2>Wronskian of two exponentials at 0</h2>
+<p>Two solutions form a fundamental system when neither is a multiple of the other. Every solution is then a sum of multiples of the two.</p>
+<p>The Wronskian of two solutions y and z is y · z′ − y′ · z. When it is not 0, the two solutions are independent.</p>
+<p>Wronskian of two exponentials at 0 means the Wronskian, at the point where x is 0, of the exponentials with the rates R and S. We write it as Wronskian at 0(R, S).</p>
+<p>The formula is Wronskian at 0(R, S) = S − R.</p>
+<p><a href="/?ask=quiz%20me%20on%20Wronskian%20of%20two%20exponentials%20at%200">Practise Wronskian of two exponentials at 0</a></p>
+</section>
+<section>
+<h2>Constant particular solution</h2>
+<p>When the right side is not 0, one particular solution is added to the solutions of the homogeneous equation.</p>
+<p>The method of undetermined coefficients guesses the form of a particular solution from the right side. Putting it in the equation gives the unknown numbers.</p>
+<p>When the guess already solves the homogeneous equation, it is multiplied by x.</p>
+<p>Variation of parameters replaces the constants in the solution of the homogeneous equation by functions.</p>
+<p>It works for every continuous right side, but it needs integrals.</p>
+<p>Constant particular solution means the constant solution of the equation of the second order whose right side is C, where Q multiplies y. We write it as constant solution(C, Q).</p>
+<p>Here C is a right side and Q is a coefficient of y, and the result is a number.</p>
+<p>The formula is constant solution(C, Q) = C / Q.</p>
+<p><a href="/?ask=quiz%20me%20on%20constant%20particular%20solution">Practise constant particular solution</a></p>
+</section>
+<section>
+<h2>Factor of an exponential particular solution</h2>
+<p>Factor of an exponential particular solution means the number that multiplies the exponential with the rate R in a particular solution, when the right side is this exponential, P multiplies the first derivative and Q multiplies y. We write it as factor(R, P, Q).</p>
+<p>The formula is factor(R, P, Q) = 1 / (R² + PR + Q).</p>
+<p><a href="/?ask=quiz%20me%20on%20factor%20of%20an%20exponential%20particular%20solution">Practise factor of an exponential particular solution</a></p>
+</section>
+<section>
+<h2>Constant solution of a first-order equation</h2>
+<p>The equation y′ + P · y = C, with fixed numbers P and C, is multiplied by an integrating factor. The left side then becomes the derivative of a product.</p>
+<p>The equation M + N · y′ = 0 is exact when the derivative of M with respect to y equals the derivative of N with respect to x.</p>
+<p>Constant solution of a first-order equation means the constant solution of the equation of the first order whose right side is C, where Q multiplies y. We write it as level(C, Q).</p>
+<p>The formula is level(C, Q) = C / Q.</p>
+<p><a href="/?ask=quiz%20me%20on%20constant%20solution%20of%20a%20first-order%20equation">Practise constant solution of a first-order equation</a></p>
+</section>
+<section>
+<h2>Exact equation</h2>
+<p>Exact equation means whether the equation with the parts M and N is exact, where M has the coefficients X of x and Y of y, and N has the coefficients Z of x and W of y. We write it as exact(X, Y, Z, W).</p>
+<p>Here X, Y, Z and W are coefficients. The answer is true or false.</p>
+<p>By definition, exact(X, Y, Z, W) ⇔ Y = Z.</p>
+<p><a href="/?ask=quiz%20me%20on%20exact%20equation">Practise exact equation</a></p>
+</section>
+<section>
+<h2>Trial solution for a right side</h2>
+<p>Trial solution for a right side means the first guess for a particular solution when the right side is X. We write it as trial(X).</p>
+<p>Here X is a form of the right side, and the result is a trial solution.</p>
+<p><a href="/?ask=quiz%20me%20on%20trial%20solution%20for%20a%20right%20side">Practise trial solution for a right side</a></p>
+</section>
+<section>
+<h2>The equation made from two roots has these roots</h2>
+<p>Theorem: the equation made from two roots has these roots.</p>
+<p>characteristic value(R, P(R, S), Q(R, S)) = 0</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20equation%20made%20from%20two%20roots%20has%20these%20roots">Practise the equation made from two roots has these roots</a></p>
+</section>
+<section>
+<h2>Two exponentials are independent exactly when their rates differ</h2>
+<p>Theorem: two exponentials are independent exactly when their rates differ.</p>
+<p>Wronskian at 0(R, S) ≠ 0 ⇔ R ≠ S</p>
+<p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
+<p>≠ means “is not equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20two%20exponentials%20are%20independent%20exactly%20when%20their%20rates%20differ">Practise two exponentials are independent exactly when their rates differ</a></p>
+</section>
+<section>
+<h2>The whole-number roots of a characteristic equation</h2>
+<p>Here is an algorithm for “the whole-number roots of a characteristic equation”:</p>
+<p>Let P be an integer from minus 6 to 6.
+Let Q be an integer from minus 8 to 9.
+Let L be the empty list.
+For each R from minus 10 to 10:
+  If R times R plus P times R plus Q is 0:
+    Append R to L.
+Give L as the answer.</p>
+<p>The equation is y″ + P · y′ + Q · y = 0. Every whole number from −10 to 10 is tried in r² + P · r + Q. The result lists the roots.</p>
+<p>It takes P and Q as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute L. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20whole-number%20roots%20of%20a%20characteristic%20equation">Practise the whole-number roots of a characteristic equation</a></p>
+</section>
+<section>
+<h2>Fitting a solution to its initial values</h2>
+<p>Here is an algorithm for “fitting a solution to its initial values”:</p>
+<p>Let R be an integer from minus 4 to 4.
+Let S be an integer from minus 4 to 4.
+Let Y be an integer from minus 5 to 5.
+Let V be an integer from minus 5 to 5.
+Assume R is not S.
+Let D be (V minus R times Y) over (S minus R).
+Let C be Y minus D.
+Give the list [C, D] as the answer.</p>
+<p>The solutions are C times the exponential of R · x plus D times the exponential of S · x. At x = 0, the function has the value Y, and its derivative has the value V. So C plus D is Y, and R times C plus S times D is V. The result lists C and D.</p>
+<p>It takes R, S, Y and V as its inputs, given in the first lines.</p>
+<p>Its answer is the list [C, D].</p>
+<p><a href="/?ask=quiz%20me%20on%20fitting%20a%20solution%20to%20its%20initial%20values">Practise fitting a solution to its initial values</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-mathematics-2/">NIT Calicut B.Tech CSE Semester 2 Mathematics II</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

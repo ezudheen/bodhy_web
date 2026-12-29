@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eigenvalues, diagonalisation and quadratic forms: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="An eigenvector of a matrix is a vector, not 0, that the matrix only stretches, shrinks or turns round. It stays on its line.">
+<link rel="canonical" href="https://www.bodhy.io/learn/eigenvalues/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Eigenvalues, diagonalisation and quadratic forms: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="An eigenvector of a matrix is a vector, not 0, that the matrix only stretches, shrinks or turns round. It stays on its line.">
+<meta property="og:url" content="https://www.bodhy.io/learn/eigenvalues/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Eigenvalues, diagonalisation and quadratic forms</h1>
+<p><a class="go" href="/?ask=teach%20me%20Eigenvalues%2C%20diagonalisation%20and%20quadratic%20forms">Learn Eigenvalues, diagonalisation and quadratic forms with the tutor</a></p>
+<section>
+<h2>Value of the characteristic polynomial</h2>
+<p>An eigenvector of a matrix is a vector, not 0, that the matrix only stretches, shrinks or turns round. It stays on its line.</p>
+<p>The factor is the eigenvalue. All eigenvectors of one eigenvalue, together with 0, form its eigenspace.</p>
+<p>The eigenvalues of a matrix are the zeros of its characteristic polynomial.</p>
+<p>The trace of a 2 × 2 matrix is the sum of the two numbers on its main diagonal. The main diagonal runs from the top left to the bottom right.</p>
+<p>For a 2 × 2 matrix, the polynomial is t² minus the trace times t plus the determinant.</p>
+<p>Value of the characteristic polynomial means the value of the characteristic polynomial of the matrix X at the number T. We write it as characteristic polynomial(X, T).</p>
+<p>Here X is a 2 × 2 matrix and T is a trial value, and the result is a number.</p>
+<p>For a 2 × 2 matrix, characteristic polynomial(X, T) = T² − (X[0] + X[3]) × T + (X[0] × X[3] − X[1] × X[2]).</p>
+<p>D[i] is the part of D at position i, counting from 0.</p>
+<h3>A worked example</h3>
+<p>Let X = (1, 3, −1, 3) and T = −4.</p>
+<p>characteristic polynomial(X, T) = 38.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20value%20of%20the%20characteristic%20polynomial">Practise value of the characteristic polynomial</a></p>
+</section>
+<section>
+<h2>Eigenvalue of a matrix</h2>
+<p>Eigenvalue of a matrix means whether the number T is an eigenvalue of the matrix X. We write it as eigenvalue(X, T).</p>
+<p>Here X is a 2 × 2 matrix and T is a trial value. The answer is true or false.</p>
+<p>For a 2 × 2 matrix, eigenvalue(X, T) ⇔ T² − (X[0] + X[3]) × T + (X[0] × X[3] − X[1] × X[2]) = 0.</p>
+<h3>A worked example</h3>
+<p>Let X = (1, 3, −1, 3) and T = −4.</p>
+<p>eigenvalue(X, T) is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20eigenvalue%20of%20a%20matrix">Practise eigenvalue of a matrix</a></p>
+</section>
+<section>
+<h2>Eigenvector of a matrix</h2>
+<p>Eigenvector of a matrix means whether the vector with the entries S and T is an eigenvector of the matrix X. We write it as eigenvector(X, S, T).</p>
+<p>Here X is a 2 × 2 matrix and S and T are coordinates. The answer is true or false.</p>
+<p>For a 2 × 2 matrix, eigenvector(X, S, T) ⇔ (S ≠ 0 ∨ T ≠ 0) ∧ S × (X[2] × S + X[3] × T) = T × (X[0] × S + X[1] × T).</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
+<p>≠ means “is not equal to”.</p>
+<h3>A worked example</h3>
+<p>Let X = (1, 3, −1, 3), S = 0 and T = 3.</p>
+<p>eigenvector(X, S, T) is false.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20eigenvector%20of%20a%20matrix">Practise eigenvector of a matrix</a></p>
+</section>
+<section>
+<h2>Discriminant of a matrix</h2>
+<p>Discriminant of a matrix means the discriminant of the characteristic polynomial of the matrix X, which is above 0 when there are two different real eigenvalues. We write it as discriminant of a matrix(X).</p>
+<p>Here X is a 2 × 2 matrix, and the result is a number.</p>
+<p>For a 2 × 2 matrix, discriminant of a matrix(X) = (X[0] + X[3]) × (X[0] + X[3]) − 4 × (X[0] × X[3] − X[1] × X[2]).</p>
+<p><a href="/?ask=quiz%20me%20on%20discriminant%20of%20a%20matrix">Practise discriminant of a matrix</a></p>
+</section>
+<section>
+<h2>Diagonalisable matrix</h2>
+<p>A matrix is diagonalisable when the space has a basis of its eigenvectors. In this basis it only multiplies each coordinate by an eigenvalue.</p>
+<p>Two different real eigenvalues are enough for a 2 × 2 matrix.</p>
+<p>A matrix is symmetric when it equals its mirror image in the main diagonal. A real symmetric matrix is always diagonalisable, and its eigenvectors can be chosen perpendicular to each other.</p>
+<p>Diagonalisable matrix means whether the plane has a basis of eigenvectors of the matrix X with real eigenvalues. We write it as diagonalisable(X).</p>
+<p>Here X is a 2 × 2 matrix. The answer is true or false.</p>
+<p>For a 2 × 2 matrix, diagonalisable(X) ⇔ discriminant of a matrix(X) &gt; 0 ∨ X[0] = X[3] ∧ (X[1] = 0 ∧ X[2] = 0).</p>
+<p><a href="/?ask=quiz%20me%20on%20diagonalisable%20matrix">Practise diagonalisable matrix</a></p>
+</section>
+<section>
+<h2>Square of a matrix by the Cayley–Hamilton theorem</h2>
+<p>The Cayley–Hamilton theorem says that every square matrix satisfies its own characteristic equation.</p>
+<p>So when the matrix is put for t in the characteristic polynomial, the result is the matrix 0.</p>
+<p>Square of a matrix by the Cayley–Hamilton theorem means the trace times the matrix X, minus the determinant times the unit matrix, which has 1 on its main diagonal and 0 elsewhere. We write it as X² from the theorem.</p>
+<p>Here X is a 2 × 2 matrix, and the result is a 2 × 2 matrix.</p>
+<p>For a 2 × 2 matrix, X² from the theorem = ((X[0] + X[3]) × X[0] − (X[0] × X[3] − X[1] × X[2]), (X[0] + X[3]) × X[1], (X[0] + X[3]) × X[2], (X[0] + X[3]) × X[3] − (X[0] × X[3] − X[1] × X[2])).</p>
+<p>Round brackets list values in order. Such a list is a tuple, and its parts are numbered from 0.</p>
+<p><a href="/?ask=quiz%20me%20on%20square%20of%20a%20matrix%20by%20the%20Cayley%E2%80%93Hamilton%20theorem">Practise square of a matrix by the Cayley–Hamilton theorem</a></p>
+</section>
+<section>
+<h2>Value of a quadratic form</h2>
+<p>A quadratic form in x and y is a sum of multiples of x², x · y and y². It belongs to a symmetric matrix.</p>
+<p>It is positive definite when all its values are above 0, except at the point 0. It is indefinite when it has values of both signs.</p>
+<p>Along the principal axes, which are the directions of the eigenvectors, the form has no mixed term.</p>
+<p>Value of a quadratic form means the value at the point with the coordinates S and T of the quadratic form of the symmetric matrix with the first row P, Q and the second row Q, R. We write it as value of the form(P, Q, R, S, T).</p>
+<p>Here P, Q and R are coefficients of a form and S and T are coordinates, and the result is a number.</p>
+<p>The formula is value of the form(P, Q, R, S, T) = PS² + 2QST + RT².</p>
+<p><a href="/?ask=quiz%20me%20on%20value%20of%20a%20quadratic%20form">Practise value of a quadratic form</a></p>
+</section>
+<section>
+<h2>Nature of a quadratic form</h2>
+<p>Nature of a quadratic form means which signs the values of the quadratic form of the symmetric matrix with the first row P, Q and the second row Q, R have. We write it as nature(P, Q, R).</p>
+<p>Here P, Q and R are coefficients of a form, and the result is a nature of a form.</p>
+<p>The rule is nature(P, Q, R) = if PR − Q² &lt; 0 then indefinite else if PR − Q² = 0 then semidefinite, with the value 0 along at least one line else if P &gt; 0 then positive definite else negative definite.</p>
+<p>if P then X else Y gives X when P is true, and Y when it is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20nature%20of%20a%20quadratic%20form">Practise nature of a quadratic form</a></p>
+</section>
+<section>
+<h2>Growth rate along an eigenvector</h2>
+<p>The system x′ = P · x + Q · y, y′ = R · x + S · y has a matrix with fixed numbers.</p>
+<p>An eigenvector times the exponential of the eigenvalue times the time is a solution. The other solutions are sums of multiples of such solutions, when the matrix is diagonalisable.</p>
+<p>Growth rate along an eigenvector means the rate of change divided by the value, for a solution on the line where y equals x. We write it as growth rate(P, Q).</p>
+<p>Here P and Q are entries, and the result is a number.</p>
+<p>For a system whose matrix has the first row P, Q and the second row Q, P, growth rate(P, Q) = P + Q.</p>
+<p><a href="/?ask=quiz%20me%20on%20growth%20rate%20along%20an%20eigenvector">Practise growth rate along an eigenvector</a></p>
+</section>
+<section>
+<h2>The numbers on the diagonal of a triangular matrix are eigenvalues</h2>
+<p>Theorem: the numbers on the diagonal of a triangular matrix are eigenvalues.</p>
+<p>X[2] = 0 ⇒ characteristic polynomial(X, X[0]) = 0</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20numbers%20on%20the%20diagonal%20of%20a%20triangular%20matrix%20are%20eigenvalues">Practise the numbers on the diagonal of a triangular matrix are eigenvalues</a></p>
+</section>
+<section>
+<h2>a symmetric matrix has real eigenvalues</h2>
+<p>Theorem: a symmetric matrix has real eigenvalues.</p>
+<p>X[1] = X[2] ⇒ discriminant of a matrix(X) ≥ 0</p>
+<p>≥ means “is greater than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20symmetric%20matrix%20has%20real%20eigenvalues">Practise a symmetric matrix has real eigenvalues</a></p>
+</section>
+<section>
+<h2>The Cayley–Hamilton theorem for the first entry</h2>
+<p>Theorem: the Cayley–Hamilton theorem for the first entry.</p>
+<p>(X² from the theorem)[0] = X[0] × X[0] + X[1] × X[2]</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20Cayley%E2%80%93Hamilton%20theorem%20for%20the%20first%20entry">Practise the Cayley–Hamilton theorem for the first entry</a></p>
+</section>
+<section>
+<h2>a positive definite form is above 0 outside the point 0</h2>
+<p>Theorem: a positive definite form is above 0 outside the point 0.</p>
+<p>nature(P, Q, R) = positive definite ∧ (S ≠ 0 ∨ T ≠ 0) ⇒ value of the form(P, Q, R, S, T) &gt; 0</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20positive%20definite%20form%20is%20above%200%20outside%20the%20point%200">Practise a positive definite form is above 0 outside the point 0</a></p>
+</section>
+<section>
+<h2>The whole-number eigenvalues of a matrix</h2>
+<p>Here is an algorithm for “the whole-number eigenvalues of a matrix”:</p>
+<p>Let P be an integer from minus 3 to 4.
+Let Q be an integer from minus 3 to 3.
+Let R be an integer from minus 3 to 3.
+Let S be an integer from minus 3 to 4.
+Let Trace be P plus S.
+Let Det be P times S minus Q times R.
+Let L be the empty list.
+For each T from minus 8 to 8:
+  If T times T minus Trace times T plus Det is 0:
+    Append T to L.
+Give L as the answer.</p>
+<p>The matrix has the first row P, Q and the second row R, S. Every whole number from −8 to 8 is tried in the characteristic polynomial. The result lists the eigenvalues that are whole numbers.</p>
+<p>It takes P, Q, R and S as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute L. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20whole-number%20eigenvalues%20of%20a%20matrix">Practise the whole-number eigenvalues of a matrix</a></p>
+</section>
+<section>
+<h2>a power of a matrix from its eigenvalues</h2>
+<p>Here is an algorithm for “a power of a matrix from its eigenvalues”:</p>
+<p>Let P be an integer from minus 2 to 3.
+Let Q be an integer from minus 2 to 3.
+Let N be a whole number from 0 to 4.
+Let G be 1.
+Let H be 1.
+For each I from 1 to N:
+  Multiply G by P plus Q.
+  Multiply H by P minus Q.
+Let X be (G plus H) over 2.
+Let Y be (G minus H) over 2.
+Give the list [X, Y, Y, X] as the answer.</p>
+<p>The matrix has the first row P, Q and the second row Q, P. Its eigenvectors are (1, 1) and (1, −1), with the eigenvalues P + Q and P − Q. The result lists the entries of the matrix to the power N, row by row.</p>
+<p>It takes P, Q and N as its inputs, given in the first lines.</p>
+<p>Its answer is the list [X, Y, Y, X].</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20power%20of%20a%20matrix%20from%20its%20eigenvalues">Practise a power of a matrix from its eigenvalues</a></p>
+</section>
+<section>
+<h2>Removing the mixed term of a quadratic form</h2>
+<p>Here is an algorithm for “removing the mixed term of a quadratic form”:</p>
+<p>Let P be an integer from minus 4 to 4.
+Let Q be an integer from minus 4 to 4.
+Let R be an integer from minus 4 to 4.
+Assume P is not 0.
+Let K be Q over P.
+Let L be R minus Q times K.
+Give the list [P, K, L] as the answer.</p>
+<p>The form is P · x² + 2Q · x · y + R · y², where P is not 0. It equals P times the square of x + K · y, plus L · y². The result lists P, K and L. The signs of P and L show the nature of the form.</p>
+<p>It takes P, Q and R as its inputs, given in the first lines.</p>
+<p>Its answer is the list [P, K, L].</p>
+<p><a href="/?ask=quiz%20me%20on%20removing%20the%20mixed%20term%20of%20a%20quadratic%20form">Practise removing the mixed term of a quadratic form</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-mathematics-2/">NIT Calicut B.Tech CSE Semester 2 Mathematics II</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

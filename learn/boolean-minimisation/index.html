@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boolean functions and their minimisation: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="A Boolean function takes inputs that are 0 or 1 and gives an output that is 0 or 1. Its truth table has one row for each choice of the inputs. So N inputs…">
+<link rel="canonical" href="https://www.bodhy.io/learn/boolean-minimisation/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Boolean functions and their minimisation: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="A Boolean function takes inputs that are 0 or 1 and gives an output that is 0 or 1. Its truth table has one row for each choice of the inputs. So N inputs…">
+<meta property="og:url" content="https://www.bodhy.io/learn/boolean-minimisation/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Boolean functions and their minimisation</h1>
+<p><a class="go" href="/?ask=teach%20me%20Boolean%20functions%20and%20their%20minimisation">Learn Boolean functions and their minimisation with the tutor</a></p>
+<section>
+<h2>Rows of a truth table</h2>
+<p>A Boolean function takes inputs that are 0 or 1 and gives an output that is 0 or 1.</p>
+<p>Its truth table has one row for each choice of the inputs. So N inputs need 2 to the power N rows.</p>
+<p>Rows of a truth table means the number of rows of the truth table of a function with N inputs, which is also the number of cells of its map. We write it as rows(N).</p>
+<p>Here N is a number of inputs, and the result is a number.</p>
+<p>The formula is rows(N) = 2^N.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<h3>A worked example</h3>
+<p>Let N = 5.</p>
+<p>rows(N) = 32.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20rows%20of%20a%20truth%20table">Practise rows of a truth table</a></p>
+</section>
+<section>
+<h2>Number of Boolean functions</h2>
+<p>Number of Boolean functions means how many different Boolean functions of N inputs there are. We write it as functions(N).</p>
+<p>Here N is a small number of inputs, and the result is a number.</p>
+<p>The formula is functions(N) = 2^(2^N).</p>
+<h3>A worked example</h3>
+<p>Let N = 1.</p>
+<p>functions(N) = 4.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20Boolean%20functions">Practise number of Boolean functions</a></p>
+</section>
+<section>
+<h2>Number of a minterm</h2>
+<p>A minterm is a product that contains every variable once, either plain or negated. It is 1 on exactly one row.</p>
+<p>The minterm is named by the number of its row. The inputs, read as binary digits, give this number.</p>
+<p>A function is the sum of the minterms of the rows on which it is 1. This is its canonical sum of products.</p>
+<p>Number of a minterm means the number of the row in which the inputs have the values X, Y and Z. We write it as minterm number(X, Y, Z).</p>
+<p>Here X, Y and Z are input bits, and the result is a number.</p>
+<p>For three inputs, with X as the leftmost bit, minterm number(X, Y, Z) = 4X + 2Y + Z.</p>
+<h3>A worked example</h3>
+<p>Let X = 0, Y = 0 and Z = 0.</p>
+<p>minterm number(X, Y, Z) = 0.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%20a%20minterm">Practise number of a minterm</a></p>
+</section>
+<section>
+<h2>Neighbouring cells</h2>
+<p>A Karnaugh map is a truth table drawn as a grid. Its rows and columns follow the Gray code, so cells that touch differ in one variable.</p>
+<p>The cells on opposite edges of the map also touch.</p>
+<p>A group of 1, 2, 4 or 8 neighbouring cells with the value 1 gives one product. Every doubling of the group removes one variable.</p>
+<p>Neighbouring cells means whether the cells of the minterms I and J touch on a Karnaugh map of three inputs, which means that their numbers differ in exactly one bit. We write it as neighbours(I, J).</p>
+<p>Here I and J are minterm numbers. The answer is true or false.</p>
+<p>For three inputs, neighbours(I, J) ⇔ (I + J) mod 2 + (idiv(I, 2) + idiv(J, 2)) mod 2 + (idiv(I, 4) + idiv(J, 4)) mod 2 = 1.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<p>idiv(X, Y) is the whole number of times Y goes into X: X divided by Y, with the remainder dropped.</p>
+<p><a href="/?ask=quiz%20me%20on%20neighbouring%20cells">Practise neighbouring cells</a></p>
+</section>
+<section>
+<h2>Variables left by a group</h2>
+<p>An implicant is a product that is 1 only where the function is 1.</p>
+<p>It is a prime implicant when no variable can be removed from it.</p>
+<p>It is essential when it alone covers some minterm of the function.</p>
+<p>Variables left by a group means the number of variables in the product of a group of 2 to the power K cells on the map of N inputs. We write it as variables left(N, K).</p>
+<p>Here N is a number of inputs and K is a size of a group as a power of 2, and the result is a number.</p>
+<p>The formula is variables left(N, K) = N − K.</p>
+<p><a href="/?ask=quiz%20me%20on%20variables%20left%20by%20a%20group">Practise variables left by a group</a></p>
+</section>
+<section>
+<h2>Number of 1s of a minterm</h2>
+<p>The Quine–McCluskey method finds all prime implicants with a table, so it also suits many variables.</p>
+<p>It sorts the minterms by the number of 1s in their binary form. Only minterms of neighbouring groups can be joined.</p>
+<p>Number of 1s of a minterm means how many 1s the 3-bit binary form of the minterm number I has. We write it as number of 1s(I).</p>
+<p>Here I is a minterm number, and the result is a number.</p>
+<p>For three inputs, number of 1s(I) = I mod 2 + idiv(I, 2) mod 2 + idiv(I, 4).</p>
+<p><a href="/?ask=quiz%20me%20on%20number%20of%201s%20of%20a%20minterm">Practise number of 1s of a minterm</a></p>
+</section>
+<section>
+<h2>Absorption</h2>
+<p>In Boolean algebra a sum means or, and a product means and. The value 1 means true, and the value 0 means false.</p>
+<p>Two expressions are equal when they have the same value for every choice of the inputs.</p>
+<p>Theorem: absorption.</p>
+<p>(X ∨ X ∧ Y) ⇔ X</p>
+<p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
+<p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p><a href="/?ask=quiz%20me%20on%20absorption">Practise absorption</a></p>
+</section>
+<section>
+<h2>Two products that differ in one variable become one</h2>
+<p>Theorem: two products that differ in one variable become one.</p>
+<p>(X ∧ Y ∨ X ∧ ¬Y) ⇔ X</p>
+<p>¬ means “not”: ¬X is true when X is false.</p>
+<p><a href="/?ask=quiz%20me%20on%20two%20products%20that%20differ%20in%20one%20variable%20become%20one">Practise two products that differ in one variable become one</a></p>
+</section>
+<section>
+<h2>Or distributes over and</h2>
+<p>Theorem: or distributes over and.</p>
+<p>(X ∨ Y ∧ Z) ⇔ (X ∨ Y) ∧ (X ∨ Z)</p>
+<p><a href="/?ask=quiz%20me%20on%20or%20distributes%20over%20and">Practise or distributes over and</a></p>
+</section>
+<section>
+<h2>Consensus</h2>
+<p>Theorem: consensus.</p>
+<p>(X ∧ Y ∨ ¬X ∧ Z ∨ Y ∧ Z) ⇔ (X ∧ Y ∨ ¬X ∧ Z)</p>
+<p><a href="/?ask=quiz%20me%20on%20consensus">Practise consensus</a></p>
+</section>
+<section>
+<h2>De Morgan's law for the negation of a disjunction</h2>
+<p>Theorem: De Morgan's law for the negation of a disjunction.</p>
+<p>¬(X ∨ Y) ⇔ ¬X ∧ ¬Y</p>
+<p><a href="/?ask=quiz%20me%20on%20De%20Morgan%27s%20law%20for%20the%20negation%20of%20a%20disjunction">Practise De Morgan's law for the negation of a disjunction</a></p>
+</section>
+<section>
+<h2>Exclusive or as a sum of products</h2>
+<p>Theorem: exclusive or as a sum of products.</p>
+<p>(X ∨ Y) ∧ ¬(X ∧ Y) ⇔ (X ∧ ¬Y ∨ ¬X ∧ Y)</p>
+<p><a href="/?ask=quiz%20me%20on%20exclusive%20or%20as%20a%20sum%20of%20products">Practise exclusive or as a sum of products</a></p>
+</section>
+<section>
+<h2>Listing the minterms of a function</h2>
+<p>Here is an algorithm for “listing the minterms of a function”:</p>
+<p>Let F be a list of 8 whole numbers from 0 to 1.
+Let M be the empty list.
+For each I from 0 to 7:
+  If item I of F is 1:
+    Append I to M.
+Give M as the answer.</p>
+<p>F lists the output of a function of three inputs, row by row from row 0 to row 7. A row with the output 1 is a minterm of the function.</p>
+<p>It takes F as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute M. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20listing%20the%20minterms%20of%20a%20function">Practise listing the minterms of a function</a></p>
+</section>
+<section>
+<h2>Joining minterms by the Quine–McCluskey method</h2>
+<p>Here is an algorithm for “joining minterms by the Quine–McCluskey method”:</p>
+<p>Let F be a list of 8 whole numbers from 0 to 1.
+Let Pairs be the empty list.
+For each I from 0 to 7:
+  Let D be 1.
+  While D is less than 8:
+    If item I of F is 1 and I divided by D modulo 2 is 0:
+      If item (I plus D) of F is 1:
+        Append I to Pairs.
+        Append I plus D to Pairs.
+    Double D.
+Give Pairs as the answer.</p>
+<p>F lists the output of a function of three inputs, row by row from row 0 to row 7. Two minterms join when their numbers differ in one bit. The result lists the joined numbers, two for each pair.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p>The steps before the last line compute Pairs. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20joining%20minterms%20by%20the%20Quine%E2%80%93McCluskey%20method">Practise joining minterms by the Quine–McCluskey method</a></p>
+</section>
+<section>
+<h2>Finding the essential prime implicants</h2>
+<p>Here is an algorithm for “finding the essential prime implicants”:</p>
+<p>Let C be a list of 12 whole numbers from 0 to 1.
+Let Essential be the empty list.
+For each R from 0 to 2:
+  Let Needed be false.
+  For each M from 0 to 3:
+    If item (4 times R plus M) of C is 1 and item M of C plus item (4 plus M) of C plus item (8 plus M) of C is 1:
+      Set Needed to true.
+  If Needed:
+    Append R to Essential.
+Give Essential as the answer.</p>
+<p>C is a prime implicant chart, row by row. It has 3 prime implicants, numbered from 0, and 4 minterms. An item is 1 when the implicant covers the minterm. An implicant is essential when it alone covers some minterm.</p>
+<p>It takes C as its input, given in the first line.</p>
+<p>The steps before the last line compute Essential. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20finding%20the%20essential%20prime%20implicants">Practise finding the essential prime implicants</a></p>
+</section>
+<section>
+<h2>The fewest prime implicants that cover a function</h2>
+<p>Here is an algorithm for “the fewest prime implicants that cover a function”:</p>
+<p>Let C be a list of 9 whole numbers from 0 to 1.
+Let Best be 0.
+For each S from 1 to 7:
+  Let Size be 0.
+  Let Covered be the list [0, 0, 0].
+  For each R from 0 to 2:
+    If S divided by 2 to the power R modulo 2 is 1:
+      Add 1 to Size.
+      For each M from 0 to 2:
+        If item (3 times R plus M) of C is 1:
+          Set item M of Covered to 1.
+  If item 0 of Covered plus item 1 of Covered plus item 2 of Covered is 3:
+    If Best is 0 or Size is less than Best:
+      Set Best to Size.
+Give Best as the answer.</p>
+<p>C is a prime implicant chart, row by row. It has 3 prime implicants and 3 minterms. An item is 1 when the implicant covers the minterm. Each choice S of implicants is tried. As in Petrick's method, a choice is good when every minterm is covered. The result 0 means that no choice covers them all.</p>
+<p>The steps before the last line compute Best. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20fewest%20prime%20implicants%20that%20cover%20a%20function">Practise the fewest prime implicants that cover a function</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-logic-design/">NIT Calicut B.Tech CSE Semester 2 Logic Design</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signed numbers and binary codes: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="Two's complement is the usual way to write positive and negative whole numbers with a fixed number of bits. The leftmost bit has a negative worth. With 4…">
+<link rel="canonical" href="https://www.bodhy.io/learn/signed-codes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Signed numbers and binary codes: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="Two's complement is the usual way to write positive and negative whole numbers with a fixed number of bits. The leftmost bit has a negative worth. With 4…">
+<meta property="og:url" content="https://www.bodhy.io/learn/signed-codes/">
+<meta name="theme-color" content="#300a24">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="ubuntu">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Signed numbers and binary codes</h1>
+<p><a class="go" href="/?ask=teach%20me%20Signed%20numbers%20and%20binary%20codes">Learn Signed numbers and binary codes with the tutor</a></p>
+<section>
+<h2>Value in two's complement</h2>
+<p>Two's complement is the usual way to write positive and negative whole numbers with a fixed number of bits.</p>
+<p>The leftmost bit has a negative worth. With 4 bits, the places are worth −8, 4, 2 and 1.</p>
+<p>So 4 bits can stand for every whole number from −8 to 7.</p>
+<p>Value in two's complement means the signed number that the four bits X, Y, Z and W stand for. We write it as signed value(X, Y, Z, W).</p>
+<p>Here X, Y, Z and W are bits, and the result is a number.</p>
+<p>For 4 bits of two's complement, signed value(X, Y, Z, W) = −8 × X + 4Y + 2Z + W.</p>
+<h3>A worked example</h3>
+<p>Let X = 1, Y = 0, Z = 0 and W = 0.</p>
+<p>signed value(X, Y, Z, W) = −8.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20value%20in%20two%27s%20complement">Practise value in two's complement</a></p>
+</section>
+<section>
+<h2>Unsigned reading of a two's complement word</h2>
+<p>Unsigned reading of a two's complement word means the value that the 4-bit word of the signed number N has when it is read as a number without sign. We write it as unsigned reading(N).</p>
+<p>Here N is a signed number, and the result is a number.</p>
+<p>For 4 bits, unsigned reading(N) = (N + 16) mod 16.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let N = −4.</p>
+<p>unsigned reading(N) = 12.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20unsigned%20reading%20of%20a%20two%27s%20complement%20word">Practise unsigned reading of a two's complement word</a></p>
+</section>
+<section>
+<h2>Overflow of a sum</h2>
+<p>Overflow happens when the true result of a sum is outside the range that the bits can hold.</p>
+<p>It can happen only when the two numbers have the same sign.</p>
+<p>Overflow of a sum means whether the sum of N and M is outside the range from −8 to 7. We write it as overflows(N, M).</p>
+<p>Here N and M are signed numbers. The answer is true or false.</p>
+<p>For 4 bits of two's complement, overflows(N, M) ⇔ N + M &gt; 7 ∨ N + M &lt; −8.</p>
+<p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
+<h3>A worked example</h3>
+<p>Let N = −4 and M = −8.</p>
+<p>overflows(N, M) is true.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20overflow%20of%20a%20sum">Practise overflow of a sum</a></p>
+</section>
+<section>
+<h2>Gray code of a binary word</h2>
+<p>A Gray code orders the binary words so that two neighbouring words differ in exactly one bit.</p>
+<p>To change a binary word to Gray code, keep the first bit. Every other bit becomes the sum modulo 2 of itself and the bit before it.</p>
+<p>Gray code of a binary word means the word of the Gray code for the binary word with the bits X, Y, Z and W. We write it as Gray(X, Y, Z, W).</p>
+<p>Here X, Y, Z and W are bits, and the result is a 4-bit word.</p>
+<p>The rule is Gray(X, Y, Z, W) = (X, (X + Y) mod 2, (Y + Z) mod 2, (Z + W) mod 2).</p>
+<p>Round brackets list values in order. Such a list is a tuple, and its parts are numbered from 0.</p>
+<p><a href="/?ask=quiz%20me%20on%20Gray%20code%20of%20a%20binary%20word">Practise Gray code of a binary word</a></p>
+</section>
+<section>
+<h2>Valid word of BCD</h2>
+<p>Binary-coded decimal, or BCD, writes each decimal digit in 4 bits of its own.</p>
+<p>The words for 10 to 15 are not used in BCD.</p>
+<p>The excess-3 code adds 3 to the digit first, and then writes the sum in 4 bits.</p>
+<p>Valid word of BCD means whether the four bits X, Y, Z and W are the BCD code of a decimal digit. We write it as valid BCD(X, Y, Z, W).</p>
+<p>Here X, Y, Z and W are bits. The answer is true or false.</p>
+<p>By definition, valid BCD(X, Y, Z, W) ⇔ 8X + 4Y + 2Z + W ≤ 9.</p>
+<p>≤ means “is less than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20valid%20word%20of%20BCD">Practise valid word of BCD</a></p>
+</section>
+<section>
+<h2>Bits of a BCD number</h2>
+<p>Bits of a BCD number means the number of bits that BCD uses for a number of N decimal digits. We write it as BCD bits(N).</p>
+<p>Here N is a number of digits, and the result is a number.</p>
+<p>The formula is BCD bits(N) = 4N.</p>
+<p><a href="/?ask=quiz%20me%20on%20bits%20of%20a%20BCD%20number">Practise bits of a BCD number</a></p>
+</section>
+<section>
+<h2>Excess-3 value of a digit</h2>
+<p>Excess-3 value of a digit means the number that is written in 4 bits when the digit D is put in the excess-3 code. We write it as excess-3(D).</p>
+<p>Here D is a decimal digit, and the result is a number.</p>
+<p>The formula is excess-3(D) = D + 3.</p>
+<p><a href="/?ask=quiz%20me%20on%20excess-3%20value%20of%20a%20digit">Practise excess-3 value of a digit</a></p>
+</section>
+<section>
+<h2>The words of a number and of its negative add up to 16</h2>
+<p>Theorem: the words of a number and of its negative add up to 16.</p>
+<p>N ≠ 0 ∧ N &gt; −8 ⇒ unsigned reading(N) + unsigned reading(0 − N) = 16</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p>≠ means “is not equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20words%20of%20a%20number%20and%20of%20its%20negative%20add%20up%20to%2016">Practise the words of a number and of its negative add up to 16</a></p>
+</section>
+<section>
+<h2>Excess-3 turns the 9's complement into the exchange of 0 and 1</h2>
+<p>Theorem: excess-3 turns the 9's complement into the exchange of 0 and 1.</p>
+<p>excess-3(9 − D) = 15 − excess-3(D)</p>
+<p><a href="/?ask=quiz%20me%20on%20excess-3%20turns%20the%209%27s%20complement%20into%20the%20exchange%20of%200%20and%201">Practise excess-3 turns the 9's complement into the exchange of 0 and 1</a></p>
+</section>
+<section>
+<h2>Negating a number in two's complement</h2>
+<p>Here is an algorithm for “negating a number in two's complement”:</p>
+<p>Let B be a list of 4 whole numbers from 0 to 1.
+For each I from 0 to 3:
+  Set item I of B to 1 minus item I of B.
+Let Carry be 1.
+For each K from 0 to 3:
+  Let S be item (3 minus K) of B plus Carry.
+  Set item 3 minus K of B to S modulo 2.
+  Set Carry to S divided by 2.
+Give B as the answer.</p>
+<p>B lists the bits of a number from left to right. Every bit is inverted, and then 1 is added from the right. The result is the word of the negative number.</p>
+<p>It takes B as its input, given in the first line.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>Here “divided by” keeps only the whole part of the result.</p>
+<p>The steps before the last line compute B. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20negating%20a%20number%20in%20two%27s%20complement">Practise negating a number in two's complement</a></p>
+</section>
+<section>
+<h2>Changing binary to Gray code</h2>
+<p>Here is an algorithm for “changing binary to Gray code”:</p>
+<p>Let B be a list of 3 to 5 whole numbers from 0 to 1.
+Let G be the list [item 0 of B].
+For each I from 1 to the length of B minus 1:
+  Append (item (I minus 1) of B plus item I of B) modulo 2 to G.
+Give G as the answer.</p>
+<p>B lists the bits of a binary word from left to right. The first bit stays. Every other bit is added to the bit before it, modulo 2.</p>
+<p>The steps before the last line compute G. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20changing%20binary%20to%20Gray%20code">Practise changing binary to Gray code</a></p>
+</section>
+<section>
+<h2>Changing Gray code to binary</h2>
+<p>Here is an algorithm for “changing Gray code to binary”:</p>
+<p>Let G be a list of 3 to 5 whole numbers from 0 to 1.
+Let B be the list [item 0 of G].
+For each I from 1 to the length of G minus 1:
+  Append (item (I minus 1) of B plus item I of G) modulo 2 to B.
+Give B as the answer.</p>
+<p>G lists the bits of a word of the Gray code from left to right. The first bit stays. Every other binary bit is the sum modulo 2 of the binary bit before it and the Gray bit.</p>
+<p>It takes G as its input, given in the first line.</p>
+<p><a href="/?ask=quiz%20me%20on%20changing%20Gray%20code%20to%20binary">Practise changing Gray code to binary</a></p>
+</section>
+<section>
+<h2>Writing a number in another base</h2>
+<p>Here is an algorithm for “writing a number in another base”:</p>
+<p>Let N be a whole number from 1 to 60.
+Let B be a whole number from 2 to 9.
+Let Digits be the empty list.
+While N is greater than 0:
+  Let Longer be the list [N modulo B].
+  For each I from 0 to the length of Digits minus 1:
+    Append item I of Digits to Longer.
+  Set Digits to Longer.
+  Set N to N divided by B.
+Give Digits as the answer.</p>
+<p>N is a number and B is the base. Divide by B again and again. The remainders are the digits from right to left, so each new remainder is put in front.</p>
+<p>It takes N and B as its inputs, given in the first lines.</p>
+<p>The steps before the last line compute Digits. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20writing%20a%20number%20in%20another%20base">Practise writing a number in another base</a></p>
+</section>
+<section>
+<h2>Writing a number in BCD</h2>
+<p>Here is an algorithm for “writing a number in BCD”:</p>
+<p>Let N be a whole number from 0 to 99.
+Let Bits be the empty list.
+For each Place from 0 to 1:
+  Let D be N divided by 10.
+  If Place is 1:
+    Set D to N modulo 10.
+  Let Worth be 8.
+  While Worth is greater than 0:
+    Append D divided by Worth modulo 2 to Bits.
+    Set Worth to Worth divided by 2.
+Give Bits as the answer.</p>
+<p>N has at most two decimal digits. Each digit is written in 4 bits, first the tens and then the units.</p>
+<p>It takes N as its input, given in the first line.</p>
+<p>The steps before the last line compute Bits. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20writing%20a%20number%20in%20BCD">Practise writing a number in BCD</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/nitc-btech-cse-logic-design/">NIT Calicut B.Tech CSE Semester 2 Logic Design</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>
