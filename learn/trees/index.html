@@ -30,6 +30,7 @@
 <p>Its nodes can be kept in a list, level by level and from left to right. The root is at position 0.</p>
 <p>Left child means the position of the left child of the node at position I, when a complete binary tree is kept in a list. We write it as left child(I).</p>
 <p>Here I is a position, and the result is a number.</p>
+<p>2I means 2 × I. A number and a letter written side by side are multiplied.</p>
 <p>For positions counted from 0, left child(I) = 2I + 1.</p>
 <h3>A worked example</h3>
 <p>Let I = 4.</p>
@@ -64,6 +65,7 @@
 <p>A tree with one node has height 0. Some books count nodes instead of edges.</p>
 <p>The root is on level 0. Level L of a binary tree has at most 2^L nodes.</p>
 <p>With N nodes the least height is the largest whole number H with 2^H ≤ N.</p>
+<p>≤ means “is less than or equal to”.</p>
 <p>Largest number of nodes of a binary tree means the number of nodes of a binary tree of height H with every level full, the most such a tree can have. We write it as most nodes(H).</p>
 <p>Here H is a height, and the result is a number.</p>
 <p>The formula is most nodes(H) = 2^(H + 1) − 1.</p>
@@ -103,14 +105,15 @@
 <section>
 <h2>The parent of a left child is the node it came from</h2>
 <p>Theorem: the parent of a left child is the node it came from.</p>
+<p>Here I is a position.</p>
 <p>parent(left child(I)) = I</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20parent%20of%20a%20left%20child%20is%20the%20node%20it%20came%20from">Practise the parent of a left child is the node it came from</a></p>
 </section>
 <section>
 <h2>The nodes fit in the least height</h2>
 <p>Theorem: the nodes fit in the least height.</p>
+<p>Here N is a number of nodes.</p>
 <p>N ≤ most nodes(least height(N))</p>
-<p>≤ means “is less than or equal to”.</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20nodes%20fit%20in%20the%20least%20height">Practise the nodes fit in the least height</a></p>
 </section>
 <section>
@@ -263,12 +266,12 @@ While the length of Queue is greater than 0:
 </section>
 <h2>Classes and exams with this topic</h2>
 <ul>
-<li><a href="/course/gate-cs-programming-data-structures/">GATE Computer Science Programming and data structures</a></li>
-<li><a href="/course/programming-dsa-trees-graphs/">Programming, algorithms and data structures Trees and graph algorithms</a></li>
-<li><a href="/course/placement-coding/">Campus placement (company tests) Coding round</a></li>
 <li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
 <li><a href="/course/nitc-btech-cse-program-design/">NIT Calicut B.Tech CSE Semester 2 Program Design</a></li>
 <li><a href="/course/nitc-btech-cse-program-design-lab/">NIT Calicut B.Tech CSE Semester 2 Program Design Laboratory</a></li>
+<li><a href="/course/gate-cs-programming-data-structures/">GATE Computer Science Programming and data structures</a></li>
+<li><a href="/course/programming-dsa-trees-graphs/">Programming, algorithms and data structures Trees and graph algorithms</a></li>
+<li><a href="/course/placement-coding/">Campus placement (company tests) Coding round</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

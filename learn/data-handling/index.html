@@ -30,6 +30,7 @@
 <p>Median means the middle value when the values are put in order. We write it as median(D).</p>
 <p>Here D is a data list, and the result is a number.</p>
 <p>For a list of five values, median(D) = min_{i ∈ positions(D)} (if |{j ∈ positions(D) : D[j] ≤ D[i]}| ≥ 3 then D[i] else max_{j ∈ positions(D)} D[j]).</p>
+<p>∈ means “is an element of”.</p>
 <p>min_{x ∈ S} f is the smallest value of f over the elements x of S.</p>
 <p>positions(D) is the set of positions of the values in the list D, counted from 0.</p>
 <p>if P then X else Y gives X when P is true, and Y when it is false.</p>
@@ -44,7 +45,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="352.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="646.0" y2="320.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="56.0" y2="80.0" marker-end="url(#fa-ink)"/>
 <text class="muted" fill="#374151" x="56.0" y="340.0" font-size="14" text-anchor="middle">0</text><text class="muted" fill="#374151" x="154.3" y="340.0" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="252.7" y="340.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="351.0" y="340.0" font-size="14" text-anchor="middle">3</text><text class="muted" fill="#374151" x="449.3" y="340.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="547.7" y="340.0" font-size="14" text-anchor="middle">5</text><text class="muted" fill="#374151" x="48.0" y="275.6" font-size="14" text-anchor="end">2</text><text class="muted" fill="#374151" x="48.0" y="226.2" font-size="14" text-anchor="end">4</text><text class="muted" fill="#374151" x="48.0" y="176.9" font-size="14" text-anchor="end">6</text><text class="muted" fill="#374151" x="48.0" y="127.5" font-size="14" text-anchor="end">8</text>
@@ -81,6 +81,7 @@
 <p>When the values are only a sample from a larger set, the sum is usually divided by one less.</p>
 <p>Variance means the mean of the squared distances from the mean. We write it as variance(X).</p>
 <p>Here X is a data list, and the result is a number.</p>
+<p>Mean means the total divided by the number of values. We write it as mean(X).</p>
 <p>For a list of five values, variance(X) = Σ_{i ∈ positions(X)} (X[i] − mean(X)) × (X[i] − mean(X)) / 5.</p>
 <p>Σ means “add up”: Σ_{x ∈ S} f adds the value of f for every element x of S.</p>
 <h3>A worked example</h3>
@@ -89,7 +90,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="352.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="646.0" y2="320.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="320.0" x2="56.0" y2="80.0" marker-end="url(#fa-ink)"/>
 <text class="muted" fill="#374151" x="56.0" y="340.0" font-size="14" text-anchor="middle">0</text><text class="muted" fill="#374151" x="154.3" y="340.0" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="252.7" y="340.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="351.0" y="340.0" font-size="14" text-anchor="middle">3</text><text class="muted" fill="#374151" x="449.3" y="340.0" font-size="14" text-anchor="middle">4</text><text class="muted" fill="#374151" x="547.7" y="340.0" font-size="14" text-anchor="middle">5</text><text class="muted" fill="#374151" x="48.0" y="274.5" font-size="14" text-anchor="end">2</text><text class="muted" fill="#374151" x="48.0" y="223.9" font-size="14" text-anchor="end">4</text><text class="muted" fill="#374151" x="48.0" y="173.4" font-size="14" text-anchor="end">6</text><text class="muted" fill="#374151" x="48.0" y="122.9" font-size="14" text-anchor="end">8</text>
@@ -129,7 +129,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="202.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="34.0" y1="138.0" x2="646.0" y2="138.0" marker-end="url(#fa-ink)" marker-start="url(#fa-ink)"/>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="74.8" y1="132.0" x2="74.8" y2="144.0"/><text class="muted" fill="#374151" x="74.8" y="164.0" font-size="15" text-anchor="middle">36</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="156.4" y1="132.0" x2="156.4" y2="144.0"/><text class="muted" fill="#374151" x="156.4" y="164.0" font-size="15" text-anchor="middle">38</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="238.0" y1="132.0" x2="238.0" y2="144.0"/><text class="muted" fill="#374151" x="238.0" y="164.0" font-size="15" text-anchor="middle">40</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="319.6" y1="132.0" x2="319.6" y2="144.0"/><text class="muted" fill="#374151" x="319.6" y="164.0" font-size="15" text-anchor="middle">42</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="401.2" y1="132.0" x2="401.2" y2="144.0"/><text class="muted" fill="#374151" x="401.2" y="164.0" font-size="15" text-anchor="middle">44</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="482.8" y1="132.0" x2="482.8" y2="144.0"/><text class="muted" fill="#374151" x="482.8" y="164.0" font-size="15" text-anchor="middle">46</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="564.4" y1="132.0" x2="564.4" y2="144.0"/><text class="muted" fill="#374151" x="564.4" y="164.0" font-size="15" text-anchor="middle">48</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="646.0" y1="132.0" x2="646.0" y2="144.0"/><text class="muted" fill="#374151" x="646.0" y="164.0" font-size="15" text-anchor="middle">50</text>
@@ -156,6 +155,7 @@
 <section>
 <h2>The median is between the smallest and the largest</h2>
 <p>Theorem: the median is between the smallest and the largest.</p>
+<p>Here D is a data list.</p>
 <p>min_{i ∈ positions(D)} D[i] ≤ median(D) ∧ median(D) ≤ max_{i ∈ positions(D)} D[i]</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20median%20is%20between%20the%20smallest%20and%20the%20largest">Practise the median is between the smallest and the largest</a></p>
@@ -163,12 +163,14 @@
 <section>
 <h2>Variance is never negative</h2>
 <p>Theorem: variance is never negative.</p>
+<p>Here X is a data list.</p>
 <p>variance(X) ≥ 0</p>
 <p><a href="/?ask=quiz%20me%20on%20variance%20is%20never%20negative">Practise variance is never negative</a></p>
 </section>
 <section>
 <h2>The class mark lies in its class</h2>
 <p>Theorem: the class mark lies in its class.</p>
+<p>Here lo is a lower class limit and X is a class width.</p>
 <p>lo ≤ class mark(lo, X) ∧ class mark(lo, X) ≤ lo + X</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20class%20mark%20lies%20in%20its%20class">Practise the class mark lies in its class</a></p>
 </section>

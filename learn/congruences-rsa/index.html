@@ -42,6 +42,7 @@
 <p>It exists exactly when X and N have no common factor except 1.</p>
 <p>Inverse modulo N means whether Y is an inverse of X modulo N. We write it as inverse of(X, Y, N).</p>
 <p>Here X and Y are numbers and N is a modulus. The answer is true or false.</p>
+<p>XY means X × Y. Letters written side by side are multiplied.</p>
 <p>By definition, inverse of(X, Y, N) ⇔ (XY) mod N = 1.</p>
 <h3>A worked example</h3>
 <p>Let X = 3, Y = 3 and N = 15.</p>
@@ -53,9 +54,11 @@
 <h2>Solvable linear congruence</h2>
 <p>Two numbers are congruent modulo N when they leave the same remainder on division by N.</p>
 <p>A linear congruence asks for the numbers z for which X · z and Y leave the same remainder on division by N.</p>
+<p>The raised dot · means “multiplied by”.</p>
 <p>It has a solution exactly when the greatest common divisor of X and N divides Y.</p>
 <p>Solvable linear congruence means whether the linear congruence with the coefficient X, the right side Y and the modulus N has a solution. We write it as solvable(X, Y, N).</p>
 <p>By definition, solvable(X, Y, N) ⇔ Y mod gcd(X, N) = 0.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p>gcd(X, Y) is the greatest common divisor of X and Y: the largest whole number that divides both.</p>
 <h3>A worked example</h3>
 <p>Let X = 3, Y = 3 and N = 15.</p>
@@ -68,6 +71,7 @@
 <p>Number of solutions of a linear congruence means how many numbers below N solve the linear congruence with the coefficient X, the right side Y and the modulus N. We write it as solutions(X, Y, N).</p>
 <p>Here X and Y are numbers and N is a modulus, and the result is a number.</p>
 <p>The formula is solutions(X, Y, N) = |{z ∈ {0…N − 1} : (Xz) mod N = Y mod N}|.</p>
+<p>∈ means “is an element of”.</p>
 <p>|{x ∈ S : P}| is the number of elements x of S for which P holds.</p>
 <p>{X…Y} is the set of the whole numbers from X to Y.</p>
 <p><a href="/?ask=quiz%20me%20on%20number%20of%20solutions%20of%20a%20linear%20congruence">Practise number of solutions of a linear congruence</a></p>
@@ -87,6 +91,7 @@
 <p>The Chinese remainder theorem says that remainders for coprime moduli fix one number, up to a multiple of the product of the moduli.</p>
 <p>Number with two given remainders means the number from 0 to 14 that leaves the remainder R on division by 3 and the remainder S on division by 5. We write it as joined number(R, S).</p>
 <p>Here R is a remainder on division by 3 and S is a remainder on division by 5, and the result is a number.</p>
+<p>10R means 10 × R. A number and a letter written side by side are multiplied.</p>
 <p>For the moduli 3 and 5, joined number(R, S) = (10R + 6S) mod 15.</p>
 <p><a href="/?ask=quiz%20me%20on%20number%20with%20two%20given%20remainders">Practise number with two given remainders</a></p>
 </section>
@@ -106,6 +111,7 @@
 <p>It replaces the larger number by the remainder of a division, again and again, until the remainder is 0.</p>
 <p>The number of steps grows only with the number of digits, so it is fast even for large numbers.</p>
 <p>Theorem: one step of Euclid's algorithm keeps the greatest common divisor.</p>
+<p>Here X is a number and N is a modulus.</p>
 <p>gcd(X, N) = gcd(N, X mod N)</p>
 <p><a href="/?ask=quiz%20me%20on%20one%20step%20of%20Euclid%27s%20algorithm%20keeps%20the%20greatest%20common%20divisor">Practise one step of Euclid's algorithm keeps the greatest common divisor</a></p>
 </section>
@@ -115,6 +121,7 @@
 <p>Fermat's theorem gives a test. When the power is not 1, the number is certainly not prime.</p>
 <p>When the power is 1, the number is probably prime, but not certainly.</p>
 <p>Theorem: Fermat's little theorem.</p>
+<p>Here X is a number and P is a prime number.</p>
 <p>X mod P ≠ 0 ⇒ X^(P − 1) mod P = 1</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p>≠ means “is not equal to”.</p>
@@ -123,6 +130,7 @@
 <section>
 <h2>The totient of a prime</h2>
 <p>Theorem: the totient of a prime.</p>
+<p>Here P is a prime number.</p>
 <p>φ(P) = P − 1</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20totient%20of%20a%20prime">Practise the totient of a prime</a></p>
 </section>
@@ -135,12 +143,14 @@
 <section>
 <h2>a solvable congruence has as many solutions as the greatest common divisor</h2>
 <p>Theorem: a solvable congruence has as many solutions as the greatest common divisor.</p>
+<p>Here X and Y are numbers and N is a modulus.</p>
 <p>solvable(X, Y, N) ⇒ solutions(X, Y, N) = gcd(X, N)</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20solvable%20congruence%20has%20as%20many%20solutions%20as%20the%20greatest%20common%20divisor">Practise a solvable congruence has as many solutions as the greatest common divisor</a></p>
 </section>
 <section>
 <h2>The joined number has both remainders</h2>
 <p>Theorem: the joined number has both remainders.</p>
+<p>Here R is a remainder on division by 3 and S is a remainder on division by 5.</p>
 <p>joined number(R, S) mod 3 = R ∧ joined number(R, S) mod 5 = S</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20joined%20number%20has%20both%20remainders">Practise the joined number has both remainders</a></p>

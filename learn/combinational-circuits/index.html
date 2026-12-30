@@ -40,6 +40,7 @@
 <section>
 <h2>Carry bit of a half adder</h2>
 <p>Carry bit of a half adder means the carry bit when the bits X and Y are added. We write it as half carry(X, Y).</p>
+<p>XY means X × Y. Letters written side by side are multiplied.</p>
 <p>The formula is half carry(X, Y) = XY.</p>
 <h3>A worked example</h3>
 <p>Let X = 0 and Y = 0.</p>
@@ -73,6 +74,7 @@
 <p>Carry of a look-ahead adder means whether a place sends a carry on, when X tells that it generates a carry, Y that it propagates one, and Z that a carry comes in. We write it as next carry(X, Y, Z).</p>
 <p>Here X, Y and Z are signals. The answer is true or false.</p>
 <p>By definition, next carry(X, Y, Z) ⇔ X ∨ Y ∧ Z.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
 <p><a href="/?ask=quiz%20me%20on%20carry%20of%20a%20look-ahead%20adder">Practise carry of a look-ahead adder</a></p>
@@ -154,6 +156,7 @@
 <section>
 <h2>a full adder gives the true sum</h2>
 <p>Theorem: a full adder gives the true sum.</p>
+<p>Here X, Y and Z are bit on a wires.</p>
 <p>2 × full carry(X, Y, Z) + full sum(X, Y, Z) = X + Y + Z</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20full%20adder%20gives%20the%20true%20sum">Practise a full adder gives the true sum</a></p>
 </section>
@@ -166,6 +169,7 @@
 <section>
 <h2>a multiplexer with equal inputs ignores the select bit</h2>
 <p>Theorem: a multiplexer with equal inputs ignores the select bit.</p>
+<p>Here S and X are bit on a wires.</p>
 <p>output(S, X, X) = X</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20multiplexer%20with%20equal%20inputs%20ignores%20the%20select%20bit">Practise a multiplexer with equal inputs ignores the select bit</a></p>
 </section>

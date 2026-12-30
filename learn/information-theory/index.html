@@ -29,6 +29,7 @@
 <p>Self-information means the bits of information carried by an event whose probability is 1 halved K times. We write it as information(K).</p>
 <p>Here K is a number of halvings, and the result is a number.</p>
 <p>For an event with probability 1/2ᴷ, information(K) = K.</p>
+<p>A small raised number tells how many times a number is multiplied by itself: 5² = 5 × 5 and 5³ = 5 × 5 × 5.</p>
 <h3>A worked example</h3>
 <p>Let K = 4.</p>
 <p>information(K) = 4.</p>
@@ -39,6 +40,7 @@
 <h2>Entropy of equally likely outcomes</h2>
 <p>The entropy of a source is the average self-information of its outcomes.</p>
 <p>For a given number of outcomes, the entropy is greatest when all are equally likely. It is then log₂ of their number.</p>
+<p>The small lowered number after log is the base: log₂ 8 = 3, because 2³ = 8.</p>
 <p>Entropy of equally likely outcomes means the average information in bits of one outcome, when all outcomes of the source are equally likely. We write it as entropy(K).</p>
 <p>For a source with 2ᴷ equally likely outcomes, entropy(K) = K.</p>
 <h3>A worked example</h3>
@@ -80,6 +82,7 @@
 <p>Existence of a prefix code means whether a prefix code with codewords of X, Y and Z bits exists. We write it as prefix code(X, Y, Z).</p>
 <p>Here X, Y and Z are code lengths. The answer is true or false.</p>
 <p>For a binary code with three codewords, prefix code(X, Y, Z) ⇔ 1 / 2^X + 1 / 2^Y + 1 / 2^Z ≤ 1.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p><a href="/?ask=quiz%20me%20on%20existence%20of%20a%20prefix%20code">Practise existence of a prefix code</a></p>
 </section>
 <section>
@@ -104,6 +107,7 @@
 <section>
 <h2>a code corrects at most as many errors as it detects</h2>
 <p>Theorem: a code corrects at most as many errors as it detects.</p>
+<p>Here D is a minimum distance.</p>
 <p>corrects(D) ≤ detects(D)</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20code%20corrects%20at%20most%20as%20many%20errors%20as%20it%20detects">Practise a code corrects at most as many errors as it detects</a></p>
 </section>

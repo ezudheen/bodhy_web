@@ -35,7 +35,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="198.6"/>
 <defs><marker id="fa-a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="t6" fill="#1d4ed8" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M51.3 126.2 L77.3 126.2 L77.3 100.2 L51.3 100.2 Z"/>
 <path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M80.2 126.2 L106.2 126.2 L106.2 100.2 L80.2 100.2 Z"/>
@@ -67,6 +66,7 @@
 <h2>Comparisons in binary search</h2>
 <p>Binary search works on a sorted list. It compares the wanted item with the middle item, and keeps only the half that can hold it.</p>
 <p>A list of 2ᵏ − 1 items needs at most k comparisons, because each comparison leaves less than half of the items.</p>
+<p>A small raised number tells how many times a number is multiplied by itself: 5² = 5 × 5 and 5³ = 5 × 5 × 5.</p>
 <p>Comparisons in binary search means the most comparisons binary search makes on a sorted list of n items. We write it as binary search(n).</p>
 <p>Here n is a sorted list size, and the result is a number.</p>
 <h3>A worked example</h3>
@@ -74,7 +74,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 332.0" width="680" height="332.0" role="img" aria-label="binary search">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="332.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" d="M182.0 95.2 L498.0 95.2"/>
 <text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="350.0" y="101.5" font-size="18.0" text-anchor="start">31 left</text>
@@ -105,7 +104,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 353.4" width="680" height="353.4" role="img" aria-label="bubble sort's comparisons">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="353.4"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M254.0 105.3 L262.7 105.3 L262.7 96.6 L254.0 96.6 Z"/>
 <path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M264.9 105.3 L273.6 105.3 L273.6 96.6 L264.9 96.6 Z"/>
@@ -264,6 +262,7 @@
 <section>
 <h2>In the worst case, binary search makes no more comparisons than linear search</h2>
 <p>Theorem: in the worst case, binary search makes no more comparisons than linear search.</p>
+<p>Here n is a sorted list size.</p>
 <p>binary search(n) ≤ n</p>
 <p>≤ means “is less than or equal to”.</p>
 <p><a href="/?ask=quiz%20me%20on%20in%20the%20worst%20case%2C%20binary%20search%20makes%20no%20more%20comparisons%20than%20linear%20search">Practise in the worst case, binary search makes no more comparisons than linear search</a></p>
@@ -565,11 +564,11 @@ Give Found as the answer.</p>
 <ul>
 <li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
 <li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
+<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
+<li><a href="/course/nitc-btech-cse-program-design/">NIT Calicut B.Tech CSE Semester 2 Program Design</a></li>
 <li><a href="/course/gate-cs-algorithms/">GATE Computer Science Algorithms</a></li>
 <li><a href="/course/programming-dsa-searching-sorting/">Programming, algorithms and data structures Searching and sorting</a></li>
 <li><a href="/course/placement-technical/">Campus placement (company tests) Technical: CS fundamentals</a></li>
-<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
-<li><a href="/course/nitc-btech-cse-program-design/">NIT Calicut B.Tech CSE Semester 2 Program Design</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

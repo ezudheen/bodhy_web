@@ -54,6 +54,7 @@
 <p>Bayes' theorem combines them into the posterior, which is the probability of the class after the features are seen.</p>
 <p>Posterior of class 1 means the probability of class 1 after the features are seen, from a prior of P tenths and likelihoods of V tenths in class 1 and B tenths in class 2. We write it as posterior(P, V, B).</p>
 <p>Here P is a prior in tenths and V and B are likelihoods in tenths, and the result is a number.</p>
+<p>PV means P × V. Letters written side by side are multiplied.</p>
 <p>For two classes, with P, V and B in tenths, posterior(P, V, B) = PV / (PV + (10 − P) × B).</p>
 <h3>A worked example</h3>
 <p>Let P = 5, V = 8 and B = 1.</p>
@@ -69,6 +70,7 @@
 <p>Bayes decision for class 1 means whether class 1 has the larger product of prior and likelihood, so that choosing it has the smaller chance of error. We write it as choose ω₁(P, V, B).</p>
 <p>Here P is a prior in tenths and V and B are likelihoods in tenths. The answer is true or false.</p>
 <p>For two classes, with P, V and B in tenths, choose ω₁(P, V, B) ⇔ PV &gt; (10 − P) × B.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p><a href="/?ask=quiz%20me%20on%20Bayes%20decision%20for%20class%201">Practise Bayes decision for class 1</a></p>
 </section>
 <section>
@@ -96,6 +98,7 @@
 <p>A wide window gives a smooth estimate, and a narrow window gives a rough one.</p>
 <p>Parzen window density means the estimated density at x when K of the N samples fall in a window of width H. We write it as density(K, N, H).</p>
 <p>Here K is a number of points in the window, N is a number of samples and H is a window width, and the result is a number.</p>
+<p>NH means N × H. Letters written side by side are multiplied.</p>
 <p>For one feature and a box-shaped window, density(K, N, H) = K / (NH).</p>
 <p><a href="/?ask=quiz%20me%20on%20Parzen%20window%20density">Practise Parzen window density</a></p>
 </section>
@@ -106,6 +109,7 @@
 <p>Fisher's criterion means the squared distance of the class means over the sum of the class variances, for one feature. We write it as J(M, N, S, T).</p>
 <p>Here M and N are class means and S and T are class standard deviations, and the result is a number.</p>
 <p>The formula is J(M, N, S, T) = (M − N) × (M − N) / (S² + T²).</p>
+<p>A small raised number tells how many times a number is multiplied by itself: 5² = 5 × 5 and 5³ = 5 × 5 × 5.</p>
 <p><a href="/?ask=quiz%20me%20on%20Fisher%27s%20criterion">Practise Fisher's criterion</a></p>
 </section>
 <section>
@@ -123,6 +127,7 @@
 <p>The sign of the score decides the class. The points with score 0 form the boundary.</p>
 <p>Score of a linear classifier means the weighted sum of the features X and Y plus the bias B, whose sign decides the class. We write it as score(W, V, B, X, Y).</p>
 <p>Here W, V and B are weights and X and Y are feature values, and the result is a number.</p>
+<p>WX means W × X. Letters written side by side are multiplied.</p>
 <p>For two features, score(W, V, B, X, Y) = WX + VY + B.</p>
 <p><a href="/?ask=quiz%20me%20on%20score%20of%20a%20linear%20classifier">Practise score of a linear classifier</a></p>
 </section>
@@ -186,6 +191,7 @@
 <section>
 <h2>a posterior is at most 1</h2>
 <p>Theorem: a posterior is at most 1.</p>
+<p>Here P is a prior in tenths and V and B are likelihoods in tenths.</p>
 <p>posterior(P, V, B) ≤ 1</p>
 <p>≤ means “is less than or equal to”.</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20posterior%20is%20at%20most%201">Practise a posterior is at most 1</a></p>
@@ -193,6 +199,7 @@
 <section>
 <h2>a vote of three independent classifiers is at least as good as one of them, when each is right at least half the time</h2>
 <p>Theorem: a vote of three independent classifiers is at least as good as one of them, when each is right at least half the time.</p>
+<p>Here V is an accuracy in tenths.</p>
 <p>accuracy(V) ≥ V / 10</p>
 <p>≥ means “is greater than or equal to”.</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20vote%20of%20three%20independent%20classifiers%20is%20at%20least%20as%20good%20as%20one%20of%20them%2C%20when%20each%20is%20right%20at%20least%20half%20the%20time">Practise a vote of three independent classifiers is at least as good as one of them, when each is right at least half the time</a></p>

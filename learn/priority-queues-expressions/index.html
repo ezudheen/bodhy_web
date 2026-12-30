@@ -43,6 +43,7 @@
 <p>Longest path in a heap means the greatest number of steps that an item can move when it is added to or removed from a heap of N items. We write it as longest path(N).</p>
 <p>Here N is a number of items in a heap, and the result is a number.</p>
 <p>The formula is longest path(N) = |{i ∈ {1…5} : 2^i ≤ N}|.</p>
+<p>∈ means “is an element of”.</p>
 <p>|{x ∈ S : P}| is the number of elements x of S for which P holds.</p>
 <p>{X…Y} is the set of the whole numbers from X to Y.</p>
 <p>≤ means “is less than or equal to”.</p>
@@ -81,6 +82,7 @@
 <p>The value is found with a stack. A number is pushed. An operator pops two numbers and pushes the result.</p>
 <p>Length of a postfix expression means the number of operators and numbers in a postfix expression with N operators that take two operands. We write it as postfix length(N).</p>
 <p>Here N is a number of operators, and the result is a number.</p>
+<p>2N means 2 × N. A number and a letter written side by side are multiplied.</p>
 <p>The formula is postfix length(N) = 2N + 1.</p>
 <p><a href="/?ask=quiz%20me%20on%20length%20of%20a%20postfix%20expression">Practise length of a postfix expression</a></p>
 </section>
@@ -95,6 +97,7 @@
 <section>
 <h2>Comparisons in a chain</h2>
 <p>Comparisons in a chain means the most comparisons for finding a key in a binary search tree that was built from N keys in increasing order. We write it as comparisons in a chain(N).</p>
+<p>1N means 1 × N. A number and a letter written side by side are multiplied.</p>
 <p>For keys that were added in increasing order, comparisons in a chain(N) = 1N.</p>
 <p><a href="/?ask=quiz%20me%20on%20comparisons%20in%20a%20chain">Practise comparisons in a chain</a></p>
 </section>
@@ -105,6 +108,7 @@
 <p>The memory of an array of N items is N times the size of one item.</p>
 <p>Bytes of a block means the number of bytes for a block of N items with S bytes each. We write it as bytes(N, S).</p>
 <p>Here N is a number of items in a block and S is a size of an item, and the result is a number.</p>
+<p>NS means N × S. Letters written side by side are multiplied.</p>
 <p>The formula is bytes(N, S) = NS.</p>
 <p><a href="/?ask=quiz%20me%20on%20bytes%20of%20a%20block">Practise bytes of a block</a></p>
 </section>
@@ -112,18 +116,21 @@
 <h2>Address after a pointer moves</h2>
 <p>Address after a pointer moves means the address that a pointer holds after it moves from the address P over I items with S bytes each. We write it as new address(P, I, S).</p>
 <p>Here P is an address, I is a number of items in a block and S is a size of an item, and the result is a number.</p>
+<p>IS means I × S. Letters written side by side are multiplied.</p>
 <p>The formula is new address(P, I, S) = P + IS.</p>
 <p><a href="/?ask=quiz%20me%20on%20address%20after%20a%20pointer%20moves">Practise address after a pointer moves</a></p>
 </section>
 <section>
 <h2>The postfix form has one symbol for each node of the tree</h2>
 <p>Theorem: the postfix form has one symbol for each node of the tree.</p>
+<p>Here N is a number of operators.</p>
 <p>postfix length(N) = N + leaves(N)</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20postfix%20form%20has%20one%20symbol%20for%20each%20node%20of%20the%20tree">Practise the postfix form has one symbol for each node of the tree</a></p>
 </section>
 <section>
 <h2>The length counts the items up to the free place</h2>
 <p>Theorem: the length counts the items up to the free place.</p>
+<p>Here F and I are places in the array and M is a places in the array.</p>
 <p>F &lt; M ∧ I &lt; M ⇒ queue length(F, place(F, I, M), M) = I</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>

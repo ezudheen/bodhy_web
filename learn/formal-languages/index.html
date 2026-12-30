@@ -24,6 +24,7 @@
 <h2>Class of a language</h2>
 <p>An alphabet is a finite set of symbols. A word is a finite sequence of symbols from the alphabet.</p>
 <p>The empty word has no symbols, and it is written ε.</p>
+<p>ε is the empty word: the word with no letters.</p>
 <p>A formal language is a set of words over an alphabet.</p>
 <p>The Chomsky hierarchy has four classes of languages: regular, context-free, context-sensitive and recursively enumerable.</p>
 <p>Each class contains the class before it, so the hierarchy places a language in its smallest class.</p>
@@ -82,6 +83,8 @@
 <section>
 <h2>Number of derivation steps of aⁿbⁿ</h2>
 <p>Number of derivation steps of aⁿbⁿ means the number of steps that derive aⁿbⁿ with S → aSb | ε, the last of which is S → ε. We write it as steps(N).</p>
+<p>A small raised number tells how many times a number is multiplied by itself: 5² = 5 × 5 and 5³ = 5 × 5 × 5.</p>
+<p>The arrow → shows what comes next, or what something becomes.</p>
 <p>Here N is an exponent, and the result is a number.</p>
 <p>For the grammar S → aSb | ε, steps(N) = N + 1.</p>
 <p><a href="/?ask=quiz%20me%20on%20number%20of%20derivation%20steps%20of%20a%E2%81%BFb%E2%81%BF">Practise number of derivation steps of aⁿbⁿ</a></p>
@@ -89,12 +92,14 @@
 <section>
 <h2>Length of aⁿbⁿ</h2>
 <p>Length of aⁿbⁿ means the number of letters of the word aⁿbⁿ. We write it as length(N).</p>
+<p>2N means 2 × N. A number and a letter written side by side are multiplied.</p>
 <p>The formula is length(N) = 2N.</p>
 <p><a href="/?ask=quiz%20me%20on%20length%20of%20a%E2%81%BFb%E2%81%BF">Practise length of aⁿbⁿ</a></p>
 </section>
 <section>
 <h2>The language aⁿbⁿ needs a pushdown automaton</h2>
 <p>Theorem: the language aⁿbⁿ needs a pushdown automaton.</p>
+<p>Here X is a language.</p>
 <p>X = aⁿbⁿ: n a's then n b's ⇒ machine(class(X)) = a pushdown automaton</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20language%20a%E2%81%BFb%E2%81%BF%20needs%20a%20pushdown%20automaton">Practise the language aⁿbⁿ needs a pushdown automaton</a></p>
@@ -149,8 +154,8 @@ Give T as the answer.</p>
 </section>
 <h2>Classes and exams with this topic</h2>
 <ul>
-<li><a href="/course/gate-cs-theory-of-computation/">GATE Computer Science Theory of computation</a></li>
 <li><a href="/course/ktu-btech-cse-theory-of-computation/">KTU B.Tech Computer Science and Engineering Formal languages and automata theory</a></li>
+<li><a href="/course/gate-cs-theory-of-computation/">GATE Computer Science Theory of computation</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

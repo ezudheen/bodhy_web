@@ -28,6 +28,7 @@
 <p>Every other set in the problem is a subset of U.</p>
 <p>Intersection means the set of the elements that are in both sets. We write it as Y ∩ Z.</p>
 <p>Here Y and Z are sets, and the result is a set.</p>
+<p>Membership means the relation between an element and a set to which it belongs. We write it as X ∈ Y.</p>
 <p>By definition, Y ∩ Z = {x ∈ U : x ∈ Y ∧ x ∈ Z}.</p>
 <p>{x ∈ S : P} is the set of the elements x of S for which P holds.</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
@@ -42,7 +43,6 @@
 <clipPath id="vf92362ff7b_in1"><path d="M290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
 <clipPath id="vf92362ff7b_out1"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
 </defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <rect class="f0" fill="none" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
 <rect class="uedge" fill="none" stroke="#4b5563" stroke-width="2" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
@@ -78,7 +78,6 @@
 <clipPath id="vf92362ff7b_in1"><path d="M290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
 <clipPath id="vf92362ff7b_out1"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
 </defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <rect class="f0" fill="none" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
 <rect class="uedge" fill="none" stroke="#4b5563" stroke-width="2" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
@@ -102,6 +101,7 @@
 <h2>Difference</h2>
 <p>Difference means the set of the elements of the first set that are not in the second. We write it as Y \ Z.</p>
 <p>By definition, Y \ Z = {x ∈ U : x ∈ Y ∧ x ∉ Z}.</p>
+<p>∉ means “is not an element of”.</p>
 <h3>A worked example</h3>
 <p>Let U = {1, 2, 3, 4}, Y = {2, 3, 4} and Z = {1, 2, 3}.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 454.0" width="680" height="454.0" role="img" aria-label="">
@@ -113,7 +113,6 @@
 <clipPath id="vf92362ff7b_in1"><path d="M290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
 <clipPath id="vf92362ff7b_out1"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
 </defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <rect class="f0" fill="none" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
 <rect class="uedge" fill="none" stroke="#4b5563" stroke-width="2" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
@@ -145,6 +144,7 @@
 <p>Empty set means the set with no elements. We write it as ∅.</p>
 <p>It is a set.</p>
 <p>By definition, ∅ = {x ∈ U : false}.</p>
+<p>∈ means the relation between an element and a set to which it belongs.</p>
 <p><a href="/?ask=quiz%20me%20on%20empty%20set">Practise empty set</a></p>
 </section>
 <section>
@@ -162,12 +162,12 @@
 <h2>Subset</h2>
 <p>Subset means the relation between two sets in which every element of the first is also in the second. We write it as Y ⊆ Z.</p>
 <p>By definition, Y ⊆ Z ⇔ ∀x ∈ U: x ∈ Y ⇒ x ∈ Z.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p><a href="/?ask=quiz%20me%20on%20subset">Practise subset</a></p>
 </section>
 <section>
 <h2>Membership</h2>
-<p>Membership means the relation between an element and a set to which it belongs. We write it as X ∈ Y.</p>
 <p>Here X is an element and Y is a set. The answer is true or false.</p>
 <p>The symbol ∈ means “is an element of”. x ∈ S says that x belongs to S, and x ∉ S says that it does not.</p>
 <p><a href="/?ask=quiz%20me%20on%20membership">Practise membership</a></p>
@@ -186,6 +186,7 @@
 <h2>An intersection is part of each set</h2>
 <p>One set is a subset of another when every element of the first is also an element of the second.</p>
 <p>Theorem: an intersection is part of each set.</p>
+<p>Here Y and Z are sets.</p>
 <p>Y ∩ Z ⊆ Y</p>
 <p><a href="/?ask=quiz%20me%20on%20an%20intersection%20is%20part%20of%20each%20set">Practise an intersection is part of each set</a></p>
 </section>
@@ -198,6 +199,7 @@
 <section>
 <h2>Intersection distributes over union</h2>
 <p>Theorem: intersection distributes over union.</p>
+<p>Here Y, Z and W are sets.</p>
 <p>Y ∩ (Z ∪ W) = (Y ∩ Z) ∪ (Y ∩ W)</p>
 <p><a href="/?ask=quiz%20me%20on%20intersection%20distributes%20over%20union">Practise intersection distributes over union</a></p>
 </section>
@@ -212,6 +214,7 @@
 <p>Two sets are disjoint when they have no element in common.</p>
 <p>The number of elements in the union of two disjoint sets is the sum of their cardinalities.</p>
 <p>Theorem: inclusion–exclusion.</p>
+<p>Here X and Y are sets.</p>
 <p>|X ∪ Y| = |X| + |Y| − |X ∩ Y|</p>
 <p><a href="/?ask=quiz%20me%20on%20inclusion%E2%80%93exclusion">Practise inclusion–exclusion</a></p>
 </section>
@@ -255,13 +258,13 @@
 <li><a href="/course/ib-grade-9/">IB (PYP, MYP, DP) Grade 9 (MYP 4)</a></li>
 <li><a href="/course/ib-grade-10/">IB (PYP, MYP, DP) Grade 10 (MYP 5)</a></li>
 <li><a href="/course/kerala-class-11/">Kerala State (SCERT) Plus One (Class 11)</a></li>
+<li><a href="/course/ktu-btech-cse-mathematics/">KTU B.Tech Computer Science and Engineering Mathematics for computing</a></li>
 <li><a href="/course/jee-main-class-11-portion/">JEE Main Class 11 portion</a></li>
 <li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
 <li><a href="/course/gate-cs-engineering-mathematics/">GATE Computer Science Engineering mathematics</a></li>
 <li><a href="/course/cat-quant/">CAT Quantitative Ability</a></li>
 <li><a href="/course/cat-dilr/">CAT Data Interpretation and Logical Reasoning</a></li>
 <li><a href="/course/placement-reasoning/">Campus placement (company tests) Logical reasoning</a></li>
-<li><a href="/course/ktu-btech-cse-mathematics/">KTU B.Tech Computer Science and Engineering Mathematics for computing</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

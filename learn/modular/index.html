@@ -27,6 +27,7 @@
 <p>To add or multiply modulo n, work as usual and then take the remainder on division by n.</p>
 <p>Taking remainders earlier does not change the result. It only drops multiples of n.</p>
 <p>Addition mod n means the remainder when the sum of X and Y is divided by n. We write it as X +ₙ Y.</p>
+<p>A small lowered number or letter is part of a name: x₁ and x₂ are the names of two different values.</p>
 <p>Here X and Y are whole numbers and n is a modulus, and the result is a whole number.</p>
 <p>The formula is X +ₙ Y = (X + Y) mod n.</p>
 <p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
@@ -35,7 +36,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="adding on a clock">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <ellipse class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="340.0" cy="230.0" rx="120.0" ry="120.0"/>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 119.6 L340.0 110.0"/>
@@ -60,13 +60,13 @@
 <section>
 <h2>Multiplication mod n</h2>
 <p>Multiplication mod n means the remainder when the product of X and Y is divided by n. We write it as X ×ₙ Y.</p>
+<p>XY means X × Y. Letters written side by side are multiplied.</p>
 <p>The formula is X ×ₙ Y = (XY) mod n.</p>
 <h3>A worked example</h3>
 <p>Let X = 2, Y = 2 and n = 3.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="multiplying on a clock">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <ellipse class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="340.0" cy="230.0" rx="120.0" ry="120.0"/>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 119.6 L340.0 110.0"/>
@@ -93,12 +93,12 @@
 <p>Congruence means the relation between two numbers that leave the same remainder on division by n. We write it as X ≡ Y (mod n).</p>
 <p>Here X and Y are whole numbers and n is a modulus. The answer is true or false.</p>
 <p>By definition, X ≡ Y (mod n) ⇔ X mod n = Y mod n.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <h3>A worked example</h3>
 <p>Let X = 6, Y = 0 and n = 5.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.0" width="680" height="412.0" role="img" aria-label="congruent numbers">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <ellipse class="s0" fill="none" stroke="#111827" stroke-width="2.5" cx="340.0" cy="230.0" rx="120.0" ry="120.0"/>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 119.6 L340.0 110.0"/>
@@ -126,6 +126,7 @@
 <section>
 <h2>a sum may be reduced before or after adding</h2>
 <p>Theorem: a sum may be reduced before or after adding.</p>
+<p>Here X and Y are whole numbers and n is a modulus.</p>
 <p>(X + Y) mod n = (X mod n + Y mod n) mod n</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20sum%20may%20be%20reduced%20before%20or%20after%20adding">Practise a sum may be reduced before or after adding</a></p>
 </section>
@@ -144,8 +145,8 @@
 </section>
 <h2>Classes and exams with this topic</h2>
 <ul>
-<li><a href="/course/cat-quant/">CAT Quantitative Ability</a></li>
 <li><a href="/course/nitc-btech-cse-discrete-structures-2/">NIT Calicut B.Tech CSE Semester 2 Discrete Structures II</a></li>
+<li><a href="/course/cat-quant/">CAT Quantitative Ability</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

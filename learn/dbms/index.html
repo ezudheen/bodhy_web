@@ -27,6 +27,7 @@
 <p>The cross product of two tables pairs every row of the first table with every row of the second.</p>
 <p>Number of rows of a cross product means the number of rows of the cross product of tables with R and S rows. We write it as product rows(R, S).</p>
 <p>Here R and S are numbers of rows, and the result is a number.</p>
+<p>RS means R × S. Letters written side by side are multiplied.</p>
 <p>The formula is product rows(R, S) = RS.</p>
 <h3>A worked example</h3>
 <p>Let R = 5 and S = 7.</p>
@@ -79,12 +80,14 @@
 <p>Implication between normal forms means whether every relation in normal form F is also in normal form G. We write it as implies(F, G).</p>
 <p>Here F and G are normal forms. The answer is true or false.</p>
 <p>By definition, implies(F, G) ⇔ level(F) ≥ level(G).</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p>≥ means “is greater than or equal to”.</p>
 <p><a href="/?ask=quiz%20me%20on%20implication%20between%20normal%20forms">Practise implication between normal forms</a></p>
 </section>
 <section>
 <h2>BCNF implies 3NF</h2>
 <p>Theorem: BCNF implies 3NF.</p>
+<p>Here F is a normal form.</p>
 <p>F = BCNF ⇒ implies(F, 3NF)</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p><a href="/?ask=quiz%20me%20on%20BCNF%20implies%203NF">Practise BCNF implies 3NF</a></p>
@@ -92,6 +95,7 @@
 <section>
 <h2>a join is within the cross product</h2>
 <p>Theorem: a join is within the cross product.</p>
+<p>Here R and S are numbers of rows.</p>
 <p>most join rows(R, S) ≤ product rows(R, S)</p>
 <p>≤ means “is less than or equal to”.</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20join%20is%20within%20the%20cross%20product">Practise a join is within the cross product</a></p>
@@ -99,6 +103,7 @@
 <section>
 <h2>Of any two of 1NF, 2NF, 3NF and BCNF, one implies the other</h2>
 <p>Theorem: of any two of 1NF, 2NF, 3NF and BCNF, one implies the other.</p>
+<p>Here F and G are normal forms.</p>
 <p>implies(F, G) ∨ implies(G, F)</p>
 <p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
 <p><a href="/?ask=quiz%20me%20on%20of%20any%20two%20of%201NF%2C%202NF%2C%203NF%20and%20BCNF%2C%20one%20implies%20the%20other">Practise of any two of 1NF, 2NF, 3NF and BCNF, one implies the other</a></p>
@@ -107,9 +112,9 @@
 <ul>
 <li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
 <li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
+<li><a href="/course/ktu-btech-cse-systems/">KTU B.Tech Computer Science and Engineering Computer systems and databases</a></li>
 <li><a href="/course/gate-cs-databases/">GATE Computer Science Databases</a></li>
 <li><a href="/course/placement-technical/">Campus placement (company tests) Technical: CS fundamentals</a></li>
-<li><a href="/course/ktu-btech-cse-systems/">KTU B.Tech Computer Science and Engineering Computer systems and databases</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

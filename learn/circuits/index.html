@@ -38,7 +38,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="372.0"/>
 <defs><marker id="fa-result" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="t4" fill="#9a3412" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M163.7 218.8 L163.7 300.3 L516.3 300.3 L516.3 229.8"/>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M516.3 194.6 L516.3 124.1 L406.1 124.1"/>
@@ -66,13 +65,13 @@
 <h2>Potential difference</h2>
 <p>Potential difference means the work for each unit of charge moved through the resistance r, when the current is i. We write it as V(i, r).</p>
 <p>Here i is a current in A and r is a resistance in Ω, and the result is a number in V.</p>
+<p>ir means i × r. Letters written side by side are multiplied.</p>
 <p>For a conductor that obeys Ohm's law, V(i, r) = ir.</p>
 <h3>A worked example</h3>
 <p>Let i = 5 and r = 7.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="the voltage across a resistor">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M190.7 257.3 L190.7 326.4 L489.3 326.4 L489.3 266.7"/>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M489.3 236.8 L489.3 177.1 L396.0 177.1"/>
@@ -113,7 +112,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 352.0" width="680" height="352.0" role="img" aria-label="two resistors in series">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="352.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M185.2 201.9 L185.2 273.5 L494.8 273.5 L494.8 118.7 L456.1 118.7"/>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M223.9 118.7 L185.2 118.7 L185.2 190.3"/>
@@ -146,6 +144,7 @@
 <p>Its unit is the watt, W. One watt is one joule in each second.</p>
 <p>Electric power means the electrical energy that a device uses in each second, with voltage v across it and current i through it. We write it as P(v, i).</p>
 <p>Here v is a potential difference in V and i is a current in A, and the result is a number in W.</p>
+<p>vi means v × i. Letters written side by side are multiplied.</p>
 <p>The formula is P(v, i) = vi.</p>
 <p><a href="/?ask=quiz%20me%20on%20electric%20power">Practise electric power</a></p>
 </section>
@@ -156,18 +155,22 @@
 <p>Electricity bills count energy in kilowatt hours. One kilowatt hour is often called one unit.</p>
 <p>Energy used in units means the electrical energy used in t hours at p watts, where 1 unit is 1 kilowatt hour. We write it as units(p, t).</p>
 <p>Here p is a power in W and t is a time in hours, and the result is a number in kWh.</p>
+<p>kWh is short for kilowatt hour, the energy that 1 kW uses in one hour.</p>
+<p>pt means p × t. Letters written side by side are multiplied.</p>
 <p>The formula is units(p, t) = pt / 1000.</p>
 <p><a href="/?ask=quiz%20me%20on%20energy%20used%20in%20units">Practise energy used in units</a></p>
 </section>
 <section>
 <h2>Parallel resistance is less than either resistance</h2>
 <p>Theorem: parallel resistance is less than either resistance.</p>
+<p>Here r₁ and r₂ are resistances in Ω.</p>
 <p>parallel(r₁, r₂) &lt; r₁</p>
 <p><a href="/?ask=quiz%20me%20on%20parallel%20resistance%20is%20less%20than%20either%20resistance">Practise parallel resistance is less than either resistance</a></p>
 </section>
 <section>
 <h2>Ohm's law both ways</h2>
 <p>Theorem: Ohm's law both ways.</p>
+<p>Here v is a potential difference in V and r is a resistance in Ω.</p>
 <p>I(v, r) × r = v</p>
 <p><a href="/?ask=quiz%20me%20on%20Ohm%27s%20law%20both%20ways">Practise Ohm's law both ways</a></p>
 </section>
@@ -190,12 +193,12 @@
 <li><a href="/course/cambridge-grade-11/">Cambridge (Primary, Lower Secondary, IGCSE, A Level) Grade 11 (AS Level)</a></li>
 <li><a href="/course/kerala-class-10/">Kerala State (SCERT) Class 10</a></li>
 <li><a href="/course/kerala-class-12/">Kerala State (SCERT) Plus Two (Class 12)</a></li>
-<li><a href="/course/jee-main-class-12-portion/">JEE Main Class 12 portion</a></li>
-<li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
-<li><a href="/course/neet-class-12-portion/">NEET (UG) Class 12 portion</a></li>
 <li><a href="/course/ktu-btech-ece-circuits-devices/">KTU B.Tech Electronics and Communication Engineering Circuits and devices</a></li>
 <li><a href="/course/ktu-btech-eee-circuits-machines/">KTU B.Tech Electrical and Electronics Engineering Circuits and machines</a></li>
 <li><a href="/course/ktu-btech-eee-power-control/">KTU B.Tech Electrical and Electronics Engineering Power and control</a></li>
+<li><a href="/course/jee-main-class-12-portion/">JEE Main Class 12 portion</a></li>
+<li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
+<li><a href="/course/neet-class-12-portion/">NEET (UG) Class 12 portion</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

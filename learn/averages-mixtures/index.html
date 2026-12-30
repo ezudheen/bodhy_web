@@ -28,13 +28,13 @@
 <p>The new average is the new total divided by the new number of members.</p>
 <p>New average means the average after a member of value X joins n members whose average is M. We write it as new average(n, M, X).</p>
 <p>Here n is a number of members and M and X are values of a member, and the result is a number.</p>
+<p>nM means n × M. Letters written side by side are multiplied.</p>
 <p>The formula is new average(n, M, X) = (nM + X) / (n + 1).</p>
 <h3>A worked example</h3>
 <p>Let n = 9, M = 36 and X = 46.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 266.0" width="680" height="266.0" role="img" aria-label="">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="266.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <text class="ink" fill="#111827" x="138.0" y="91.0" font-size="18" text-anchor="end">n</text><rect class="f6 swatch" fill="none" stroke="#1d4ed8" stroke-width="4" x="150.0" y="72.0" width="86.1" height="28" rx="3"/><text class="ink" fill="#111827" x="246.1" y="93.0" font-size="18">9</text>
 <text class="ink" fill="#111827" x="138.0" y="133.0" font-size="18" text-anchor="end">M</text><rect class="f7 swatch" fill="none" stroke="#b91c1c" stroke-width="4" x="150.0" y="114.0" width="344.3" height="28" rx="3"/><text class="ink" fill="#111827" x="504.3" y="135.0" font-size="18">36</text>
@@ -57,7 +57,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 308.0" width="680" height="308.0" role="img" aria-label="">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="308.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <text class="ink" fill="#111827" x="138.0" y="91.0" font-size="18" text-anchor="end">n</text><rect class="f6 swatch" fill="none" stroke="#1d4ed8" stroke-width="4" x="150.0" y="72.0" width="24.0" height="28" rx="3"/><text class="ink" fill="#111827" x="184.0" y="93.0" font-size="18">3</text>
 <text class="ink" fill="#111827" x="138.0" y="133.0" font-size="18" text-anchor="end">M</text><rect class="f7 swatch" fill="none" stroke="#b91c1c" stroke-width="4" x="150.0" y="114.0" width="336.0" height="28" rx="3"/><text class="ink" fill="#111827" x="496.0" y="135.0" font-size="18">42</text>
@@ -84,7 +83,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 292.0" width="680" height="292.0" role="img" aria-label="the rule of alligation">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="292.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" d="M137.5 125.0 L542.5 125.0"/>
 <text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="137.5" y="149.0" font-size="18.0" text-anchor="middle">10</text>
@@ -105,6 +103,7 @@
 <p>So two successive changes cannot simply be added.</p>
 <p>Net change of two changes means the single change that equals a change of X per cent followed by a change of Y per cent. We write it as net change(X, Y).</p>
 <p>Here X and Y are percentage changes, and the result is a number in %.</p>
+<p>XY means X × Y. Letters written side by side are multiplied.</p>
 <p>The formula is net change(X, Y) = X + Y + XY / 100.</p>
 <p><a href="/?ask=quiz%20me%20on%20net%20change%20of%20two%20changes">Practise net change of two changes</a></p>
 </section>
@@ -114,18 +113,21 @@
 <p>So the difference between two ages never changes, but one age as a multiple of the other does.</p>
 <p>Years until twice the age means the years after which a parent of F years is twice as old as a child of S years. We write it as years until twice(F, S).</p>
 <p>Here F and S are ages in years, and the result is a number in years.</p>
+<p>2S means 2 × S. A number and a letter written side by side are multiplied.</p>
 <p>The formula is years until twice(F, S) = F − 2S.</p>
 <p><a href="/?ask=quiz%20me%20on%20years%20until%20twice%20the%20age">Practise years until twice the age</a></p>
 </section>
 <section>
 <h2>The order of two changes does not matter</h2>
 <p>Theorem: the order of two changes does not matter.</p>
+<p>Here X and Y are percentage changes.</p>
 <p>net change(X, Y) = net change(Y, X)</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20order%20of%20two%20changes%20does%20not%20matter">Practise the order of two changes does not matter</a></p>
 </section>
 <section>
 <h2>a rise and a fall by the same percentage never make a gain</h2>
 <p>Theorem: a rise and a fall by the same percentage never make a gain.</p>
+<p>Here X is a percentage change.</p>
 <p>net change(X, 0 − X) ≤ 0</p>
 <p>≤ means “is less than or equal to”.</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20rise%20and%20a%20fall%20by%20the%20same%20percentage%20never%20make%20a%20gain">Practise a rise and a fall by the same percentage never make a gain</a></p>
@@ -133,6 +135,7 @@
 <section>
 <h2>a member at the average keeps the average</h2>
 <p>Theorem: a member at the average keeps the average.</p>
+<p>Here n is a number of members and M is a value of a member.</p>
 <p>new average(n, M, M) = M</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20member%20at%20the%20average%20keeps%20the%20average">Practise a member at the average keeps the average</a></p>
 </section>

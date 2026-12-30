@@ -39,7 +39,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 254.0" width="680" height="254.0" role="img" aria-label="a 3 × 3 determinant">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="254.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="274.0" y="68.0" width="44.0" height="34.0"/><text class="t4" fill="#9a3412" x="296.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">1</text><rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="318.0" y="68.0" width="44.0" height="34.0"/><text class="t4" fill="#9a3412" x="340.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">3</text><rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="362.0" y="68.0" width="44.0" height="34.0"/><text class="t4" fill="#9a3412" x="384.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">-1</text>
 <rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="274.0" y="102.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="296.0" y="125.0" font-size="17" text-anchor="middle">3</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="318.0" y="102.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="340.0" y="125.0" font-size="17" text-anchor="middle">-3</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="362.0" y="102.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="384.0" y="125.0" font-size="17" text-anchor="middle">3</text>
@@ -59,6 +58,7 @@
 <p>To find an unknown, replace the column of its coefficients by the right sides. The determinant of the new matrix is the number to be divided.</p>
 <p>Solution x by Cramer's rule means the x of two equations with coefficients Z, W and V, T and right sides R and f. We write it as x(Z, W, V, T, R, f).</p>
 <p>Here Z, W, V, T, R and f are entries, and the result is a number.</p>
+<p>RT means R × T. Letters written side by side are multiplied.</p>
 <p>For the equations Zx + Wy = R and Vx + Ty = f, x(Z, W, V, T, R, f) = (RT − Wf) / (ZT − WV).</p>
 <h3>A worked example</h3>
 <p>Let Z = −3, W = −3, V = −2, T = −3, R = −3 and f = 3.</p>
@@ -66,7 +66,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="380.0" x2="126.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="201.0" y1="380.0" x2="201.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="276.0" y1="380.0" x2="276.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="351.0" y1="380.0" x2="351.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="426.0" y1="380.0" x2="426.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="501.0" y1="380.0" x2="501.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="576.0" y1="380.0" x2="576.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="380.0" x2="576.0" y2="380.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="305.0" x2="576.0" y2="305.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="230.0" x2="576.0" y2="230.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="155.0" x2="576.0" y2="155.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="80.0" x2="576.0" y2="80.0"/>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="126.0" y1="155.0" x2="576.0" y2="155.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="201.0" y1="380.0" x2="201.0" y2="80.0" marker-end="url(#fa-ink)"/>
@@ -87,6 +86,7 @@
 <section>
 <h2>Solution y by Cramer's rule</h2>
 <p>Solution y by Cramer's rule means the y of two equations with coefficients Z, W and V, T and right sides R and f. We write it as y(Z, W, V, T, R, f).</p>
+<p>Zf means Z × f. Letters written side by side are multiplied.</p>
 <p>For the equations Zx + Wy = R and Vx + Ty = f, y(Z, W, V, T, R, f) = (Zf − RV) / (ZT − WV).</p>
 <h3>A worked example</h3>
 <p>Let Z = −3, W = −3, V = −2, T = −3, R = −3 and f = 3.</p>
@@ -94,7 +94,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="380.0" x2="126.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="201.0" y1="380.0" x2="201.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="276.0" y1="380.0" x2="276.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="351.0" y1="380.0" x2="351.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="426.0" y1="380.0" x2="426.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="501.0" y1="380.0" x2="501.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="576.0" y1="380.0" x2="576.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="380.0" x2="576.0" y2="380.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="305.0" x2="576.0" y2="305.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="230.0" x2="576.0" y2="230.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="155.0" x2="576.0" y2="155.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="126.0" y1="80.0" x2="576.0" y2="80.0"/>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="126.0" y1="155.0" x2="576.0" y2="155.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="201.0" y1="380.0" x2="201.0" y2="80.0" marker-end="url(#fa-ink)"/>
@@ -115,6 +114,8 @@
 <section>
 <h2>Cramer's x and y solve the first equation</h2>
 <p>Theorem: Cramer's x and y solve the first equation.</p>
+<p>Here Z, W, V, T, R and f are entries.</p>
+<p>ZT means Z × T. Letters written side by side are multiplied.</p>
 <p>ZT − WV ≠ 0 ⇒ Z × x(Z, W, V, T, R, f) + W × y(Z, W, V, T, R, f) = R</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p>≠ means “is not equal to”.</p>

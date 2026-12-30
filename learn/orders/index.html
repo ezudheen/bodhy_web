@@ -23,6 +23,7 @@
 <section>
 <h2>Total order</h2>
 <p>A partial order R says which elements come before others. The pair (x, y) in R means x ≤ y, or x is below y.</p>
+<p>≤ means “is less than or equal to”.</p>
 <p>Reflexive means that x ≤ x for every x. Transitive means that x ≤ y and y ≤ z give x ≤ z.</p>
 <p>Antisymmetric means that x ≤ y and y ≤ x hold together only when x = y.</p>
 <p>Two elements x and y are comparable when x ≤ y or y ≤ x.</p>
@@ -30,7 +31,9 @@
 <p>The numbers with their usual order form a total order.</p>
 <p>Total order means an order in which, of every two elements, one is below the other or they are equal. We write it as total(R).</p>
 <p>Here R is a partial order. The answer is true or false.</p>
+<p>Membership means the relation between an element and a set to which it belongs. We write it as X ∈ Y.</p>
 <p>By definition, total(R) ⇔ ∀x ∈ U: ∀y ∈ U: (x, y) ∈ R ∨ (y, x) ∈ R.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p>∀ means “for every”: ∀x ∈ S: P says that P holds for every element x of S.</p>
 <p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
 <p>(x, y) is an ordered pair: first x, then y. (x, y) and (y, x) are different pairs unless x = y.</p>
@@ -39,7 +42,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470.0" width="680" height="470.0" role="img" aria-label="">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="470.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <defs><marker id="garrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="ink" d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker></defs>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 291.0 Q340.0 265.5 340.0 242.0"/>
@@ -69,7 +71,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 493.0" width="680" height="493.0" role="img" aria-label="">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="493.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <defs><marker id="garrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="ink" d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker></defs>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 196.0 Q340.0 170.5 340.0 147.0"/>
@@ -100,7 +101,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 493.0" width="680" height="493.0" role="img" aria-label="">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="493.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <defs><marker id="garrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="ink" d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker></defs>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M340.0 196.0 Q340.0 170.5 340.0 147.0"/>
@@ -121,7 +121,9 @@
 <section>
 <h2>The least element is unique</h2>
 <p>Theorem: the least element is unique.</p>
+<p>Here R is a partial order.</p>
 <p>∀x ∈ U: ∀y ∈ U: min(R, x) ∧ min(R, y) ⇒ x = y</p>
+<p>∈ means the relation between an element and a set to which it belongs.</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20least%20element%20is%20unique">Practise the least element is unique</a></p>
 </section>

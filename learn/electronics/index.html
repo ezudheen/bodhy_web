@@ -32,13 +32,13 @@
 <p>AND gate means the gate whose output is 1 only when both inputs are 1. We write it as AND(X, Z).</p>
 <p>Here X and Z are inputs of a gate. The answer is true or false.</p>
 <p>By definition, AND(X, Z) ⇔ X ∧ Z.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
 <h3>A worked example</h3>
 <p>Let X = false and Z = false.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 312.0" width="680" height="312.0" role="img" aria-label="the AND gate">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="312.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M298.3 138.3 L240.0 138.3 L240.0 238.3 L298.3 238.3"/>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M298.3 238.3 A50.0 50.0 0 0 0 298.3 138.3"/>
@@ -65,7 +65,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 312.0" width="680" height="312.0" role="img" aria-label="the OR gate">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="312.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M240.0 138.3 L253.3 163.3 L256.7 188.3 L253.3 213.3 L240.0 238.3"/>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M240.0 138.3 L290.0 141.7 L327.5 156.7 L348.3 188.3"/>
@@ -90,13 +89,13 @@
 <p>NAND gate means the gate whose output is the opposite of AND, so it is 0 only when both inputs are 1. We write it as NAND(Z, W).</p>
 <p>Here Z and W are inputs of a gate. The answer is true or false.</p>
 <p>By definition, NAND(Z, W) ⇔ ¬(Z ∧ W).</p>
+<p>∧ means “and”.</p>
 <p>¬ means “not”: ¬X is true when X is false.</p>
 <h3>A worked example</h3>
 <p>Let Z = false and W = false.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 312.0" width="680" height="312.0" role="img" aria-label="the NAND gate">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="312.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M298.3 138.3 L240.0 138.3 L240.0 238.3 L298.3 238.3"/>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M298.3 238.3 A50.0 50.0 0 0 0 298.3 138.3"/>
@@ -118,6 +117,7 @@
 <h2>NOR gate</h2>
 <p>NOR gate means the gate whose output is the opposite of OR, so it is 1 only when both inputs are 0. We write it as NOR(Z, W).</p>
 <p>By definition, NOR(Z, W) ⇔ ¬(Z ∨ W).</p>
+<p>∨ means “or”: at least one of the two parts is true.</p>
 <p><a href="/?ask=quiz%20me%20on%20NOR%20gate">Practise NOR gate</a></p>
 </section>
 <section>
@@ -137,6 +137,8 @@
 <p>Each input cycle therefore gives two equal pulses at the output.</p>
 <p>Ripple frequency of a full-wave rectifier means how often the output of the rectifier repeats in each second, twice the input frequency. We write it as output frequency(f).</p>
 <p>Here f is an input frequency in Hz, and the result is a number in Hz.</p>
+<p>Hz is short for hertz: how many times something repeats in one second.</p>
+<p>2f means 2 × f. A number and a letter written side by side are multiplied.</p>
 <p>For a single-phase supply, output frequency(f) = 2f.</p>
 <p><a href="/?ask=quiz%20me%20on%20ripple%20frequency%20of%20a%20full-wave%20rectifier">Practise ripple frequency of a full-wave rectifier</a></p>
 </section>
@@ -148,12 +150,15 @@
 <p>The gain is nearly constant only while the transistor works as an amplifier.</p>
 <p>Current gain of a transistor means the ratio of the collector current to the base current while the transistor amplifies. We write it as β(ic, ib).</p>
 <p>Here ic is a collector current in mA and ib is a base current in μA, and the result is a number.</p>
+<p>mA is short for milliampere. 1000 mA make 1 A.</p>
+<p>μA is short for microampere, one millionth of an ampere.</p>
 <p>The formula is β(ic, ib) = 1000 × ic / ib.</p>
 <p><a href="/?ask=quiz%20me%20on%20current%20gain%20of%20a%20transistor">Practise current gain of a transistor</a></p>
 </section>
 <section>
 <h2>a NAND gate is an OR gate with inverted inputs</h2>
 <p>Theorem: a NAND gate is an OR gate with inverted inputs.</p>
+<p>Here Z and W are inputs of a gate.</p>
 <p>NAND(Z, W) ⇔ (¬Z ∨ ¬W)</p>
 <p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20NAND%20gate%20is%20an%20OR%20gate%20with%20inverted%20inputs">Practise a NAND gate is an OR gate with inverted inputs</a></p>
@@ -161,6 +166,7 @@
 <section>
 <h2>a NAND with joined inputs is a NOT</h2>
 <p>Theorem: a NAND with joined inputs is a NOT.</p>
+<p>Here Z is an input of a gate.</p>
 <p>NAND(Z, Z) ⇔ ¬Z</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20NAND%20with%20joined%20inputs%20is%20a%20NOT">Practise a NAND with joined inputs is a NOT</a></p>
 </section>
@@ -169,14 +175,14 @@
 <li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
 <li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
 <li><a href="/course/kerala-class-12/">Kerala State (SCERT) Plus Two (Class 12)</a></li>
-<li><a href="/course/jee-main-class-12-portion/">JEE Main Class 12 portion</a></li>
-<li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
-<li><a href="/course/neet-class-12-portion/">NEET (UG) Class 12 portion</a></li>
-<li><a href="/course/gate-cs-digital-logic/">GATE Computer Science Digital logic</a></li>
 <li><a href="/course/ktu-btech-cse-systems/">KTU B.Tech Computer Science and Engineering Computer systems and databases</a></li>
 <li><a href="/course/ktu-btech-ece-circuits-devices/">KTU B.Tech Electronics and Communication Engineering Circuits and devices</a></li>
 <li><a href="/course/ktu-btech-eee-electronics-digital/">KTU B.Tech Electrical and Electronics Engineering Electronics</a></li>
 <li><a href="/course/nitc-btech-cse-logic-design/">NIT Calicut B.Tech CSE Semester 2 Logic Design</a></li>
+<li><a href="/course/jee-main-class-12-portion/">JEE Main Class 12 portion</a></li>
+<li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
+<li><a href="/course/neet-class-12-portion/">NEET (UG) Class 12 portion</a></li>
+<li><a href="/course/gate-cs-digital-logic/">GATE Computer Science Digital logic</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

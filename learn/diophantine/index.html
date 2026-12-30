@@ -28,14 +28,15 @@
 <p>On the graph, each solution is a point of the line whose coordinates are both integers.</p>
 <p>Integer solution means a pair of integers X and Y that satisfies the equation. We write it as solves(Z, W, V, X, Y).</p>
 <p>Here Z and W are coefficients and V, X and Y are integers. The answer is true or false.</p>
+<p>ZX means Z × X. Letters written side by side are multiplied.</p>
 <p>By definition, solves(Z, W, V, X, Y) ⇔ ZX + WY = V.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <h3>A worked example</h3>
 <p>Let Z = 4, W = −1, V = −1, X = 2 and Y = 1.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 432.0" width="680" height="432.0" role="img" aria-label="integer points on a line">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="432.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="217.7" y1="400.0" x2="217.7" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="284.3" y1="400.0" x2="284.3" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="351.0" y1="400.0" x2="351.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="417.7" y1="400.0" x2="417.7" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="484.3" y1="400.0" x2="484.3" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="373.3" x2="511.0" y2="373.3"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="306.7" x2="511.0" y2="306.7"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="240.0" x2="511.0" y2="240.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="173.3" x2="511.0" y2="173.3"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="106.7" x2="511.0" y2="106.7"/>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="191.0" y1="240.0" x2="511.0" y2="240.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="351.0" y1="400.0" x2="351.0" y2="80.0" marker-end="url(#fa-ink)"/>
@@ -68,7 +69,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="432.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="217.7" y1="400.0" x2="217.7" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="284.3" y1="400.0" x2="284.3" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="351.0" y1="400.0" x2="351.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="417.7" y1="400.0" x2="417.7" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="484.3" y1="400.0" x2="484.3" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="373.3" x2="511.0" y2="373.3"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="306.7" x2="511.0" y2="306.7"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="240.0" x2="511.0" y2="240.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="173.3" x2="511.0" y2="173.3"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="106.7" x2="511.0" y2="106.7"/>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="191.0" y1="240.0" x2="511.0" y2="240.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="351.0" y1="400.0" x2="351.0" y2="80.0" marker-end="url(#fa-ink)"/>
@@ -86,6 +86,7 @@
 <section>
 <h2>a solution needs the greatest common divisor to divide V</h2>
 <p>Theorem: a solution needs the greatest common divisor to divide V.</p>
+<p>Here Z and W are coefficients and V, X and Y are integers.</p>
 <p>Z ≠ 0 ∧ W ≠ 0 ∧ solves(Z, W, V, X, Y) ⇒ solvable(Z, W, V)</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
@@ -96,7 +97,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="432.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="217.7" y1="400.0" x2="217.7" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="284.3" y1="400.0" x2="284.3" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="351.0" y1="400.0" x2="351.0" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="417.7" y1="400.0" x2="417.7" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="484.3" y1="400.0" x2="484.3" y2="80.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="373.3" x2="511.0" y2="373.3"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="306.7" x2="511.0" y2="306.7"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="240.0" x2="511.0" y2="240.0"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="173.3" x2="511.0" y2="173.3"/><line class="grid" fill="none" stroke="#d1d5db" stroke-width="1" x1="191.0" y1="106.7" x2="511.0" y2="106.7"/>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="191.0" y1="240.0" x2="511.0" y2="240.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="351.0" y1="400.0" x2="351.0" y2="80.0" marker-end="url(#fa-ink)"/>

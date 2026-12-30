@@ -30,13 +30,13 @@
 <p>The time for the whole job is 1 divided by this sum.</p>
 <p>Time working together means the time two workers take together, when one alone takes X days and the other Y days. We write it as together(X, Y).</p>
 <p>Here X and Y are times in days, and the result is a number in days.</p>
+<p>XY means X × Y. Letters written side by side are multiplied.</p>
 <p>The formula is together(X, Y) = XY / (X + Y).</p>
 <h3>A worked example</h3>
 <p>Let X = 6 and Y = 7.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 217.5" width="680" height="217.5" role="img" aria-label="two workers together">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="217.5"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" stroke-linejoin="round" d="M76.2 159.1 L603.8 159.1 L603.8 106.4 L76.2 106.4 Z"/>
 <path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M76.2 159.1 L164.1 159.1 L164.1 106.4 L76.2 106.4 Z"/>
@@ -65,7 +65,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 265.0" width="680" height="265.0" role="img" aria-label="a pipe filling and a leak emptying">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="265.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" stroke-linejoin="round" d="M76.2 159.1 L603.8 159.1 L603.8 106.4 L76.2 106.4 Z"/>
 <path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M76.2 159.1 L340.0 159.1 L340.0 106.4 L76.2 106.4 Z"/>
@@ -84,6 +83,7 @@
 <section>
 <h2>Together is faster than either alone</h2>
 <p>Theorem: together is faster than either alone.</p>
+<p>Here X and Y are times in days.</p>
 <p>together(X, Y) &lt; X ∧ together(X, Y) &lt; Y</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
 <h3>A worked example</h3>
@@ -91,7 +91,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 217.5" width="680" height="217.5" role="img" aria-label="two workers together">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="217.5"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" stroke-linejoin="round" d="M76.2 159.1 L603.8 159.1 L603.8 106.4 L76.2 106.4 Z"/>
 <path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M76.2 159.1 L164.1 159.1 L164.1 106.4 L76.2 106.4 Z"/>

@@ -32,6 +32,7 @@
 <h3>A worked example</h3>
 <p>Let X = bubble sort.</p>
 <p>running time(X) = O(n²).</p>
+<p>A small raised number tells how many times a number is multiplied by itself: 5² = 5 × 5 and 5³ = 5 × 5 × 5.</p>
 <p>That is the result for these values.</p>
 <p><a href="/?ask=quiz%20me%20on%20growth%20of%20an%20algorithm">Practise growth of an algorithm</a></p>
 </section>
@@ -40,6 +41,7 @@
 <p>To count the steps of nested loops, count how many times the innermost body runs.</p>
 <p>Steps of two nested loops means the times the inner body runs when a loop of N rounds holds a loop of M rounds. We write it as nested steps(N, M).</p>
 <p>Here N and M are loop bounds, and the result is a number.</p>
+<p>NM means N × M. Letters written side by side are multiplied.</p>
 <p>The formula is nested steps(N, M) = NM.</p>
 <h3>A worked example</h3>
 <p>Let N = 5 and M = 5.</p>
@@ -61,7 +63,9 @@
 <section>
 <h2>Steps of a halving loop</h2>
 <p>A loop that halves N each time makes about log₂ N rounds. This is why binary search is fast.</p>
+<p>The small lowered number after log is the base: log₂ 8 = 3, because 2³ = 8.</p>
 <p>The exact number of rounds is one more than the largest whole number K with 2^K ≤ N.</p>
+<p>≤ means “is less than or equal to”.</p>
 <p>Steps of a halving loop means the rounds of a loop that starts at N and halves it, rounding down, until it is 0, for N up to 60. We write it as rounds(N).</p>
 <p>Here N is an input size, and the result is a number.</p>
 <p>For N from 1 to 60, rounds(N) = (if N &lt; 2 then 0 else if N &lt; 4 then 1 else if N &lt; 8 then 2 else if N &lt; 16 then 3 else if N &lt; 32 then 4 else if N &lt; 64 then 5 else 6) + 1.</p>
@@ -82,24 +86,26 @@
 <section>
 <h2>Bound of n² by n³</h2>
 <p>Bound of n² by n³ means whether N² is at most N³ for the input size N. We write it as cube bound(N).</p>
+<p>A small raised number tells how many times a number is multiplied by itself: 5² = 5 × 5 and 5³ = 5 × 5 × 5.</p>
 <p>Here N is an input size. The answer is true or false.</p>
 <p>By definition, cube bound(N) ⇔ N² ≤ N³.</p>
-<p>≤ means “is less than or equal to”.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p><a href="/?ask=quiz%20me%20on%20bound%20of%20n%C2%B2%20by%20n%C2%B3">Practise bound of n² by n³</a></p>
 </section>
 <section>
 <h2>a triangular loop makes no more steps than two full nested loops</h2>
 <p>Theorem: a triangular loop makes no more steps than two full nested loops.</p>
+<p>Here N is a loop bound.</p>
 <p>triangular steps(N) ≤ nested steps(N, N)</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20triangular%20loop%20makes%20no%20more%20steps%20than%20two%20full%20nested%20loops">Practise a triangular loop makes no more steps than two full nested loops</a></p>
 </section>
 <h2>Classes and exams with this topic</h2>
 <ul>
+<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
+<li><a href="/course/nitc-btech-cse-program-design/">NIT Calicut B.Tech CSE Semester 2 Program Design</a></li>
 <li><a href="/course/gate-cs-algorithms/">GATE Computer Science Algorithms</a></li>
 <li><a href="/course/programming-dsa-algorithm-design/">Programming, algorithms and data structures Algorithm design and analysis</a></li>
 <li><a href="/course/placement-technical/">Campus placement (company tests) Technical: CS fundamentals</a></li>
-<li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
-<li><a href="/course/nitc-btech-cse-program-design/">NIT Calicut B.Tech CSE Semester 2 Program Design</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

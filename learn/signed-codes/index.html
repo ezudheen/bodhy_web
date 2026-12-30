@@ -27,9 +27,19 @@
 <p>So 4 bits can stand for every whole number from −8 to 7.</p>
 <p>Value in two's complement means the signed number that the four bits X, Y, Z and W stand for. We write it as signed value(X, Y, Z, W).</p>
 <p>Here X, Y, Z and W are bits, and the result is a number.</p>
+<p>4Y means 4 × Y. A number and a letter written side by side are multiplied.</p>
 <p>For 4 bits of two's complement, signed value(X, Y, Z, W) = −8 × X + 4Y + 2Z + W.</p>
 <h3>A worked example</h3>
 <p>Let X = 1, Y = 0, Z = 0 and W = 0.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 168.0" width="680" height="168.0" role="img" aria-label="the places of a two's complement word">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="168.0"/>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="184.0" y="68.0" width="74.0" height="34.0"/><text class="ink" fill="#111827" x="221.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">place</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="258.0" y="68.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="280.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">−8</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="302.0" y="68.0" width="40.0" height="34.0"/><text class="ink" fill="#111827" x="322.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">4</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="342.0" y="68.0" width="40.0" height="34.0"/><text class="ink" fill="#111827" x="362.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">2</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="382.0" y="68.0" width="40.0" height="34.0"/><text class="ink" fill="#111827" x="402.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">1</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="422.0" y="68.0" width="74.0" height="34.0"/><text class="ink" fill="#111827" x="459.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">value</text>
+<rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="184.0" y="102.0" width="74.0" height="34.0"/><text class="ink" fill="#111827" x="221.0" y="125.0" font-size="17" text-anchor="middle">bit</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="258.0" y="102.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="280.0" y="125.0" font-size="17" text-anchor="middle">1</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="302.0" y="102.0" width="40.0" height="34.0"/><text class="ink" fill="#111827" x="322.0" y="125.0" font-size="17" text-anchor="middle">0</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="342.0" y="102.0" width="40.0" height="34.0"/><text class="ink" fill="#111827" x="362.0" y="125.0" font-size="17" text-anchor="middle">0</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="382.0" y="102.0" width="40.0" height="34.0"/><text class="ink" fill="#111827" x="402.0" y="125.0" font-size="17" text-anchor="middle">0</text><rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="422.0" y="102.0" width="74.0" height="34.0"/><text class="t4" fill="#9a3412" x="459.0" y="125.0" font-size="17" text-anchor="middle" font-weight="700">?</text>
+</svg>
+</figure>
+<p>The picture shows the four places, worth −8, 4, 2 and 1, with the bits of the word in them.</p>
 <p>signed value(X, Y, Z, W) = −8.</p>
 <p>That is the result for these values.</p>
 <p><a href="/?ask=quiz%20me%20on%20value%20in%20two%27s%20complement">Practise value in two's complement</a></p>
@@ -53,6 +63,7 @@
 <p>Overflow of a sum means whether the sum of N and M is outside the range from −8 to 7. We write it as overflows(N, M).</p>
 <p>Here N and M are signed numbers. The answer is true or false.</p>
 <p>For 4 bits of two's complement, overflows(N, M) ⇔ N + M &gt; 7 ∨ N + M &lt; −8.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p>∨ means “or”: X ∨ Y is true when X is true, or Y is true, or both.</p>
 <h3>A worked example</h3>
 <p>Let N = −4 and M = −8.</p>
@@ -77,6 +88,7 @@
 <p>The excess-3 code adds 3 to the digit first, and then writes the sum in 4 bits.</p>
 <p>Valid word of BCD means whether the four bits X, Y, Z and W are the BCD code of a decimal digit. We write it as valid BCD(X, Y, Z, W).</p>
 <p>Here X, Y, Z and W are bits. The answer is true or false.</p>
+<p>8X means 8 × X. A number and a letter written side by side are multiplied.</p>
 <p>By definition, valid BCD(X, Y, Z, W) ⇔ 8X + 4Y + 2Z + W ≤ 9.</p>
 <p>≤ means “is less than or equal to”.</p>
 <p><a href="/?ask=quiz%20me%20on%20valid%20word%20of%20BCD">Practise valid word of BCD</a></p>
@@ -85,6 +97,7 @@
 <h2>Bits of a BCD number</h2>
 <p>Bits of a BCD number means the number of bits that BCD uses for a number of N decimal digits. We write it as BCD bits(N).</p>
 <p>Here N is a number of digits, and the result is a number.</p>
+<p>4N means 4 × N. A number and a letter written side by side are multiplied.</p>
 <p>The formula is BCD bits(N) = 4N.</p>
 <p><a href="/?ask=quiz%20me%20on%20bits%20of%20a%20BCD%20number">Practise bits of a BCD number</a></p>
 </section>
@@ -98,6 +111,7 @@
 <section>
 <h2>The words of a number and of its negative add up to 16</h2>
 <p>Theorem: the words of a number and of its negative add up to 16.</p>
+<p>Here N is a signed number.</p>
 <p>N ≠ 0 ∧ N &gt; −8 ⇒ unsigned reading(N) + unsigned reading(0 − N) = 16</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
@@ -107,6 +121,7 @@
 <section>
 <h2>Excess-3 turns the 9's complement into the exchange of 0 and 1</h2>
 <p>Theorem: excess-3 turns the 9's complement into the exchange of 0 and 1.</p>
+<p>Here D is a decimal digit.</p>
 <p>excess-3(9 − D) = 15 − excess-3(D)</p>
 <p><a href="/?ask=quiz%20me%20on%20excess-3%20turns%20the%209%27s%20complement%20into%20the%20exchange%20of%200%20and%201">Practise excess-3 turns the 9's complement into the exchange of 0 and 1</a></p>
 </section>

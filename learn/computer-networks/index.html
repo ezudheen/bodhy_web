@@ -76,6 +76,7 @@
 <h2>Transmission delay</h2>
 <p>The transmission delay is the time a sender needs to put all the bits of a packet on a link.</p>
 <p>It is the packet size divided by the bandwidth. One kilobit at 1 Mbps takes 1 ms.</p>
+<p>ms is short for millisecond, one thousandth of a second.</p>
 <p>Transmission delay means the time to put a packet of K kilobits on a link of M Mbps. We write it as transmission delay(K, M).</p>
 <p>Here K is a packet size in kilobits and M is a bandwidth in Mbps, and the result is a number in ms.</p>
 <p>The formula is transmission delay(K, M) = K / M.</p>
@@ -86,6 +87,7 @@
 <p>The propagation delay is the time a bit takes to travel from one end of a link to the other.</p>
 <p>It is the length of the link divided by the speed of the signal. It does not depend on the packet size.</p>
 <p>In optical fibre a signal travels at about 200 000 km/s, which is 200 km in each ms.</p>
+<p>km is short for kilometre. 1 km is 1000 m.</p>
 <p>Propagation delay means the time a signal takes to cross a link of D km at 200 000 km/s. We write it as propagation delay(D).</p>
 <p>Here D is a link length in km, and the result is a number in ms.</p>
 <p>For a signal speed of 200 000 km/s, propagation delay(D) = D / 200.</p>
@@ -94,6 +96,7 @@
 <section>
 <h2>One more prefix bit halves the addresses</h2>
 <p>Theorem: one more prefix bit halves the addresses.</p>
+<p>Here N is a prefix length.</p>
 <p>N &lt; 30 ⇒ addresses(N) = 2 × addresses(N + 1)</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p><a href="/?ask=quiz%20me%20on%20one%20more%20prefix%20bit%20halves%20the%20addresses">Practise one more prefix bit halves the addresses</a></p>
@@ -101,13 +104,14 @@
 <section>
 <h2>TCP sits above IP</h2>
 <p>Theorem: TCP sits above IP.</p>
+<p>Here P is a protocol.</p>
 <p>P = TCP ⇒ layer(P) &gt; layer(IP)</p>
 <p><a href="/?ask=quiz%20me%20on%20TCP%20sits%20above%20IP">Practise TCP sits above IP</a></p>
 </section>
 <h2>Classes and exams with this topic</h2>
 <ul>
-<li><a href="/course/placement-technical/">Campus placement (company tests) Technical: CS fundamentals</a></li>
 <li><a href="/course/ktu-btech-cse-systems/">KTU B.Tech Computer Science and Engineering Computer systems and databases</a></li>
+<li><a href="/course/placement-technical/">Campus placement (company tests) Technical: CS fundamentals</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

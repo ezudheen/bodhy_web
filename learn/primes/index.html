@@ -27,6 +27,7 @@
 <p>Divisibility means the relation between X and n that holds when n is a multiple of X. We write it as X ∣ n.</p>
 <p>Here X and n are positive whole numbers. The answer is true or false.</p>
 <p>By definition, X ∣ n ⇔ n mod X = 0.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
 <h3>A worked example</h3>
 <p>Let X = 3 and n = 17.</p>
@@ -34,7 +35,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="202.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="34.0" y1="138.0" x2="646.0" y2="138.0" marker-end="url(#fa-ink)" marker-start="url(#fa-ink)"/>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="34.0" y1="132.0" x2="34.0" y2="144.0"/><text class="muted" fill="#374151" x="34.0" y="164.0" font-size="15" text-anchor="middle">0</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="195.1" y1="132.0" x2="195.1" y2="144.0"/><text class="muted" fill="#374151" x="195.1" y="164.0" font-size="15" text-anchor="middle">5</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="356.1" y1="132.0" x2="356.1" y2="144.0"/><text class="muted" fill="#374151" x="356.1" y="164.0" font-size="15" text-anchor="middle">10</text><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="517.2" y1="132.0" x2="517.2" y2="144.0"/><text class="muted" fill="#374151" x="517.2" y="164.0" font-size="15" text-anchor="middle">15</text>
@@ -59,6 +59,8 @@
 <p>Prime number means a number greater than 1 whose only divisors are 1 and itself. We write it as prime(n).</p>
 <p>Here n is a positive whole number. The answer is true or false.</p>
 <p>By definition, prime(n) ⇔ n &gt; 1 ∧ (∀d ∈ {2…n − 1}: n mod d ≠ 0).</p>
+<p>∈ means “is an element of”.</p>
+<p>≠ means “is not equal to”.</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
 <p>∀ means “for every”: ∀x ∈ S: P says that P holds for every element x of S.</p>
 <p>{X…Y} is the set of the whole numbers from X to Y.</p>
@@ -68,7 +70,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 237.3" width="680" height="237.3" role="img" aria-label="n dots in a rectangle">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="237.3"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <circle class="t6" fill="#1d4ed8" cx="76.2" cy="96.5" r="5.0"/>
 <circle class="t6" fill="#1d4ed8" cx="109.2" cy="96.5" r="5.0"/>
@@ -124,7 +125,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 168.0" width="680" height="168.0" role="img" aria-label="common factors and multiples">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="168.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="88.0" y="68.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="110.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">X</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="132.0" y="68.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="154.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">Y</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="176.0" y="68.0" width="154.0" height="34.0"/><text class="ink" fill="#111827" x="253.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">divisors of X</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="330.0" y="68.0" width="154.0" height="34.0"/><text class="ink" fill="#111827" x="407.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">divisors of Y</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="484.0" y="68.0" width="54.0" height="34.0"/><text class="ink" fill="#111827" x="511.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">HCF</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="538.0" y="68.0" width="54.0" height="34.0"/><text class="ink" fill="#111827" x="565.0" y="91.0" font-size="17" text-anchor="middle" font-weight="700">LCM</text>
 <rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="88.0" y="102.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="110.0" y="125.0" font-size="17" text-anchor="middle">34</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="132.0" y="102.0" width="44.0" height="34.0"/><text class="ink" fill="#111827" x="154.0" y="125.0" font-size="17" text-anchor="middle">28</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="176.0" y="102.0" width="154.0" height="34.0"/><text class="ink" fill="#111827" x="253.0" y="125.0" font-size="17" text-anchor="middle">1 2 17 34</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="330.0" y="102.0" width="154.0" height="34.0"/><text class="ink" fill="#111827" x="407.0" y="125.0" font-size="17" text-anchor="middle">1 2 4 7 14 28</text><rect class="s4" fill="none" stroke="#c2410c" stroke-width="4" fill="none" x="484.0" y="102.0" width="54.0" height="34.0"/><text class="t4" fill="#9a3412" x="511.0" y="125.0" font-size="17" text-anchor="middle" font-weight="700">?</text><rect class="cell" stroke="#6b7280" stroke-width="1.5" fill="none" x="538.0" y="102.0" width="54.0" height="34.0"/><text class="ink" fill="#111827" x="565.0" y="125.0" font-size="17" text-anchor="middle">476</text>
@@ -162,6 +162,7 @@
 <section>
 <h2>a prime has exactly two divisors</h2>
 <p>Theorem: a prime has exactly two divisors.</p>
+<p>Here n is a positive whole number.</p>
 <p>prime(n) ⇒ τ(n) = 2</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20prime%20has%20exactly%20two%20divisors">Practise a prime has exactly two divisors</a></p>
@@ -170,12 +171,15 @@
 <h2>Gcd times lcm</h2>
 <p>Every whole number greater than 1 is a product of primes, and in only one way apart from their order.</p>
 <p>Theorem: gcd times lcm.</p>
+<p>Here X and Y are positive whole numbers.</p>
+<p>XY means X × Y. Letters written side by side are multiplied.</p>
 <p>gcd(X, Y) × lcm(X, Y) = XY</p>
 <p><a href="/?ask=quiz%20me%20on%20gcd%20times%20lcm">Practise gcd times lcm</a></p>
 </section>
 <section>
 <h2>Divisibility is transitive</h2>
 <p>Theorem: divisibility is transitive.</p>
+<p>Here Y, Z and W are positive whole numbers.</p>
 <p>Y ∣ Z ∧ Z ∣ W ⇒ Y ∣ W</p>
 <p><a href="/?ask=quiz%20me%20on%20divisibility%20is%20transitive">Practise divisibility is transitive</a></p>
 </section>
@@ -191,6 +195,7 @@
 <p>Division with remainder finds how many times X fits into n. This is the quotient.</p>
 <p>What is left over is the remainder. It is at least 0 and less than X.</p>
 <p>Axiom: division with remainder.</p>
+<p>Here n and X are positive whole numbers.</p>
 <p>n = idiv(n, X) × X + n mod X</p>
 <p>idiv(X, Y) is the whole number of times Y goes into X: X divided by Y, with the remainder dropped.</p>
 <p><a href="/?ask=quiz%20me%20on%20division%20with%20remainder">Practise division with remainder</a></p>

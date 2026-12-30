@@ -25,10 +25,13 @@
 <p>A predicate is a statement about a variable, such as x is below 5. It becomes true or false when x gets a value.</p>
 <p>The domain is the set of values that the variable can take.</p>
 <p>A statement that begins with ∀ is true when the predicate is true for every value in the domain. One false case makes it false.</p>
+<p>The symbol ∀x ∈ {1, …, N} (x &lt; K) means the statement that every x from 1 to N is below K.</p>
 <p>A statement that begins with ∃ is true when the predicate is true for at least one value in the domain.</p>
+<p>The symbol ∃x ∈ {1, …, N} (x ≥ K) means the statement that some x from 1 to N is at least K.</p>
 <p>To negate a quantified statement, change ∀ to ∃ or ∃ to ∀, and negate the predicate.</p>
 <p>If not every value has a property, then some value does not have it. If no value has it, then every value lacks it.</p>
 <p>Negation of a quantified statement means the statement equivalent to ¬S, with the negation moved inside the quantifier. We write it as negation(S).</p>
+<p>¬ means “not”.</p>
 <p>Here S is a quantified statement, and the result is a quantified statement.</p>
 <h3>A worked example</h3>
 <p>Let S = ∀x P(x).</p>
@@ -43,6 +46,7 @@
 <p>Every x is below K means whether ∀x ∈ {1, …, N} (x &lt; K) is true. We write it as ∀x ∈ {1, …, N} (x &lt; K).</p>
 <p>Here N is a domain size and K is a bound. The answer is true or false.</p>
 <p>For a variable x that takes the whole numbers from 1 to N, ∀x ∈ {1, …, N} (x &lt; K) ⇔ N &lt; K.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <h3>A worked example</h3>
 <p>Let N = 5 and K = 5.</p>
 <p>∀x ∈ {1, …, N} (x &lt; K) is false.</p>
@@ -88,6 +92,7 @@
 <section>
 <h2>Not every x is below K exactly when some x is at least K</h2>
 <p>Theorem: not every x is below K exactly when some x is at least K.</p>
+<p>Here N is a domain size and K is a bound.</p>
 <p>¬∀x ∈ {1, …, N} (x &lt; K) ⇔ ∃x ∈ {1, …, N} (x ≥ K)</p>
 <p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
 <p>¬ means “not”: ¬X is true when X is false.</p>
@@ -96,14 +101,15 @@
 <section>
 <h2>Negating twice gives the statement back</h2>
 <p>Theorem: negating twice gives the statement back.</p>
+<p>Here S is a quantified statement.</p>
 <p>negation(negation(S)) = S</p>
 <p><a href="/?ask=quiz%20me%20on%20negating%20twice%20gives%20the%20statement%20back">Practise negating twice gives the statement back</a></p>
 </section>
 <h2>Classes and exams with this topic</h2>
 <ul>
-<li><a href="/course/gate-cs-engineering-mathematics/">GATE Computer Science Engineering mathematics</a></li>
 <li><a href="/course/ktu-btech-cse-mathematics/">KTU B.Tech Computer Science and Engineering Mathematics for computing</a></li>
 <li><a href="/course/nitc-btech-cse-discrete-structures-2/">NIT Calicut B.Tech CSE Semester 2 Discrete Structures II</a></li>
+<li><a href="/course/gate-cs-engineering-mathematics/">GATE Computer Science Engineering mathematics</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

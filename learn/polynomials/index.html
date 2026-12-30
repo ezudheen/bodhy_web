@@ -29,6 +29,7 @@
 <p>Value of a polynomial means the number that the polynomial gives when its variable is replaced by X. We write it as Z(X).</p>
 <p>Here Z is a polynomial and X is an integer, and the result is an integer.</p>
 <p>For a polynomial with no power higher than the square, Z(X) = Z[0] + Z[1] × X + Z[2] × X².</p>
+<p>A small raised number tells how many times a number is multiplied by itself: 5² = 5 × 5 and 5³ = 5 × 5 × 5.</p>
 <p>D[i] is the part of D at position i, counting from 0.</p>
 <h3>A worked example</h3>
 <p>Let Z = (0, 3, −4) and X = 1.</p>
@@ -36,7 +37,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="230.0" x2="646.0" y2="230.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="351.0" y1="380.0" x2="351.0" y2="80.0" marker-end="url(#fa-ink)"/>
 <text class="muted" fill="#374151" x="56.0" y="250.0" font-size="14" text-anchor="middle">-3</text><text class="muted" fill="#374151" x="154.3" y="250.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="252.7" y="250.0" font-size="14" text-anchor="middle">-1</text><text class="muted" fill="#374151" x="449.3" y="250.0" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="547.7" y="250.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="343.0" y="368.3" font-size="14" text-anchor="end">-40</text><text class="muted" fill="#374151" x="343.0" y="301.7" font-size="14" text-anchor="end">-20</text><text class="muted" fill="#374151" x="343.0" y="168.3" font-size="14" text-anchor="end">20</text>
@@ -62,13 +62,13 @@
 <p>Root means a number at which the value of the polynomial is 0. We write it as root(Z, X).</p>
 <p>Here Z is a polynomial and X is an integer. The answer is true or false.</p>
 <p>By definition, root(Z, X) ⇔ Z(X) = 0.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <h3>A worked example</h3>
 <p>Let Z = (0, −1, −4) and X = 0.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412.3" width="680" height="412.3" role="img" aria-label="the graph of a polynomial">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="412.3"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="230.0" x2="646.0" y2="230.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="351.0" y1="380.0" x2="351.0" y2="80.0" marker-end="url(#fa-ink)"/>
 <text class="muted" fill="#374151" x="56.0" y="250.0" font-size="14" text-anchor="middle">-3</text><text class="muted" fill="#374151" x="154.3" y="250.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="252.7" y="250.0" font-size="14" text-anchor="middle">-1</text><text class="muted" fill="#374151" x="449.3" y="250.0" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="547.7" y="250.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="343.0" y="350.4" font-size="14" text-anchor="end">-30</text><text class="muted" fill="#374151" x="343.0" y="311.9" font-size="14" text-anchor="end">-20</text><text class="muted" fill="#374151" x="343.0" y="273.5" font-size="14" text-anchor="end">-10</text><text class="muted" fill="#374151" x="343.0" y="196.5" font-size="14" text-anchor="end">10</text><text class="muted" fill="#374151" x="343.0" y="158.1" font-size="14" text-anchor="end">20</text><text class="muted" fill="#374151" x="343.0" y="119.6" font-size="14" text-anchor="end">30</text>
@@ -93,6 +93,7 @@
 <p>Sum of polynomials means the polynomial whose coefficients are the sums of the matching coefficients. We write it as Z + W.</p>
 <p>Here Z and W are polynomials, and the result is a polynomial.</p>
 <p>The rule is Z + W = (Z[i] + W[i] for i ∈ positions(Z)).</p>
+<p>∈ means “is an element of”.</p>
 <p>(f for i ∈ S) is the tuple of the values of f, one for each i in S, in order.</p>
 <p>positions(D) is the set of positions of the values in the list D, counted from 0.</p>
 <h3>A worked example</h3>
@@ -101,7 +102,6 @@
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="412.0"/>
 <defs><marker id="fa-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path class="ink" fill="#111827" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="56.0" y1="230.0" x2="646.0" y2="230.0" marker-end="url(#fa-ink)"/><line class="axis" fill="none" stroke="#111827" stroke-width="2" x1="351.0" y1="380.0" x2="351.0" y2="80.0" marker-end="url(#fa-ink)"/>
 <text class="muted" fill="#374151" x="56.0" y="250.0" font-size="14" text-anchor="middle">-3</text><text class="muted" fill="#374151" x="154.3" y="250.0" font-size="14" text-anchor="middle">-2</text><text class="muted" fill="#374151" x="252.7" y="250.0" font-size="14" text-anchor="middle">-1</text><text class="muted" fill="#374151" x="449.3" y="250.0" font-size="14" text-anchor="middle">1</text><text class="muted" fill="#374151" x="547.7" y="250.0" font-size="14" text-anchor="middle">2</text><text class="muted" fill="#374151" x="343.0" y="320.2" font-size="14" text-anchor="end">-50</text><text class="muted" fill="#374151" x="343.0" y="149.8" font-size="14" text-anchor="end">50</text>
@@ -124,12 +124,14 @@
 <section>
 <h2>The value of a sum is the sum of the values</h2>
 <p>Theorem: the value of a sum is the sum of the values.</p>
+<p>Here Z and W are polynomials and X is an integer.</p>
 <p>(Z + W)(X) = Z(X) + W(X)</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20value%20of%20a%20sum%20is%20the%20sum%20of%20the%20values">Practise the value of a sum is the sum of the values</a></p>
 </section>
 <section>
 <h2>The value at 0 is the constant term</h2>
 <p>Theorem: the value at 0 is the constant term.</p>
+<p>Here Z is a polynomial.</p>
 <p>Z(0) = Z[0]</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20value%20at%200%20is%20the%20constant%20term">Practise the value at 0 is the constant term</a></p>
 </section>

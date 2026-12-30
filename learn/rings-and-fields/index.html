@@ -29,6 +29,7 @@
 <p>Unit modulo N means whether X has an inverse for the multiplication modulo N. We write it as unit(X, N).</p>
 <p>Here X is an element of a ring and N is a modulus of a ring. The answer is true or false.</p>
 <p>By definition, unit(X, N) ⇔ gcd(X, N) = 1.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p>gcd(X, Y) is the greatest common divisor of X and Y: the largest whole number that divides both.</p>
 <h3>A worked example</h3>
 <p>Let X = 6 and N = 8.</p>
@@ -56,6 +57,7 @@
 <p>Number of units modulo N means how many elements of the ring of remainders modulo N are units. We write it as units(N).</p>
 <p>Here N is a modulus of a ring, and the result is a number.</p>
 <p>The formula is units(N) = |{k ∈ {1…N} : gcd(k, N) = 1}|.</p>
+<p>∈ means “is an element of”.</p>
 <p>|{x ∈ S : P}| is the number of elements x of S for which P holds.</p>
 <p>{X…Y} is the set of the whole numbers from X to Y.</p>
 <h3>A worked example</h3>
@@ -79,6 +81,7 @@
 <h2>Idempotent element</h2>
 <p>Idempotent element means whether X times X equals X modulo N. We write it as idempotent(X, N).</p>
 <p>By definition, idempotent(X, N) ⇔ X² mod N = X mod N.</p>
+<p>A small raised number tells how many times a number is multiplied by itself: 5² = 5 × 5 and 5³ = 5 × 5 × 5.</p>
 <p><a href="/?ask=quiz%20me%20on%20idempotent%20element">Practise idempotent element</a></p>
 </section>
 <section>
@@ -113,6 +116,7 @@
 <section>
 <h2>An element that is not 0 is a unit or a zero divisor</h2>
 <p>Theorem: an element that is not 0 is a unit or a zero divisor.</p>
+<p>Here X is an element of a ring and N is a modulus of a ring.</p>
 <p>X &gt; 0 ∧ X &lt; N ⇒ unit(X, N) ⇔ ¬zero divisor(X, N)</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p>⇔ means “exactly when” (if and only if): X ⇔ Y is true when X and Y are both true or both false. In a definition it says that the two sides mean the same.</p>
@@ -128,6 +132,7 @@
 <section>
 <h2>The units of a field are all its elements except 0</h2>
 <p>Theorem: the units of a field are all its elements except 0.</p>
+<p>Here N is a modulus of a ring.</p>
 <p>field(N) ⇔ units(N) = N − 1</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20units%20of%20a%20field%20are%20all%20its%20elements%20except%200">Practise the units of a field are all its elements except 0</a></p>
 </section>

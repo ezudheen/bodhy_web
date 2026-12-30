@@ -33,7 +33,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="a stack after pushes and pops">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="392.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s0" fill="none" stroke="#111827" stroke-width="2.5" d="M298.8 96.5 L298.8 327.1 L381.2 327.1 L381.2 96.5"/>
 <path fill="#1d4ed8" fill-opacity="0.16" stroke="none" d="M302.9 327.1 L377.1 327.1 L377.1 308.5 L302.9 308.5 Z"/>
@@ -66,13 +65,13 @@
 <p>So the address of any element is found by one multiplication and one addition.</p>
 <p>Address of an array element means the base address plus the index times the size of one element. We write it as address(X, i, Y).</p>
 <p>Here X is a base address, i is an index and Y is an element size in bytes, and the result is a number.</p>
+<p>iY means i × Y. Letters written side by side are multiplied.</p>
 <p>The formula is address(X, i, Y) = X + iY.</p>
 <h3>A worked example</h3>
 <p>Let X = 500, i = 6 and Y = 8.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 282.0" width="680" height="282.0" role="img" aria-label="an array in memory">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="282.0"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M95.0 170.0 L145.0 170.0 L145.0 120.0 L95.0 120.0 Z"/>
 <path class="s3" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-linejoin="round" d="M145.0 170.0 L195.0 170.0 L195.0 120.0 L145.0 120.0 Z"/>
@@ -119,7 +118,6 @@
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 381.3" width="680" height="381.3" role="img" aria-label="a perfect binary tree">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
 <rect class="bg" fill="none" x="0" y="0" width="680" height="381.3"/>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="340.0" cy="98.6" r="9.0"/><text class="ink" fill="#111827" x="340.0" y="104.6" font-size="17" text-anchor="middle">·</text>
 <circle class="s0" fill="none" stroke="#111827" stroke-width="2.5" fill="#ffffff" cx="199.3" cy="147.8" r="9.0"/><text class="ink" fill="#111827" x="199.3" y="153.8" font-size="17" text-anchor="middle">·</text>
@@ -199,6 +197,7 @@
 <section>
 <h2>a perfect binary tree has one node fewer than twice its leaves</h2>
 <p>Theorem: a perfect binary tree has one node fewer than twice its leaves.</p>
+<p>Here X is a tree height.</p>
 <p>nodes(X) = 2 × leaves(X) − 1</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20perfect%20binary%20tree%20has%20one%20node%20fewer%20than%20twice%20its%20leaves">Practise a perfect binary tree has one node fewer than twice its leaves</a></p>
 </section>
@@ -545,10 +544,10 @@ Set Rear to null.</p>
 <li><a href="/course/cbse-class-12/">CBSE Class 12</a></li>
 <li><a href="/course/icse-class-11/">ICSE / ISC Class 11 (ISC)</a></li>
 <li><a href="/course/icse-class-12/">ICSE / ISC Class 12 (ISC)</a></li>
-<li><a href="/course/gate-cs-programming-data-structures/">GATE Computer Science Programming and data structures</a></li>
-<li><a href="/course/programming-dsa-data-structures/">Programming, algorithms and data structures Data structures</a></li>
 <li><a href="/course/ktu-btech-cse-data-structures-algorithms/">KTU B.Tech Computer Science and Engineering Data structures and algorithms</a></li>
 <li><a href="/course/nitc-btech-cse-program-design/">NIT Calicut B.Tech CSE Semester 2 Program Design</a></li>
+<li><a href="/course/gate-cs-programming-data-structures/">GATE Computer Science Programming and data structures</a></li>
+<li><a href="/course/programming-dsa-data-structures/">Programming, algorithms and data structures Data structures</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

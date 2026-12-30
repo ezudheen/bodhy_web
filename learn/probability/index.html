@@ -34,11 +34,13 @@
 <p>This shortcut fails when the outcomes are not equally likely, as with a biased coin.</p>
 <p>Probability means the sum of the weights of the outcomes in E, where all outcomes together weigh 1. We write it as P(E).</p>
 <p>Here E is an event, and the result is a probability.</p>
+<p>Membership means the relation between an element and a set to which it belongs. We write it as X ∈ Y.</p>
 <p>The formula is P(E) = Σ_{r ∈ Ω} if r ∈ E then w(r) else 0.</p>
 <p>Σ means “add up”: Σ_{x ∈ S} f adds the value of f for every element x of S.</p>
 <p>if P then X else Y gives X when P is true, and Y when it is false.</p>
 <p>w(r) is the weight of the region r: its share of the probability.</p>
 <h3>A worked example</h3>
+<p>Ω is the sample space: all the outcomes that can happen.</p>
 <p>Let Ω = {1, 2, 3, 4, 5, 6} and E = {5, 6}.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 523.0" width="680" height="523.0" role="img" aria-label="">
 <style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
@@ -47,7 +49,6 @@
 <clipPath id="vdf201fed7d_in0"><path d="M215.0 243.0a125.0 125.0 0 1 0 250.0 0a125.0 125.0 0 1 0 -250.0 0Z"/></clipPath>
 <clipPath id="vdf201fed7d_out0"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM215.0 243.0a125.0 125.0 0 1 0 250.0 0a125.0 125.0 0 1 0 -250.0 0Z"/></clipPath>
 </defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <rect class="f0" fill="none" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
 <rect class="uedge" fill="none" stroke="#4b5563" stroke-width="2" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
@@ -78,6 +79,7 @@
 <p>It has no value when the probability of Y is 0.</p>
 <p>Conditional probability means the probability of X when Y is known to happen, defined when Y has a probability above 0. We write it as P(X | Y).</p>
 <p>Here X and Y are events, and the result is a probability.</p>
+<p>Intersection means the set of the elements that are in both sets. We write it as Y ∩ Z.</p>
 <p>The formula is P(X | Y) = P(X ∩ Y) / P(Y).</p>
 <h3>A worked example</h3>
 <p>Let Ω = {1, 2, 3, 4, 5, 6}, X = {5, 6} and Y = {2, 5}.</p>
@@ -90,7 +92,6 @@
 <clipPath id="vf92362ff7b_in1"><path d="M290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
 <clipPath id="vf92362ff7b_out1"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
 </defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <rect class="f0" fill="none" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
 <rect class="uedge" fill="none" stroke="#4b5563" stroke-width="2" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
@@ -118,6 +119,7 @@
 <rect class="s2" fill="none" stroke="#b45309" stroke-width="3.5" x="20" y="675.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="691.0" font-size="17">the condition Y (the outcomes we count among)</text>
 </svg>
 </figure>
+<p>Ω is the sample space: all the outcomes that can happen.</p>
 <p>The circles are the sets X and Y. The box is the universe Ω, and each element is written inside the circles of the sets it belongs to. Each bar's length is the value under it, and the bars are drawn to the same scale. The key under the picture names each colour.</p>
 <p>P(X | Y) = 1/2.</p>
 <p>That is the result for these values.</p>
@@ -130,7 +132,9 @@
 <p>When every outcome has a weight above 0, this is ordinary equality of sets.</p>
 <p>Almost-sure equality means whether X and Y differ only by an event of probability 0. We write it as X = Y.</p>
 <p>Here X and Y are events. The answer is true or false.</p>
+<p>Difference means the set of the elements of the first set that are not in the second. We write it as Y \ Z.</p>
 <p>By definition, X = Y ⇔ P(X \ Y ∪ (Y \ X)) = 0.</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <h3>A worked example</h3>
 <p>Let Ω = {1, 2, 3, 4, 5, 6}, X = {5, 6} and Y = {2, 5}.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 587.0" width="680" height="587.0" role="img" aria-label="">
@@ -142,7 +146,6 @@
 <clipPath id="vf92362ff7b_in1"><path d="M290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
 <clipPath id="vf92362ff7b_out1"><path clip-rule="evenodd" d="M20.0 58.0H660.0V418.0H20.0ZM290.0 243.0a128.0 128.0 0 1 0 256.0 0a128.0 128.0 0 1 0 -256.0 0Z"/></clipPath>
 </defs>
-<text class="ink" fill="#111827" x="20" y="34" font-size="22" font-weight="600"></text>
 <text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
 <rect class="f0" fill="none" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
 <rect class="uedge" fill="none" stroke="#4b5563" stroke-width="2" x="20" y="58.0" width="640.0" height="360.0" rx="6"/>
@@ -162,6 +165,7 @@
 <rect class="f1 swatch" fill="none" stroke="#7c3aed" stroke-width="4" x="20" y="543.0" width="20" height="20" rx="3"/><text class="ink" fill="#111827" x="50" y="559.0" font-size="17">the event</text>
 </svg>
 </figure>
+<p>Ω is the sample space: all the outcomes that can happen.</p>
 <p>The circles are the sets X and Y. The box is the universe Ω, and each element is written inside the circles of the sets it belongs to. Each bar's length is the value under it, and the bars are drawn to the same scale. The key under the picture names each colour.</p>
 <p>X = Y is false.</p>
 <p>That is the result for these values.</p>
@@ -176,6 +180,7 @@
 <section>
 <h2>The intersection bound</h2>
 <p>Theorem: the intersection bound.</p>
+<p>Here X and Y are events.</p>
 <p>P(X ∩ Y) ≤ P(Y)</p>
 <p>≤ means “is less than or equal to”.</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20intersection%20bound">Practise the intersection bound</a></p>
@@ -184,12 +189,14 @@
 <h2>Monotonicity</h2>
 <p>Theorem: monotonicity.</p>
 <p>X ⊆ Y ⇒ P(X) ≤ P(Y)</p>
+<p>⊆ means the relation between two sets in which every element of the first is also in the second.</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p><a href="/?ask=quiz%20me%20on%20monotonicity">Practise monotonicity</a></p>
 </section>
 <section>
 <h2>The upper bound</h2>
 <p>Theorem: the upper bound.</p>
+<p>Here X is an event.</p>
 <p>P(X) ≤ 1</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20upper%20bound">Practise the upper bound</a></p>
 </section>
@@ -198,12 +205,14 @@
 <p>Two events are disjoint when they have no outcome in common.</p>
 <p>They are also called mutually exclusive, because they cannot both happen.</p>
 <p>Theorem: the complement rule.</p>
+<p>Complement means the set of the elements of U that are not in the given set. We write it as Yᶜ.</p>
 <p>P(Xᶜ) = 1 − P(X)</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20complement%20rule">Practise the complement rule</a></p>
 </section>
 <section>
 <h2>The addition rule</h2>
 <p>Theorem: the addition rule.</p>
+<p>Union means the set of the elements that are in the first set, in the second set, or in both. We write it as Y ∪ Z.</p>
 <p>P(X ∪ Y) = P(X) + P(Y) − P(X ∩ Y)</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20addition%20rule">Practise the addition rule</a></p>
 </section>
@@ -234,6 +243,7 @@
 <h2>Non-negativity</h2>
 <p>Axiom: non-negativity.</p>
 <p>∀r ∈ Ω: w(r) ≥ 0</p>
+<p>∈ means the relation between an element and a set to which it belongs.</p>
 <p>∀ means “for every”: ∀x ∈ S: P says that P holds for every element x of S.</p>
 <p><a href="/?ask=quiz%20me%20on%20non-negativity">Practise non-negativity</a></p>
 </section>
@@ -246,7 +256,9 @@
 <section>
 <h2>Finite additivity</h2>
 <p>Axiom: finite additivity.</p>
+<p>Here E and F are events.</p>
 <p>E ∩ F = ∅ ⇒ P(E ∪ F) = P(E) + P(F)</p>
+<p>∅ is the empty set. It has no elements.</p>
 <p><a href="/?ask=quiz%20me%20on%20finite%20additivity">Practise finite additivity</a></p>
 </section>
 <h2>Classes and exams with this topic</h2>
@@ -281,16 +293,16 @@
 <li><a href="/course/kerala-class-10/">Kerala State (SCERT) Class 10</a></li>
 <li><a href="/course/kerala-class-11/">Kerala State (SCERT) Plus One (Class 11)</a></li>
 <li><a href="/course/kerala-class-12/">Kerala State (SCERT) Plus Two (Class 12)</a></li>
+<li><a href="/course/ktu-btech-cse-mathematics/">KTU B.Tech Computer Science and Engineering Mathematics for computing</a></li>
+<li><a href="/course/ktu-btech-ece-mathematics/">KTU B.Tech Electronics and Communication Engineering Mathematics</a></li>
+<li><a href="/course/ktu-btech-eee-mathematics/">KTU B.Tech Electrical and Electronics Engineering Mathematics</a></li>
+<li><a href="/course/nitc-btech-cse-discrete-structures-2/">NIT Calicut B.Tech CSE Semester 2 Discrete Structures II</a></li>
 <li><a href="/course/jee-main-class-11-portion/">JEE Main Class 11 portion</a></li>
 <li><a href="/course/jee-main-class-12-portion/">JEE Main Class 12 portion</a></li>
 <li><a href="/course/jee-main-full-syllabus/">JEE Main Full syllabus (revision)</a></li>
 <li><a href="/course/gate-cs-engineering-mathematics/">GATE Computer Science Engineering mathematics</a></li>
 <li><a href="/course/cat-quant/">CAT Quantitative Ability</a></li>
 <li><a href="/course/sat-math/">SAT (Math) Math</a></li>
-<li><a href="/course/ktu-btech-cse-mathematics/">KTU B.Tech Computer Science and Engineering Mathematics for computing</a></li>
-<li><a href="/course/ktu-btech-ece-mathematics/">KTU B.Tech Electronics and Communication Engineering Mathematics</a></li>
-<li><a href="/course/ktu-btech-eee-mathematics/">KTU B.Tech Electrical and Electronics Engineering Mathematics</a></li>
-<li><a href="/course/nitc-btech-cse-discrete-structures-2/">NIT Calicut B.Tech CSE Semester 2 Discrete Structures II</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

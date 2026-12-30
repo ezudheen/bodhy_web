@@ -32,6 +32,7 @@
 <p>The first process does not wait. The second waits for the burst of the first. The third waits for the first two bursts.</p>
 <p>Average waiting time under FCFS means the average waiting time when processes with bursts X, Y and Z all arrive at time 0 and run in that order. We write it as FCFS wait(X, Y, Z).</p>
 <p>Here X, Y and Z are burst times in ms, and the result is a number in ms.</p>
+<p>ms is short for millisecond, one thousandth of a second.</p>
 <p>For three processes that arrive at the same time, FCFS wait(X, Y, Z) = (X + X + Y) / 3.</p>
 <h3>A worked example</h3>
 <p>Let X = 5, Y = 7 and Z = 8.</p>
@@ -68,6 +69,7 @@
 <p>Paging divides the logical address space of a process into blocks of equal size, called pages.</p>
 <p>A logical address has two parts. The page number names the page, and the offset gives the place inside that page.</p>
 <p>Each byte has its own address, so a page of 2ᴾ bytes needs P offset bits.</p>
+<p>A small raised number tells how many times a number is multiplied by itself: 5² = 5 × 5 and 5³ = 5 × 5 × 5.</p>
 <p>Number of pages means the number of pages in a logical address space of 2ᴸ bytes with pages of 2ᴾ bytes. We write it as pages(L, P).</p>
 <p>Here L is an address space exponent and P is a page size exponent, and the result is a number.</p>
 <p>The formula is pages(L, P) = 2^(L − P).</p>
@@ -102,6 +104,7 @@
 <section>
 <h2>For jobs that arrive together, shortest job first never has a longer average wait than first come first served</h2>
 <p>Theorem: for jobs that arrive together, shortest job first never has a longer average wait than first come first served.</p>
+<p>Here X, Y and Z are burst times in ms.</p>
 <p>SJF wait(X, Y, Z) ≤ FCFS wait(X, Y, Z)</p>
 <p>≤ means “is less than or equal to”.</p>
 <p><a href="/?ask=quiz%20me%20on%20for%20jobs%20that%20arrive%20together%2C%20shortest%20job%20first%20never%20has%20a%20longer%20average%20wait%20than%20first%20come%20first%20served">Practise for jobs that arrive together, shortest job first never has a longer average wait than first come first served</a></p>
@@ -115,6 +118,7 @@
 <section>
 <h2>a quantum at least as long as the burst gives one turn</h2>
 <p>Theorem: a quantum at least as long as the burst gives one turn.</p>
+<p>Here X is a burst time in ms and Q is a time quantum in ms.</p>
 <p>Q ≥ X ⇒ RR turns(X, Q) = 1</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p>≥ means “is greater than or equal to”.</p>
@@ -122,8 +126,8 @@
 </section>
 <h2>Classes and exams with this topic</h2>
 <ul>
-<li><a href="/course/placement-technical/">Campus placement (company tests) Technical: CS fundamentals</a></li>
 <li><a href="/course/ktu-btech-cse-systems/">KTU B.Tech Computer Science and Engineering Computer systems and databases</a></li>
+<li><a href="/course/placement-technical/">Campus placement (company tests) Technical: CS fundamentals</a></li>
 </ul>
 </main>
 <footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>

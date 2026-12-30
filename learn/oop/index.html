@@ -31,6 +31,7 @@
 <p>Visibility of a member means whether a member with modifier M can be used from place P. We write it as visible(M, P).</p>
 <p>Here M is an access modifier and P is a place. The answer is true or false.</p>
 <p>For Java, visible(M, P) ⇔ openness of a modifier(M) ≥ openness needed(P).</p>
+<p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <p>≥ means “is greater than or equal to”.</p>
 <h3>A worked example</h3>
 <p>Let M = private and P = the same class.</p>
@@ -56,6 +57,7 @@
 <section>
 <h2>a public member is visible from every place</h2>
 <p>Theorem: a public member is visible from every place.</p>
+<p>Here P is a place.</p>
 <p>visible(public, P)</p>
 <h3>A worked example</h3>
 <p>Let P = the same class.</p>
