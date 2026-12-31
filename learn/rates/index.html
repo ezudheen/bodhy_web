@@ -30,8 +30,7 @@
 <p>The time for the whole job is 1 divided by this sum.</p>
 <p>Time working together means the time two workers take together, when one alone takes X days and the other Y days. We write it as together(X, Y).</p>
 <p>Here X and Y are times in days, and the result is a number in days.</p>
-<p>XY means X × Y. Letters written side by side are multiplied.</p>
-<p>The formula is together(X, Y) = XY / (X + Y).</p>
+<p>The formula is together(X, Y) = X × Y / (X + Y).</p>
 <h3>A worked example</h3>
 <p>Let X = 6 and Y = 7.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 217.5" width="680" height="217.5" role="img" aria-label="two workers together">
@@ -59,7 +58,7 @@
 <p>So the part emptied each day is subtracted from the part filled each day.</p>
 <p>The tank fills only when the leak is slower than the pipe, so Y must be greater than X.</p>
 <p>Time to fill with a leak means the time to fill a tank with a pipe that fills it in X days and a leak that empties it in Y days. We write it as time to fill(X, Y).</p>
-<p>The formula is time to fill(X, Y) = XY / (Y − X).</p>
+<p>The formula is time to fill(X, Y) = X × Y / (Y − X).</p>
 <h3>A worked example</h3>
 <p>Let X = 2 and Y = 3.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 265.0" width="680" height="265.0" role="img" aria-label="a pipe filling and a leak emptying">
@@ -104,7 +103,8 @@
 </figure>
 <p>The picture shows a job done by two workers together, a day at a time. The shape is the whole job. One shaded area is what the first worker does in a day. Another shaded area is what the second worker does in a day. X is a time in days. Y is a time in days. T is the time working together.</p>
 <p>together(X, Y) &lt; X ∧ together(X, Y) &lt; Y is true.</p>
-<p>So together(X, Y) &lt; X ∧ together(X, Y) &lt; Y. This holds in every example.</p>
+<p>The example agrees with together(X, Y) &lt; X ∧ together(X, Y) &lt; Y. One example is not a proof. The reason is this: the time is X · Y / (X + Y), and both Y / (X + Y) and X / (X + Y) are less than 1.</p>
+<p>The raised dot · means “multiplied by”.</p>
 <p><a href="/?ask=quiz%20me%20on%20together%20is%20faster%20than%20either%20alone">Practise together is faster than either alone</a></p>
 </section>
 <h2>Classes and exams with this topic</h2>

@@ -14,3 +14,4 @@ figure { margin: .8em 0; }
 figure svg { max-width: 100%; height: auto; display: block; background: #ffffff; border-radius: 8px; padding: 8px; }   /* a picture stands alone here, in its own light colours */
 .go { display: inline-block; color: var(--accent); border: 2px solid var(--accent); border-radius: 999px; padding: 6px 18px; text-decoration: none; }
 footer { margin-top: 3em; padding-bottom: 2em; color: var(--muted); font-size: .9em; }
+.code { display: inline-block; border: 1.5px solid var(--p-amber); border-radius: 5px; color: var(--p-amber); padding: 0 .35em; font-size: .85em; font-weight: 700; }   /* a code of the curriculum, apart from the words */

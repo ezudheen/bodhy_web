@@ -33,8 +33,8 @@
 <p>The corner (0, 0) gives 0, so it is left out of the formula.</p>
 <p>Maximum by the corner-point method means the largest value of the objective at the corners of the feasible region. We write it as max Z(W, V, T, S, Q).</p>
 <p>Here W and V are unit profits and T, S and Q are limits, and the result is a number.</p>
-<p>WT means W × T. Letters written side by side are multiplied.</p>
-<p>For the region 0 ≤ x ≤ T, 0 ≤ y ≤ S and x + y ≤ Q, max Z(W, V, T, S, Q) = max(max(WT, VS), max(WT + V × (Q − T), W × (Q − S) + VS)).</p>
+<p>VS means V × S. Letters written side by side are multiplied.</p>
+<p>For the region 0 ≤ x ≤ T, 0 ≤ y ≤ S and x + y ≤ Q, max Z(W, V, T, S, Q) = max(max(W × T, VS), max(W × T + V × (Q − T), W × (Q − S) + VS)).</p>
 <p>≤ means “is less than or equal to”.</p>
 <p>max(X, Y) is the larger of X and Y.</p>
 <h3>A worked example</h3>
@@ -72,8 +72,7 @@
 <h2>Value of the objective</h2>
 <p>Value of the objective means the total profit when X units of one product and Y units of another are made. We write it as Z(W, V, X, Y).</p>
 <p>Here W and V are unit profits and X and Y are numbers of units, and the result is a number.</p>
-<p>WX means W × X. Letters written side by side are multiplied.</p>
-<p>For two products, Z(W, V, X, Y) = WX + VY.</p>
+<p>For two products, Z(W, V, X, Y) = W × X + V × Y.</p>
 <h3>A worked example</h3>
 <p>Let W = 5, V = 2, X = 5 and Y = 1.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392.0" width="680" height="392.0" role="img" aria-label="the objective at a point">
@@ -98,7 +97,7 @@
 <h2>The maximum is at least the value at a corner</h2>
 <p>Theorem: the maximum is at least the value at a corner.</p>
 <p>Here W and V are unit profits and T, S and Q are limits.</p>
-<p>T ≤ Q ∧ S ≤ Q ∧ Q ≤ T + S ⇒ max Z(W, V, T, S, Q) ≥ WT</p>
+<p>T ≤ Q ∧ S ≤ Q ∧ Q ≤ T + S ⇒ max Z(W, V, T, S, Q) ≥ W × T</p>
 <p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
 <p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
 <p>≥ means “is greater than or equal to”.</p>
@@ -129,8 +128,8 @@
 </svg>
 </figure>
 <p>The picture shows the feasible region of the constraints, a polygon at one of whose corners the objective is largest. The shaded area is the feasible region. The point is a corner, with the value of the objective there. The dashed line is the set of points where the objective has its largest value.</p>
-<p>T ≤ Q ∧ S ≤ Q ∧ Q ≤ T + S ⇒ max Z(W, V, T, S, Q) ≥ WT is true.</p>
-<p>So T ≤ Q ∧ S ≤ Q ∧ Q ≤ T + S ⇒ max Z(W, V, T, S, Q) ≥ WT. This holds in every example.</p>
+<p>T ≤ Q ∧ S ≤ Q ∧ Q ≤ T + S ⇒ max Z(W, V, T, S, Q) ≥ W × T is true.</p>
+<p>The example agrees with T ≤ Q ∧ S ≤ Q ∧ Q ≤ T + S ⇒ max Z(W, V, T, S, Q) ≥ W × T. One example is not a proof. The reason is this: (T, 0) is a corner of the region with the objective W × T, and the maximum is at least the value at every corner.</p>
 <p><a href="/?ask=quiz%20me%20on%20the%20maximum%20is%20at%20least%20the%20value%20at%20a%20corner">Practise the maximum is at least the value at a corner</a></p>
 </section>
 <h2>Classes and exams with this topic</h2>

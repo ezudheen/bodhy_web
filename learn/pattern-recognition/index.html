@@ -127,14 +127,13 @@
 <p>The sign of the score decides the class. The points with score 0 form the boundary.</p>
 <p>Score of a linear classifier means the weighted sum of the features X and Y plus the bias B, whose sign decides the class. We write it as score(W, V, B, X, Y).</p>
 <p>Here W, V and B are weights and X and Y are feature values, and the result is a number.</p>
-<p>WX means W × X. Letters written side by side are multiplied.</p>
-<p>For two features, score(W, V, B, X, Y) = WX + VY + B.</p>
+<p>For two features, score(W, V, B, X, Y) = W × X + V × Y + B.</p>
 <p><a href="/?ask=quiz%20me%20on%20score%20of%20a%20linear%20classifier">Practise score of a linear classifier</a></p>
 </section>
 <section>
 <h2>Class given by a perceptron</h2>
 <p>Class given by a perceptron means the class a perceptron gives a point, which is 1 when the score is positive and −1 otherwise. We write it as class(W, V, B, X, Y).</p>
-<p>For two features, class(W, V, B, X, Y) = if WX + VY + B &gt; 0 then 1 else 0 − 1.</p>
+<p>For two features, class(W, V, B, X, Y) = if W × X + V × Y + B &gt; 0 then 1 else 0 − 1.</p>
 <p>if P then X else Y gives X when P is true, and Y when it is false.</p>
 <p><a href="/?ask=quiz%20me%20on%20class%20given%20by%20a%20perceptron">Practise class given by a perceptron</a></p>
 </section>
@@ -144,7 +143,7 @@
 <p>A score of 0 gives the probability one half. A larger score gives a larger probability.</p>
 <p>Choice of class 1 by logistic regression means whether logistic regression gives class 1 a probability above one half, which holds exactly when the score is positive. We write it as class 1(W, B, X).</p>
 <p>Here W and B are weights and X is a feature value. The answer is true or false.</p>
-<p>For one feature and a cutoff of one half, class 1(W, B, X) ⇔ WX + B &gt; 0.</p>
+<p>For one feature and a cutoff of one half, class 1(W, B, X) ⇔ W × X + B &gt; 0.</p>
 <p><a href="/?ask=quiz%20me%20on%20choice%20of%20class%201%20by%20logistic%20regression">Practise choice of class 1 by logistic regression</a></p>
 </section>
 <section>

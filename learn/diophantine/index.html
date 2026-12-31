@@ -28,8 +28,7 @@
 <p>On the graph, each solution is a point of the line whose coordinates are both integers.</p>
 <p>Integer solution means a pair of integers X and Y that satisfies the equation. We write it as solves(Z, W, V, X, Y).</p>
 <p>Here Z and W are coefficients and V, X and Y are integers. The answer is true or false.</p>
-<p>ZX means Z × X. Letters written side by side are multiplied.</p>
-<p>By definition, solves(Z, W, V, X, Y) ⇔ ZX + WY = V.</p>
+<p>By definition, solves(Z, W, V, X, Y) ⇔ Z × X + W × Y = V.</p>
 <p>⇔ means “exactly when”: both sides are true together, or false together.</p>
 <h3>A worked example</h3>
 <p>Let Z = 4, W = −1, V = −1, X = 2 and Y = 1.</p>
@@ -110,7 +109,8 @@
 </figure>
 <p>The picture shows the line of the equation on squared paper, whose points with integer coordinates are the solutions. The line is the line of the equation. The label shows whether integer solutions exist.</p>
 <p>Z ≠ 0 ∧ W ≠ 0 ∧ solves(Z, W, V, X, Y) ⇒ solvable(Z, W, V) is true.</p>
-<p>So Z ≠ 0 ∧ W ≠ 0 ∧ solves(Z, W, V, X, Y) ⇒ solvable(Z, W, V). This holds in every example.</p>
+<p>The example agrees with Z ≠ 0 ∧ W ≠ 0 ∧ solves(Z, W, V, X, Y) ⇒ solvable(Z, W, V). One example is not a proof. The reason is this: gcd(Z, W) divides Z·X and W·Y, so it divides their sum.</p>
+<p>The raised dot · means “multiplied by”.</p>
 <p><a href="/?ask=quiz%20me%20on%20a%20solution%20needs%20the%20greatest%20common%20divisor%20to%20divide%20V">Practise a solution needs the greatest common divisor to divide V</a></p>
 </section>
 <section>
