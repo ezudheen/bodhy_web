@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Processes: semaphores, deadlock, memory access and page faults: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="In a deadlock each process of a group waits for something that another process of the group holds. So none of them can go on.">
+<link rel="canonical" href="https://www.bodhy.io/learn/processes-deadlock/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Processes: semaphores, deadlock, memory access and page faults: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="In a deadlock each process of a group waits for something that another process of the group holds. So none of them can go on.">
+<meta property="og:url" content="https://www.bodhy.io/learn/processes-deadlock/">
+<meta name="theme-color" content="#0d1a17">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="bodhi">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Processes: semaphores, deadlock, memory access and page faults</h1>
+<p><a class="go" href="/?ask=teach%20me%20Processes%3A%20semaphores%2C%20deadlock%2C%20memory%20access%20and%20page%20faults">Learn Processes: semaphores, deadlock, memory access and page faults with the tutor</a></p>
+<section>
+<h2>Name of a deadlock condition</h2>
+<p>In a deadlock each process of a group waits for something that another process of the group holds. So none of them can go on.</p>
+<p>Four conditions must hold together: mutual exclusion, hold and wait, no preemption and circular wait.</p>
+<p>When one of them is prevented, there is no deadlock.</p>
+<p>When a page is needed and all frames are full, one page must leave. This need for a page that is not in memory is a page fault.</p>
+<p>FIFO removes the page that came first. LRU removes the page that was not used for the longest time.</p>
+<p>Name of a deadlock condition means the name of the condition that says: X. We write it as name of a deadlock condition(X).</p>
+<p>Here X is a situation, and the result is a condition for a deadlock.</p>
+<h3>A worked example</h3>
+<p>Let X = only one process at a time can use the resource.</p>
+<p>name of a deadlock condition(X) = mutual exclusion.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20name%20of%20a%20deadlock%20condition">Practise name of a deadlock condition</a></p>
+</section>
+<section>
+<h2>Units that exclude a deadlock</h2>
+<p>The worst case is that every process has all but one of the units that it needs.</p>
+<p>One more unit then lets one process finish and give its units back.</p>
+<p>Units that exclude a deadlock means the smallest number of units of one resource that makes a deadlock impossible, when P processes need K units each.</p>
+<p>Here P is a number of processes and K is a units that each process needs, and the result is a number.</p>
+<p>Give every process one unit less than it needs. Add one unit more.</p>
+<h3>A worked example</h3>
+<p>Let P = 6 and K = 5.</p>
+<p>units that exclude a deadlock(P, K) = 25.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20units%20that%20exclude%20a%20deadlock">Practise units that exclude a deadlock</a></p>
+</section>
+<section>
+<h2>Value of a semaphore</h2>
+<p>A semaphore is a number that several processes share to take turns.</p>
+<p>The operation wait takes 1 away, and the process must wait when nothing is free. The operation signal adds 1.</p>
+<p>Here a value below zero counts the processes that wait.</p>
+<p>Value of a semaphore means the value of a semaphore that starts at S, after W wait operations and G signal operations. We write it as value of a semaphore(S, W, G).</p>
+<p>Here S is a first value of the semaphore, W is a number of wait operations and G is a number of signal operations, and the result is a number.</p>
+<p>The formula is value of a semaphore(S, W, G) = S − W + G.</p>
+<h3>A worked example</h3>
+<p>Let S = 4, W = 5 and G = 14.</p>
+<p>value of a semaphore(S, W, G) = 13.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20value%20of%20a%20semaphore">Practise value of a semaphore</a></p>
+</section>
+<section>
+<h2>Processes after some forks</h2>
+<p>The call fork makes a copy of the running process. Both go on with the next statement.</p>
+<p>So each fork that all processes carry out doubles their number.</p>
+<p>Processes after some forks means the number of processes after N fork calls in a row, when one process starts. We write it as processes after some forks(N).</p>
+<p>Here N is a number of forks in a row, and the result is a number.</p>
+<p>The formula is processes after some forks(N) = 2^N.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20processes%20after%20some%20forks">Practise processes after some forks</a></p>
+</section>
+<section>
+<h2>New processes made by some forks</h2>
+<p>New processes made by some forks means the number of new processes that N fork calls in a row make. We write it as new processes made by some forks(N).</p>
+<p>The formula is new processes made by some forks(N) = 2^N − 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20new%20processes%20made%20by%20some%20forks">Practise new processes made by some forks</a></p>
+</section>
+<section>
+<h2>Average access time</h2>
+<p>A cache is a small fast memory. An access that finds its data there is a hit, and any other access is a miss.</p>
+<p>The average time is the time of the cache, plus the part of misses times the extra time of a miss.</p>
+<p>Average access time means the average time of a memory access, when the cache needs C, M of 100 accesses miss, and a miss costs T more.</p>
+<p>Here C is a time of the cache, M is a percent of misses and T is an extra time of a miss, and the result is a number.</p>
+<p>Multiply the part of misses by the extra time. Add the time of the cache.</p>
+<p><a href="/?ask=quiz%20me%20on%20average%20access%20time">Practise average access time</a></p>
+</section>
+<section>
+<h2>No deadlock when each process needs one unit</h2>
+<p>Theorem: no deadlock when each process needs one unit.</p>
+<p>Here P is a number of processes.</p>
+<p>units that exclude a deadlock(P, 1) = 1</p>
+<p><a href="/?ask=quiz%20me%20on%20no%20deadlock%20when%20each%20process%20needs%20one%20unit">Practise no deadlock when each process needs one unit</a></p>
+</section>
+<section>
+<h2>One more fork doubles the processes</h2>
+<p>Theorem: one more fork doubles the processes.</p>
+<p>Here N is a number of forks in a row.</p>
+<p>processes after some forks(N + 1) = 2 × processes after some forks(N)</p>
+<p><a href="/?ask=quiz%20me%20on%20one%20more%20fork%20doubles%20the%20processes">Practise one more fork doubles the processes</a></p>
+</section>
+<section>
+<h2>Counting page faults with FIFO</h2>
+<p>Here is an algorithm for “counting page faults with FIFO”:</p>
+<p>Let R be a list of 1 to 8 whole numbers from 1 to 4.
+Let F be a whole number from 1 to 3.
+Let Mem be the empty list.
+Let Faults be 0.
+For each I from 0 to the length of R minus 1:
+  Let Here be minus 1.
+  For each J from 0 to the length of Mem minus 1:
+    If item J of Mem is item I of R:
+      Set Here to J.
+  If Here is minus 1:
+    Add 1 to Faults.
+    If the length of Mem is F:
+      Remove the first item of Mem.
+    Append item I of R to Mem.
+Give Faults as the answer.</p>
+<p>R lists the pages in the order in which a program needs them, and F is the number of frames. Mem holds the pages in the frames, the oldest first.</p>
+<p>It takes R and F as its inputs, given in the first lines.</p>
+<p>The items of a list are numbered from 0.</p>
+<p>The steps before the last line compute Faults. The last line gives it as the answer.</p>
+<p><a href="/?ask=quiz%20me%20on%20counting%20page%20faults%20with%20FIFO">Practise counting page faults with FIFO</a></p>
+</section>
+<section>
+<h2>Counting page faults with LRU</h2>
+<p>Here is an algorithm for “counting page faults with LRU”:</p>
+<p>Let R be a list of 1 to 7 whole numbers from 1 to 4.
+Let F be a whole number from 1 to 3.
+Let Mem be the empty list.
+Let Faults be 0.
+For each I from 0 to the length of R minus 1:
+  Let Here be minus 1.
+  For each J from 0 to the length of Mem minus 1:
+    If item J of Mem is item I of R:
+      Set Here to J.
+  If Here is minus 1:
+    Add 1 to Faults.
+    If the length of Mem is F:
+      Remove the first item of Mem.
+  Otherwise:
+    Let Next be the empty list.
+    For each J from 0 to the length of Mem minus 1:
+      If J is not Here:
+        Append item J of Mem to Next.
+    Set Mem to Next.
+  Append item I of R to Mem.
+Give Faults as the answer.</p>
+<p>R lists the pages in the order in which a program needs them, and F is the number of frames. Mem holds the pages in the frames, and the page used last stands at its end.</p>
+<p><a href="/?ask=quiz%20me%20on%20counting%20page%20faults%20with%20LRU">Practise counting page faults with LRU</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/placement-technical/">Placement training by subject Technical: CS fundamentals</a></li>
+<li><a href="/course/recruiters-cognizant/">Placement training by recruiter Cognizant (GenC)</a></li>
+<li><a href="/course/recruiters-capgemini/">Placement training by recruiter Capgemini</a></li>
+<li><a href="/course/recruiters-it-services/">Placement training by recruiter Other IT companies (common pattern)</a></li>
+<li><a href="/course/recruiters-amcat/">Placement training by recruiter AMCAT (hiring test of SHL)</a></li>
+<li><a href="/course/recruiters-google/">Placement training by recruiter Google (software engineering)</a></li>
+<li><a href="/course/recruiters-amazon/">Placement training by recruiter Amazon (software development)</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

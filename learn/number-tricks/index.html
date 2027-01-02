@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit digits, trailing zeros and sums of numbers: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="The unit digit of a number is its last digit. It is the remainder when the number is divided by 10. The unit digit of a product depends only on the unit…">
+<link rel="canonical" href="https://www.bodhy.io/learn/number-tricks/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Unit digits, trailing zeros and sums of numbers: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="The unit digit of a number is its last digit. It is the remainder when the number is divided by 10. The unit digit of a product depends only on the unit…">
+<meta property="og:url" content="https://www.bodhy.io/learn/number-tricks/">
+<meta name="theme-color" content="#0d1a17">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="bodhi">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Unit digits, trailing zeros and sums of numbers</h1>
+<p><a class="go" href="/?ask=teach%20me%20Unit%20digits%2C%20trailing%20zeros%20and%20sums%20of%20numbers">Learn Unit digits, trailing zeros and sums of numbers with the tutor</a></p>
+<section>
+<h2>Unit digit of a power</h2>
+<p>The unit digit of a number is its last digit. It is the remainder when the number is divided by 10.</p>
+<p>The unit digit of a product depends only on the unit digits of the factors. So the unit digits of the powers of a number repeat in a short cycle.</p>
+<p>For every whole number the cycle has 1, 2 or 4 places. So the exponent can be reduced by 4 as often as there is more than 4 left.</p>
+<p>Unit digit of a power means the last digit of B multiplied by itself N times.</p>
+<p>Here B is a base of a power and N is an exponent, and the result is a number.</p>
+<p>Keep only the last digit of B. Multiply by it again and again, and keep only the last digit each time.</p>
+<h3>A worked example</h3>
+<p>What is the last digit when 18 is multiplied by itself so that it stands 1 time in the product?</p>
+<p>Let B = 18 and N = 1.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 283.4" width="680" height="283.4" role="img" aria-label="the factors of the power">
+<style>text{font-family:var(--font,system-ui, -apple-system, 'Segoe UI', sans-serif);font-size:16px}</style>
+<rect class="bg" fill="none" x="0" y="0" width="680" height="283.4"/>
+<text class="muted" fill="#374151" data-msg="caption.given" x="20" y="30.0" font-size="17">Given</text>
+<path class="s6" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" d="M64.6 177.9 L113.6 177.9 L113.6 129.0 L64.6 129.0 Z"/>
+<text class="t6 halo" fill="#1d4ed8" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="89.1" y="159.7" font-size="18.0" text-anchor="middle">18</text>
+<text class="t4 halo" fill="#9a3412" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" x="333.9" y="227.1" font-size="18.0" text-anchor="middle">last digit of the product = ?</text>
+</svg>
+</figure>
+<p>The picture shows one box for each factor 18; the product has the last digit that is asked. The shape is one factor. B is a base of a power.</p>
+<p>unit digit of a power(B, N) = 8.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20unit%20digit%20of%20a%20power">Practise unit digit of a power</a></p>
+</section>
+<section>
+<h2>Zeros at the end of a factorial</h2>
+<p>The factorial of N is the product of all whole numbers from 1 to N.</p>
+<p>A zero at the end comes from a factor 10, which is 2 times 5. A factorial has more factors 2 than factors 5, so the factors 5 are counted.</p>
+<p>Every 5th number gives one factor 5. Every 25th number gives one more.</p>
+<p>Zeros at the end of a factorial means the number of zeros at the end of the factorial of N, for N below 125.</p>
+<p>Here N is a number under the factorial, and the result is a number.</p>
+<p>Divide N by 5 and keep the whole part. Divide N by 25 and keep the whole part. Add the two.</p>
+<h3>A worked example</h3>
+<p>Let N = 46.</p>
+<p>zeros at the end of a factorial(N) = 10.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20zeros%20at%20the%20end%20of%20a%20factorial">Practise zeros at the end of a factorial</a></p>
+</section>
+<section>
+<h2>Sum of the first whole numbers</h2>
+<p>The first N whole numbers, their squares and their cubes can be added without writing every term.</p>
+<p>For the plain sum, pair the first number with the last. Every pair has the same sum, N + 1.</p>
+<p>Sum of the first whole numbers means the sum of the whole numbers from 1 to N. We write it as sum of the first whole numbers(N).</p>
+<p>Here N is a how many numbers are added, and the result is a number.</p>
+<p>The formula is sum of the first whole numbers(N) = N × (N + 1) / 2.</p>
+<h3>A worked example</h3>
+<p>Let N = 18.</p>
+<p>sum of the first whole numbers(N) = 171.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20sum%20of%20the%20first%20whole%20numbers">Practise sum of the first whole numbers</a></p>
+</section>
+<section>
+<h2>Sum of the first squares</h2>
+<p>Sum of the first squares means the sum of the squares of the whole numbers from 1 to N. We write it as sum of the first squares(N).</p>
+<p>2N means 2 × N. A number and a letter written side by side are multiplied.</p>
+<p>The formula is sum of the first squares(N) = N × (N + 1) × (2N + 1) / 6.</p>
+<p><a href="/?ask=quiz%20me%20on%20sum%20of%20the%20first%20squares">Practise sum of the first squares</a></p>
+</section>
+<section>
+<h2>Sum of the first cubes</h2>
+<p>Sum of the first cubes means the sum of the cubes of the whole numbers from 1 to N. We write it as sum of the first cubes(N).</p>
+<p>The formula is sum of the first cubes(N) = (N × (N + 1) / 2)².</p>
+<p>A small raised number tells how many times a number is multiplied by itself: 5² = 5 × 5 and 5³ = 5 × 5 × 5.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20sum%20of%20the%20first%20cubes">Practise sum of the first cubes</a></p>
+</section>
+<section>
+<h2>The unit digit repeats after four steps</h2>
+<p>Theorem: the unit digit repeats after four steps.</p>
+<p>Here B is a base of a power and N is an exponent.</p>
+<p>unit digit of a power(B, N + 4) = unit digit of a power(B, N)</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20unit%20digit%20repeats%20after%20four%20steps">Practise the unit digit repeats after four steps</a></p>
+</section>
+<section>
+<h2>a factorial has at least one zero from 5 on</h2>
+<p>Theorem: a factorial has at least one zero from 5 on.</p>
+<p>Here N is a number under the factorial.</p>
+<p>zeros at the end of a factorial(N) ≥ 1</p>
+<p>≥ means “is greater than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20factorial%20has%20at%20least%20one%20zero%20from%205%20on">Practise a factorial has at least one zero from 5 on</a></p>
+</section>
+<section>
+<h2>The sum of cubes is the square of the sum</h2>
+<p>Theorem: the sum of cubes is the square of the sum.</p>
+<p>Here N is a how many numbers are added.</p>
+<p>sum of the first cubes(N) = sum of the first whole numbers(N)²</p>
+<p><a href="/?ask=quiz%20me%20on%20the%20sum%20of%20cubes%20is%20the%20square%20of%20the%20sum">Practise the sum of cubes is the square of the sum</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/placement-quant/">Placement training by subject Quantitative aptitude</a></li>
+<li><a href="/course/recruiters-tcs/">Placement training by recruiter TCS (National Qualifier Test)</a></li>
+<li><a href="/course/recruiters-accenture/">Placement training by recruiter Accenture</a></li>
+<li><a href="/course/recruiters-cognizant/">Placement training by recruiter Cognizant (GenC)</a></li>
+<li><a href="/course/recruiters-capgemini/">Placement training by recruiter Capgemini</a></li>
+<li><a href="/course/recruiters-deloitte/">Placement training by recruiter Deloitte</a></li>
+<li><a href="/course/recruiters-it-services/">Placement training by recruiter Other IT companies (common pattern)</a></li>
+<li><a href="/course/recruiters-amcat/">Placement training by recruiter AMCAT (hiring test of SHL)</a></li>
+<li><a href="/course/recruiters-mettl/">Placement training by recruiter Mercer Mettl (IT aptitude)</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

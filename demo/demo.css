@@ -1,0 +1,23 @@
+/* The page "Demo videos" (page.py): the theme's colours come from /pages.css. */
+.demo { max-width: none; margin: 0; padding: 0; }
+.demo > header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 24px; padding: 14px clamp(14px, 5vw, 72px); border-bottom: 1px solid var(--line); }
+.demo .site { color: var(--accent); font-weight: 700; font-size: 1.3em; text-decoration: none; }
+.demo header nav { display: flex; gap: 20px; } .demo a { color: var(--link); } .demo header nav a { text-decoration: none; }
+.demo main { max-width: 1240px; margin: 0 auto; padding: 28px clamp(14px, 4vw, 40px) 60px; }
+.demo h1 { font-size: 2.1em; margin: 0 0 .2em; line-height: 1.2; } .demo h2 { font-size: 1.45em; margin: 0 0 .15em; color: var(--accent); } .demo h3 { font-size: 1.12em; margin: 12px 0 2px; }
+.demo p { margin: 0 0 .5em; } .demo .lead, .demo article p { color: var(--muted); }
+.ways { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 6px; }
+.ways a, .try a { border: 2px solid var(--line); border-radius: 999px; padding: 5px 16px; color: var(--accent); text-decoration: none; }
+.ways a:hover, .try a:hover, .demo a:focus-visible, .demo summary:focus-visible { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: 2px; }
+.demo section { padding-top: 34px; scroll-margin-top: 0; }
+.films { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr)); gap: 26px 22px; margin-top: 16px; }
+#why .films { grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr)); } #start .films { grid-template-columns: minmax(0, 760px); }
+.demo video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); }
+.film { position: relative; }
+.film button { position: absolute; inset: 0; width: 100%; border: none; border-radius: 12px; background: none; cursor: pointer; }
+.film button::before { content: ''; position: absolute; right: 14px; bottom: 14px; width: 46px; height: 46px; border-radius: 50%; background: var(--accent); }
+.film button::after { content: ''; position: absolute; right: 27px; bottom: 27px; border-style: solid; border-width: 10px 0 10px 16px; border-color: transparent transparent transparent var(--bg); }
+.film button:hover, .film button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.long { white-space: nowrap; color: var(--accent); font-weight: 700; margin-left: 6px; }
+.demo summary { cursor: pointer; color: var(--link); font-size: .95em; } .demo details p { margin-top: 6px; }
+.try { text-align: center; } .try a { display: inline-block; margin: 8px 6px; } .try .main { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 700; }

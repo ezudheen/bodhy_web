@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading code: operators, loops and bits: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="In C, C++ and Java, dividing two whole numbers gives a whole number. The part after the point is dropped. So 7 / 2 gives 3.">
+<link rel="canonical" href="https://www.bodhy.io/learn/reading-code/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="Reading code: operators, loops and bits: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="In C, C++ and Java, dividing two whole numbers gives a whole number. The part after the point is dropped. So 7 / 2 gives 3.">
+<meta property="og:url" content="https://www.bodhy.io/learn/reading-code/">
+<meta name="theme-color" content="#0d1a17">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="bodhi">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>Reading code: operators, loops and bits</h1>
+<p><a class="go" href="/?ask=teach%20me%20Reading%20code%3A%20operators%2C%20loops%20and%20bits">Learn Reading code: operators, loops and bits with the tutor</a></p>
+<section>
+<h2>Whole-number division in a program</h2>
+<p>In C, C++ and Java, dividing two whole numbers gives a whole number. The part after the point is dropped. So 7 / 2 gives 3.</p>
+<p>The operator % gives the remainder. So 7 % 2 gives 1.</p>
+<p>% is read “per cent”. It means “out of 100”: 25% is 25 out of 100.</p>
+<p>Whole-number division in a program means the value of the expression A / B in C, when A and B are whole numbers.</p>
+<p>Here A is a first whole number and B is a second whole number, and the result is a number.</p>
+<p>Divide and drop the part after the point.</p>
+<h3>A worked example</h3>
+<p>Let A = 41 and B = 4.</p>
+<p>whole-number division in a program(A, B) = 10.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20whole-number%20division%20in%20a%20program">Practise whole-number division in a program</a></p>
+</section>
+<section>
+<h2>Remainder in a program</h2>
+<p>Remainder in a program means the value of the expression A % B in C. We write it as remainder in a program(A, B).</p>
+<p>The formula is remainder in a program(A, B) = A mod B.</p>
+<p>The word mod gives the remainder of a division: 7 mod 3 is 1.</p>
+<h3>A worked example</h3>
+<p>Let A = 41 and B = 4.</p>
+<p>remainder in a program(A, B) = 1.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20remainder%20in%20a%20program">Practise remainder in a program</a></p>
+</section>
+<section>
+<h2>Value of ++X</h2>
+<p>X++ gives the old value of X and then adds 1 to X. ++X adds 1 first and gives the new value.</p>
+<p>After either of them, X is 1 larger.</p>
+<p>Value of ++X means the value that the expression ++X gives, when X has the value N before it. We write it as value of ++X(N).</p>
+<p>Here N is a first whole number, and the result is a number.</p>
+<p>The formula is value of ++X(N) = N + 1.</p>
+<h3>A worked example</h3>
+<p>Let N = 41.</p>
+<p>value of ++X(N) = 42.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20value%20of%20%2B%2BX">Practise value of ++X</a></p>
+</section>
+<section>
+<h2>Y = X++ and then X + Y</h2>
+<p>Y = X++ and then X + Y means the value of X + Y after the statement Y = X++, when X has the value N before it. We write it as Y = X++ and then X + Y(N).</p>
+<p>Y gets the old value of X. After that, X is 1 larger.</p>
+<p><a href="/?ask=quiz%20me%20on%20Y%20%3D%20X%2B%2B%20and%20then%20X%20%2B%20Y">Practise Y = X++ and then X + Y</a></p>
+</section>
+<section>
+<h2>Bitwise AND</h2>
+<p>A bitwise operator works on the binary digits of two numbers, place by place.</p>
+<p>AND (&amp;) gives 1 where both digits are 1. OR (|) gives 1 where at least one is 1. XOR (^) gives 1 where the two digits differ.</p>
+<p>Bitwise AND means the value of A &amp; B for two numbers of three bits. We write it as bitwise AND(A, B).</p>
+<p>Here A and B are numbers of three bits, and the result is a number of three bits.</p>
+<p><a href="/?ask=quiz%20me%20on%20bitwise%20AND">Practise bitwise AND</a></p>
+</section>
+<section>
+<h2>Bitwise OR</h2>
+<p>Bitwise OR means the value of A | B for two numbers of three bits. We write it as bitwise OR(A, B).</p>
+<p><a href="/?ask=quiz%20me%20on%20bitwise%20OR">Practise bitwise OR</a></p>
+</section>
+<section>
+<h2>Bitwise XOR</h2>
+<p>Bitwise XOR means the value of A ^ B, the bitwise XOR of two numbers of three bits. We write it as bitwise XOR(A, B).</p>
+<p><a href="/?ask=quiz%20me%20on%20bitwise%20XOR">Practise bitwise XOR</a></p>
+</section>
+<section>
+<h2>Shift to the left</h2>
+<p>Shifting left by K places writes K zeros at the right end. This multiplies by 2 to the power K.</p>
+<p>Shifting right by K places drops the last K digits. This divides by 2 to the power K and drops the rest.</p>
+<p>Shift to the left means the value of A &lt;&lt; K: the binary digits of A shifted K places to the left. We write it as shift to the left(A, K).</p>
+<p>Here A is a first whole number and K is a number of places, and the result is a number.</p>
+<p>The formula is shift to the left(A, K) = A × 2^K.</p>
+<p>X^n is the product of n factors, each equal to X. X^0 is 1.</p>
+<p><a href="/?ask=quiz%20me%20on%20shift%20to%20the%20left">Practise shift to the left</a></p>
+</section>
+<section>
+<h2>Shift to the right</h2>
+<p>Shift to the right means the value of A &gt;&gt; K: the binary digits of A shifted K places to the right. We write it as shift to the right(A, K).</p>
+<p>The formula is shift to the right(A, K) = floor(A / 2^K).</p>
+<p>floor(x) is the largest whole number that is not more than x.</p>
+<p><a href="/?ask=quiz%20me%20on%20shift%20to%20the%20right">Practise shift to the right</a></p>
+</section>
+<section>
+<h2>Rounds of a loop</h2>
+<p>To read a loop, write the value of its variable for each round in a row, until the condition fails.</p>
+<p>A loop from A while the variable is less than B, in steps of S, runs once for each value written.</p>
+<p>Rounds of a loop means how many rounds the loop for (i = A; i &lt; B; i += S) makes.</p>
+<p>Here A is a first value of the loop, B is a limit of the loop and S is a step of the loop, and the result is a number.</p>
+<p>Divide the distance from A to B by the step. When the division leaves a rest, one more round is needed.</p>
+<p><a href="/?ask=quiz%20me%20on%20rounds%20of%20a%20loop">Practise rounds of a loop</a></p>
+</section>
+<section>
+<h2>Quotient and remainder give the number back</h2>
+<p>Theorem: quotient and remainder give the number back.</p>
+<p>Here A is a first whole number and B is a second whole number.</p>
+<p>B × whole-number division in a program(A, B) + remainder in a program(A, B) = A</p>
+<p><a href="/?ask=quiz%20me%20on%20quotient%20and%20remainder%20give%20the%20number%20back">Practise quotient and remainder give the number back</a></p>
+</section>
+<section>
+<h2>a number XOR itself is zero</h2>
+<p>Theorem: a number XOR itself is zero.</p>
+<p>Here A is a number of three bits.</p>
+<p>bitwise XOR(A, A) = 0</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20number%20XOR%20itself%20is%20zero">Practise a number XOR itself is zero</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/placement-programming/">Placement training by subject Programming and pseudocode</a></li>
+<li><a href="/course/recruiters-infosys/">Placement training by recruiter Infosys (systems engineer)</a></li>
+<li><a href="/course/recruiters-accenture/">Placement training by recruiter Accenture</a></li>
+<li><a href="/course/recruiters-cognizant/">Placement training by recruiter Cognizant (GenC)</a></li>
+<li><a href="/course/recruiters-capgemini/">Placement training by recruiter Capgemini</a></li>
+<li><a href="/course/recruiters-it-services/">Placement training by recruiter Other IT companies (common pattern)</a></li>
+<li><a href="/course/recruiters-amcat/">Placement training by recruiter AMCAT (hiring test of SHL)</a></li>
+<li><a href="/course/recruiters-mettl/">Placement training by recruiter Mercer Mettl (IT aptitude)</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>

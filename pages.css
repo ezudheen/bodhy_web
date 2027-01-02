@@ -1,5 +1,5 @@
-[data-theme="ubuntu"] { --bg: #300a24; --panel: #3a0d2c; --text: #ffffff; --muted: #d3d7cf; --accent: #8ae234; --chip: #4b1a3d; --line: #6a2f5a; --right: #8ae234; --wrong: #ff7b7b; --link: #8ab4e0; --mark: #5c3566; --font: "Ubuntu Mono", "DejaVu Sans Mono", "Liberation Mono", monospace;
-  --p-blue: #729fcf; --p-red: #ff7b7b; --p-green: #8ae234; --p-violet: #c9a0dc; --p-amber: #fce94f; --p-orange: #fcaf3e; --p-grey: #babdb6; }
+[data-theme="bodhi"]  { --bg: #0d1a17; --panel: #13241f; --text: #f6f2e7; --muted: #d2dbd0; --accent: #f0cb6e; --chip: #183029; --line: #56786b; --right: #93e0ad; --wrong: #ffa899; --link: #9ad4ee; --mark: #24463b; --font: system-ui, "Segoe UI", Roboto, sans-serif;
+  --p-blue: #9ad4ee; --p-red: #ffa899; --p-green: #93e0ad; --p-violet: #d3bdf5; --p-amber: #f0cb6e; --p-orange: #f7b98a; --p-grey: #b4c0b8; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: var(--fs, 17px)/1.55 var(--font); }
 /* The pages a search engine reads and a visitor may land on (v11 design 13): the tutor's theme, one column of text. */

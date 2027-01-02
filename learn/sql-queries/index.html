@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL queries: clauses, joins and groups: lesson, worked examples and practice | bodhy</title>
+<meta name="description" content="SQL is the language of relational databases. A SELECT query says which rows and columns are wanted. It does not say how to find them.">
+<link rel="canonical" href="https://www.bodhy.io/learn/sql-queries/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="bodhy">
+<meta property="og:title" content="SQL queries: clauses, joins and groups: lesson, worked examples and practice | bodhy">
+<meta property="og:description" content="SQL is the language of relational databases. A SELECT query says which rows and columns are wanted. It does not say how to find them.">
+<meta property="og:url" content="https://www.bodhy.io/learn/sql-queries/">
+<meta name="theme-color" content="#0d1a17">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"bodhy","item":"https://www.bodhy.io/"},{"@type":"ListItem","position":2,"name":"All subjects","item":"https://www.bodhy.io/learn/"}]}</script>
+</head>
+<body data-theme="bodhi">
+<nav class="trail"><a href="/">bodhy</a> › <a href="/learn/">All subjects</a></nav>
+<main>
+<h1>SQL queries: clauses, joins and groups</h1>
+<p><a class="go" href="/?ask=teach%20me%20SQL%20queries%3A%20clauses%2C%20joins%20and%20groups">Learn SQL queries: clauses, joins and groups with the tutor</a></p>
+<section>
+<h2>Clause for a task</h2>
+<p>SQL is the language of relational databases. A SELECT query says which rows and columns are wanted. It does not say how to find them.</p>
+<p>The query is written in clauses. Each clause begins with its own word, such as WHERE or GROUP BY.</p>
+<p>The clauses do not work in the order in which they are written.</p>
+<p>First FROM makes the rows. WHERE drops rows, GROUP BY makes groups, and HAVING drops groups. Then SELECT works out the columns, ORDER BY sorts, and LIMIT cuts.</p>
+<p>So WHERE cannot use a total of a group, but HAVING can.</p>
+<p>Clause for a task means the clause of a SELECT query that is used to do X. We write it as clause for a task(X).</p>
+<p>Here X is a task, and the result is a clause.</p>
+<h3>A worked example</h3>
+<p>Let X = choose the columns of the result.</p>
+<p>clause for a task(X) = SELECT.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20clause%20for%20a%20task">Practise clause for a task</a></p>
+</section>
+<section>
+<h2>Place of a clause in the order of work</h2>
+<p>Place of a clause in the order of work means the place of clause X in the order in which a query is worked out. We write it as place of a clause in the order of work(X).</p>
+<p>Here X is a clause, and the result is a place in the order of work.</p>
+<h3>A worked example</h3>
+<p>Let X = SELECT.</p>
+<p>place of a clause in the order of work(X) = 5.</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20place%20of%20a%20clause%20in%20the%20order%20of%20work">Practise place of a clause in the order of work</a></p>
+</section>
+<section>
+<h2>Family of an SQL command</h2>
+<p>Definition commands make and change tables, such as CREATE and ALTER.</p>
+<p>Manipulation commands change the rows in the tables, such as INSERT and UPDATE.</p>
+<p>Family of an SQL command means whether command X works on the tables themselves or on their rows. We write it as family of an SQL command(X).</p>
+<p>Here X is a command, and the result is a family of commands.</p>
+<h3>A worked example</h3>
+<p>Let X = UPDATE.</p>
+<p>family of an SQL command(X) = data manipulation (DML).</p>
+<p>That is the result for these values.</p>
+<p><a href="/?ask=quiz%20me%20on%20family%20of%20an%20SQL%20command">Practise family of an SQL command</a></p>
+</section>
+<section>
+<h2>Rows of a left join</h2>
+<p>A join puts rows of two tables together when a condition holds.</p>
+<p>An inner join keeps only rows with a partner. A left join also keeps every row of the left table without a partner, and fills the missing columns with NULL.</p>
+<p>A full join does this for both tables.</p>
+<p>Rows of a left join means the number of rows of a left join, when I rows come from matches and N rows of the left table have no partner.</p>
+<p>Here I is a rows with a partner and N is a rows with NULL, and the result is a number.</p>
+<p>Take the rows of the inner join. Add one row for each row of the left table without a partner.</p>
+<p><a href="/?ask=quiz%20me%20on%20rows%20of%20a%20left%20join">Practise rows of a left join</a></p>
+</section>
+<section>
+<h2>Rows of a full join</h2>
+<p>Rows of a full join means the number of rows of a full join of tables with L and R rows, when M rows of the left table have one partner each.</p>
+<p>Here L is a rows of the left table, R is a rows of the right table and M is a rows with a partner, and the result is a number.</p>
+<p>Every row of both tables is there once. A matched pair makes one row, not two.</p>
+<p><a href="/?ask=quiz%20me%20on%20rows%20of%20a%20full%20join">Practise rows of a full join</a></p>
+</section>
+<section>
+<h2>COUNT of a column with NULL</h2>
+<p>NULL marks a value that is missing. It is not zero and not an empty text.</p>
+<p>COUNT(*) counts all rows. COUNT of a column counts only the rows whose value there is not NULL.</p>
+<p>COUNT of a column with NULL means the result of COUNT of a column in a table with N rows, of which K have NULL in this column. We write it as COUNT of a column with NULL(N, K).</p>
+<p>Here N is a number of rows and K is a rows with NULL, and the result is a number.</p>
+<p>The formula is COUNT of a column with NULL(N, K) = N − K.</p>
+<p><a href="/?ask=quiz%20me%20on%20COUNT%20of%20a%20column%20with%20NULL">Practise COUNT of a column with NULL</a></p>
+</section>
+<section>
+<h2>AVG of a column with NULL</h2>
+<p>AVG of a column with NULL means the result of AVG of a column with the sum S in a table with N rows, of which K have NULL in this column. We write it as AVG of a column with NULL(S, N, K).</p>
+<p>Here S is a sum of a column, N is a number of rows and K is a rows with NULL, and the result is a number.</p>
+<p>AVG leaves the rows with NULL out. Divide the sum by the number of the other rows.</p>
+<p><a href="/?ask=quiz%20me%20on%20AVG%20of%20a%20column%20with%20NULL">Practise AVG of a column with NULL</a></p>
+</section>
+<section>
+<h2>WHERE works before HAVING</h2>
+<p>Theorem: WHERE works before HAVING.</p>
+<p>Here X and Y are clauses.</p>
+<p>X = WHERE ∧ Y = HAVING ⇒ place of a clause in the order of work(X) &lt; place of a clause in the order of work(Y)</p>
+<p>The symbol ⇒ means “if … then”. X ⇒ Y is false only when X is true and Y is false.</p>
+<p>∧ means “and”: X ∧ Y is true when both X and Y are true.</p>
+<p><a href="/?ask=quiz%20me%20on%20WHERE%20works%20before%20HAVING">Practise WHERE works before HAVING</a></p>
+</section>
+<section>
+<h2>a left join has at least the rows of the inner join</h2>
+<p>Theorem: a left join has at least the rows of the inner join.</p>
+<p>Here I is a rows with a partner and N is a rows with NULL.</p>
+<p>rows of a left join(I, N) ≥ I</p>
+<p>≥ means “is greater than or equal to”.</p>
+<p><a href="/?ask=quiz%20me%20on%20a%20left%20join%20has%20at%20least%20the%20rows%20of%20the%20inner%20join">Practise a left join has at least the rows of the inner join</a></p>
+</section>
+<h2>Classes and exams with this topic</h2>
+<ul>
+<li><a href="/course/placement-technical/">Placement training by subject Technical: CS fundamentals</a></li>
+<li><a href="/course/recruiters-cognizant/">Placement training by recruiter Cognizant (GenC)</a></li>
+<li><a href="/course/recruiters-capgemini/">Placement training by recruiter Capgemini</a></li>
+<li><a href="/course/recruiters-it-services/">Placement training by recruiter Other IT companies (common pattern)</a></li>
+<li><a href="/course/recruiters-amcat/">Placement training by recruiter AMCAT (hiring test of SHL)</a></li>
+<li><a href="/course/recruiters-amazon/">Placement training by recruiter Amazon (software development)</a></li>
+</ul>
+</main>
+<footer><p><a href="/">Open the tutor</a> · <a href="/learn/">All subjects, classes and exams</a></p>
+<p>bodhy is free to use and asks for no name or e-mail. Lessons are made by a program and can contain mistakes. bodhy is independent: no board, university or exam body has approved it.</p></footer>
+</body>
+</html>
